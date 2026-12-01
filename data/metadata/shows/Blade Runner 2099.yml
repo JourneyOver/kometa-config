@@ -1,0 +1,10 @@
+# Posters from:
+# https://mediux.pro/sets/64026
+
+metadata:
+
+  424855: # Blade Runner 2099 (2026)
+    url_poster: "https://api.mediux.pro/assets/d64d9f49-9356-4f51-bd56-62943e649bac"
+    seasons:
+      1:
+        url_poster: "https://api.mediux.pro/assets/be62c1b9-db14-4e67-aa42-c20e88380dbf"
