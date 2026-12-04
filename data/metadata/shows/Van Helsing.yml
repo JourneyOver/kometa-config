@@ -1,0 +1,18 @@
+# Posters from:
+# https://mediux.pro/sets/64699
+
+metadata:
+
+  308772: # Van Helsing (2016)
+    url_poster: "https://api.mediux.pro/assets/5cdcd4c7-e663-4452-9a3b-25f957caf301"
+    seasons:
+      1:
+        url_poster: "https://api.mediux.pro/assets/5d9b60c7-8e92-47e0-a064-6ca300bdfd2e"
+      2:
+        url_poster: "https://api.mediux.pro/assets/45fedf30-fb38-499e-ae7d-61c07dd1c0a9"
+      3:
+        url_poster: "https://api.mediux.pro/assets/1b2e1784-9540-4e13-b03d-9c303797f70f"
+      4:
+        url_poster: "https://api.mediux.pro/assets/3d009e59-0ccf-43a5-90cb-b015431c7242"
+      5:
+        url_poster: "https://api.mediux.pro/assets/42481b69-8d42-4b6e-a75f-626b9ca24d55"

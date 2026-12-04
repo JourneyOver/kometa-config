@@ -1,0 +1,14 @@
+# Poster from:
+# https://mediux.pro/sets/12331
+
+external_templates:
+  - file: data/_templates.yml
+
+collections:
+
+  "The Lego Movie":
+    template: { name: Collection, collection: 325470, order: release }
+    url_poster: "https://api.mediux.pro/assets/43bd21da-996f-44f3-8e74-e7a2fe6abded"
+    url_background: "https://image.tmdb.org/t/p/original/37yQ8F5HdDBikVqLQZtY4pvKxoS.jpg"
+    sort_title: "Lego Movie"
+    summary: "Everything is awesome until the world itself is on the line. An ordinary builder is mistaken for a legend and thrown into a fight against a tyrant who wants every brick locked in its place, and years later invaders from the stars turn the rebuilt city into a wasteland where hope has to be assembled from scratch. Through wild chases, ridiculous songs, and the messy genius of making things up as you go, imagination becomes the one force no instruction manual can contain, and the smallest builder proves that anyone can be the hero of their own adventure."

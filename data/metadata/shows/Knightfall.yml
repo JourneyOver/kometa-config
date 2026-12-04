@@ -1,0 +1,12 @@
+# Posters from:
+# https://mediux.pro/sets/64679
+
+metadata:
+
+  323608: # Knightfall (2017)
+    url_poster: "https://api.mediux.pro/assets/82011824-dbbf-4a64-812f-5f99a24e0c16"
+    seasons:
+      1:
+        url_poster: "https://api.mediux.pro/assets/3f0ace43-8760-4bc4-8a8b-da9c60d49020"
+      2:
+        url_poster: "https://api.mediux.pro/assets/8f098887-beee-485c-a2aa-bbeb839be715"

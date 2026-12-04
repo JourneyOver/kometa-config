@@ -1,0 +1,13 @@
+# Poster from:
+# https://mediux.pro/sets/14260
+
+external_templates:
+  - file: data/_templates.yml
+
+collections:
+
+  "Twilight":
+    template: { name: Collection, collection: 33514, order: release }
+    url_poster: "https://api.mediux.pro/assets/d043ef89-3fb4-4508-ba8b-51eadf0a75ae"
+    url_background: "https://image.tmdb.org/t/p/original/yDq6O2JCbM6sCVn66FzOx1Eqqzx.jpg"
+    summary: "In a rain-soaked corner of Washington, a girl who never fit anywhere falls for a boy with ice-cold skin and a century of restraint, and desire turns dangerous the moment it is returned. Between a vampire terrified of what he wants and a werewolf who offers warmth instead, Bella Swan is pulled into a feud older than either of them, where every choice she makes could start a war. Through separations, torn loyalties, a wedding, and a child whose existence breaks every rule, love keeps choosing the impossible, and every immortal in the room learns what mortals risk when they refuse to let go."
