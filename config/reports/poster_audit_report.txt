@@ -1,7 +1,7 @@
 POSTER AUDIT REPORT
 ============================================================
-Total .yml files scanned (metadata): 1862
-Total .yml files scanned (collections): 224
+Total .yml files scanned (metadata): 1886
+Total .yml files scanned (collections): 228
 
 ============================================================
 SECTION 1: METADATA - MISSING "# Posters from:" HEADER

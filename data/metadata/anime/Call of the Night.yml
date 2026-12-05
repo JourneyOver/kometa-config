@@ -1,0 +1,14 @@
+# Posters from:
+# https://theposterdb.com/set/148929
+
+metadata:
+
+  412374: # Call of the Night (2022)
+    url_poster: "https://theposterdb.com/api/assets/249005"
+    seasons:
+#      0:
+#        url_poster: "https://theposterdb.com/api/assets/465941"
+      1:
+        url_poster: "https://theposterdb.com/api/assets/249006"
+      2:
+        url_poster: "https://theposterdb.com/api/assets/465942"
