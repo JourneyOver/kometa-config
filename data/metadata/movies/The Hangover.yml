@@ -1,13 +1,13 @@
 # Posters from:
-# https://mediux.pro/sets/46214
+# https://mediux.io/sets/46214
 
 metadata:
 
   18785: # The Hangover (2009)
-    url_poster: "https://api.mediux.pro/assets/bf65ea66-cf4f-4344-8451-e6aa598dc6d6"
+    url_poster: "https://img.mediux.io/assets/original/bf65ea66-cf4f-4344-8451-e6aa598dc6d6.png"
 
   45243: # The Hangover Part II (2011)
-    url_poster: "https://api.mediux.pro/assets/eb64ba17-2167-4f85-973a-b2ebbba49c36"
+    url_poster: "https://img.mediux.io/assets/original/eb64ba17-2167-4f85-973a-b2ebbba49c36.png"
 
   109439: # The Hangover Part III (2013)
-    url_poster: "https://api.mediux.pro/assets/c34fcb90-e9b7-4178-b0fa-031212a76563"
+    url_poster: "https://img.mediux.io/assets/original/c34fcb90-e9b7-4178-b0fa-031212a76563.png"

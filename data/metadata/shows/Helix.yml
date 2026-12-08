@@ -1,12 +1,12 @@
 # Posters from:
-# https://mediux.pro/sets/64703
+# https://mediux.io/sets/64703
 
 metadata:
 
   265912: # Helix (2014)
-    url_poster: "https://api.mediux.pro/assets/3ae6deea-d560-4d30-b81f-d7d6a5dd1bef"
+    url_poster: "https://img.mediux.io/assets/original/3ae6deea-d560-4d30-b81f-d7d6a5dd1bef.png"
     seasons:
       1:
-        url_poster: "https://api.mediux.pro/assets/7194cfd1-1b58-48f6-a2ff-20528283aa63"
+        url_poster: "https://img.mediux.io/assets/original/7194cfd1-1b58-48f6-a2ff-20528283aa63.png"
       2:
-        url_poster: "https://api.mediux.pro/assets/dd91b8ef-8e7b-4485-85e9-a5deea047bf0"
+        url_poster: "https://img.mediux.io/assets/original/dd91b8ef-8e7b-4485-85e9-a5deea047bf0.png"

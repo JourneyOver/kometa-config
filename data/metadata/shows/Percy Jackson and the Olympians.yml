@@ -1,14 +1,14 @@
 # Posters from:
-# https://mediux.pro/sets/63690
+# https://mediux.io/sets/63690
 
 metadata:
 
   415151: # Percy Jackson and the Olympians (2023)
-    url_poster: "https://api.mediux.pro/assets/0af33e15-3317-46c6-97ab-df7fb6ff931e"
+    url_poster: "https://img.mediux.io/assets/original/0af33e15-3317-46c6-97ab-df7fb6ff931e.png"
     seasons:
       1:
-        url_poster: "https://api.mediux.pro/assets/3c94bf27-c1e8-49fe-9767-d709fecddbf9"
+        url_poster: "https://img.mediux.io/assets/original/3c94bf27-c1e8-49fe-9767-d709fecddbf9.png"
       2:
-        url_poster: "https://api.mediux.pro/assets/e9247811-22e7-46f5-b567-96a90f060a0c"
+        url_poster: "https://img.mediux.io/assets/original/e9247811-22e7-46f5-b567-96a90f060a0c.png"
       3:
-        url_poster: "https://api.mediux.pro/assets/8f0fffad-d98a-4b34-b179-51be68334f72"
+        url_poster: "https://img.mediux.io/assets/original/8f0fffad-d98a-4b34-b179-51be68334f72.png"

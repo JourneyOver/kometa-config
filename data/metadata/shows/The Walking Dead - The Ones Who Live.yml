@@ -1,10 +1,10 @@
 # Posters from:
-# https://mediux.pro/sets/7261
+# https://mediux.io/sets/7261
 
 metadata:
 
   427202: # The Walking Dead: The Ones Who Live (2024)
-    url_poster: "https://api.mediux.pro/assets/1f175433-2dfc-4926-9506-e6d051f52018"
+    url_poster: "https://img.mediux.io/assets/original/1f175433-2dfc-4926-9506-e6d051f52018.jpg"
     seasons:
       1:
-        url_poster: "https://api.mediux.pro/assets/a39074ca-d67b-42cd-8929-26098dbc0a57"
+        url_poster: "https://img.mediux.io/assets/original/a39074ca-d67b-42cd-8929-26098dbc0a57.jpg"

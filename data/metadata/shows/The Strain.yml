@@ -1,16 +1,16 @@
 # Posters from:
-# https://mediux.pro/sets/64702
+# https://mediux.io/sets/64702
 
 metadata:
 
   276564: # The Strain (2014)
-    url_poster: "https://api.mediux.pro/assets/1140dc0d-07f5-4be1-ac6d-eebe645f4074"
+    url_poster: "https://img.mediux.io/assets/original/1140dc0d-07f5-4be1-ac6d-eebe645f4074.png"
     seasons:
       1:
-        url_poster: "https://api.mediux.pro/assets/ceaf913b-9cf7-40e6-a1f7-8250f0591924"
+        url_poster: "https://img.mediux.io/assets/original/ceaf913b-9cf7-40e6-a1f7-8250f0591924.png"
       2:
-        url_poster: "https://api.mediux.pro/assets/b10b0a5e-9411-4071-b6d8-a818c549dcf2"
+        url_poster: "https://img.mediux.io/assets/original/b10b0a5e-9411-4071-b6d8-a818c549dcf2.png"
       3:
-        url_poster: "https://api.mediux.pro/assets/46e692fb-5871-43dd-8899-da61a63603a4"
+        url_poster: "https://img.mediux.io/assets/original/46e692fb-5871-43dd-8899-da61a63603a4.png"
       4:
-        url_poster: "https://api.mediux.pro/assets/61457ffe-43b3-44fd-a01f-9d4fa1c182dd"
+        url_poster: "https://img.mediux.io/assets/original/61457ffe-43b3-44fd-a01f-9d4fa1c182dd.png"

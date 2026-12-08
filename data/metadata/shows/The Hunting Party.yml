@@ -1,12 +1,12 @@
 # Posters from:
-# https://mediux.pro/sets/30178
+# https://mediux.io/sets/30178
 
 metadata:
 
   446821: # The Hunting Party (2025)
-    url_poster: "https://api.mediux.pro/assets/8323be47-cd40-41f7-ba96-08689c23e7d2"
+    url_poster: "https://img.mediux.io/assets/original/8323be47-cd40-41f7-ba96-08689c23e7d2.jpg"
     seasons:
       1:
-        url_poster: "https://api.mediux.pro/assets/2f25487e-8790-4a14-872a-4492b2202728"
+        url_poster: "https://img.mediux.io/assets/original/2f25487e-8790-4a14-872a-4492b2202728.jpg"
       2:
-        url_poster: "https://api.mediux.pro/assets/9924a215-0c0a-46c5-bf62-c5bd13a0897b"
+        url_poster: "https://img.mediux.io/assets/original/9924a215-0c0a-46c5-bf62-c5bd13a0897b.jpg"

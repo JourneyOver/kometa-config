@@ -1,12 +1,12 @@
 # Posters from:
-# https://mediux.pro/sets/54849
+# https://mediux.io/sets/54849
 
 metadata:
 
   475809: # Adventure Time: Side Quests (2026)
-    url_poster: "https://api.mediux.pro/assets/aad87330-bc6c-435d-bff4-d5c8cc3dd11b"
+    url_poster: "https://img.mediux.io/assets/original/aad87330-bc6c-435d-bff4-d5c8cc3dd11b.png"
     seasons:
       1:
-        url_poster: "https://api.mediux.pro/assets/d2beb2cd-2878-4b9d-9654-dacc78ebc4d5"
+        url_poster: "https://img.mediux.io/assets/original/d2beb2cd-2878-4b9d-9654-dacc78ebc4d5.png"
       2:
-        url_poster: "https://api.mediux.pro/assets/87a32b27-0fab-4b78-8d02-1ff726f6eaa2"
+        url_poster: "https://img.mediux.io/assets/original/87a32b27-0fab-4b78-8d02-1ff726f6eaa2.png"

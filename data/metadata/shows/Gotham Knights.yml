@@ -1,11 +1,11 @@
 # Posters from:
-# https://mediux.pro/sets/21156
+# https://mediux.io/sets/21156
 
 metadata:
 
   420061: # Gotham Knights (2023)
-    url_poster: "https://api.mediux.pro/assets/a6c0e87f-b1c9-47b6-8cfb-e8e342e25a46"
-    url_background: "https://api.mediux.pro/assets/e30e2698-e7fe-4ca0-be10-d6dc630d4202"
+    url_poster: "https://img.mediux.io/assets/original/a6c0e87f-b1c9-47b6-8cfb-e8e342e25a46.jpg"
+    url_background: "https://img.mediux.io/assets/original/e30e2698-e7fe-4ca0-be10-d6dc630d4202.jpg"
     seasons:
       1:
-        url_poster: "https://api.mediux.pro/assets/e4c7d9fe-6eba-4b7a-93f4-1c1666b3d113"
+        url_poster: "https://img.mediux.io/assets/original/e4c7d9fe-6eba-4b7a-93f4-1c1666b3d113.jpg"

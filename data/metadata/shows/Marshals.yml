@@ -1,12 +1,12 @@
 # Posters from:
-# https://mediux.pro/sets/58721
+# https://mediux.io/sets/58721
 
 metadata:
 
   463433: # Marshals (2026)
-    url_poster: "https://api.mediux.pro/assets/239a21c0-a1c1-4b40-b21b-d210c08bc73b"
+    url_poster: "https://img.mediux.io/assets/original/239a21c0-a1c1-4b40-b21b-d210c08bc73b.png"
     seasons:
       1:
-        url_poster: "https://api.mediux.pro/assets/e4195011-4e4d-402b-89d3-4ed15ed032b6"
+        url_poster: "https://img.mediux.io/assets/original/e4195011-4e4d-402b-89d3-4ed15ed032b6.png"
       2:
-        url_poster: "https://api.mediux.pro/assets/f4b5695a-9f2e-4e70-849c-0a3535245fa8"
+        url_poster: "https://img.mediux.io/assets/original/f4b5695a-9f2e-4e70-849c-0a3535245fa8.png"

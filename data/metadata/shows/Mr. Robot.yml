@@ -1,18 +1,18 @@
 # Posters from:
-# https://mediux.pro/sets/46071
+# https://mediux.io/sets/46071
 
 metadata:
 
   289590: # Mr. Robot (2015)
-    url_poster: "https://api.mediux.pro/assets/b0f15c53-39be-43d8-9057-f0b54adf2333"
+    url_poster: "https://img.mediux.io/assets/original/b0f15c53-39be-43d8-9057-f0b54adf2333.png"
     seasons:
 #      0:
-#        url_poster: "https://api.mediux.pro/assets/09b17134-f8a9-4e70-b8e8-1a54a008793c"
+#        url_poster: "https://img.mediux.io/assets/original/09b17134-f8a9-4e70-b8e8-1a54a008793c.png"
       1:
-        url_poster: "https://api.mediux.pro/assets/bbfa9f73-c9fa-44bc-b831-815283383f8f"
+        url_poster: "https://img.mediux.io/assets/original/bbfa9f73-c9fa-44bc-b831-815283383f8f.png"
       2:
-        url_poster: "https://api.mediux.pro/assets/ded2e247-1be1-4a25-9c41-cb6702b7d8b7"
+        url_poster: "https://img.mediux.io/assets/original/ded2e247-1be1-4a25-9c41-cb6702b7d8b7.png"
       3:
-        url_poster: "https://api.mediux.pro/assets/37ecea0e-3db7-4540-9fdb-8b7326423cac"
+        url_poster: "https://img.mediux.io/assets/original/37ecea0e-3db7-4540-9fdb-8b7326423cac.png"
       4:
-        url_poster: "https://api.mediux.pro/assets/4a7a3a7c-799a-4d5c-821d-1bc3dd3bc064"
+        url_poster: "https://img.mediux.io/assets/original/4a7a3a7c-799a-4d5c-821d-1bc3dd3bc064.png"

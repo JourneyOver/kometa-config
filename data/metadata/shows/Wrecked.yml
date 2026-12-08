@@ -1,14 +1,14 @@
 # Posters from:
-# https://mediux.pro/sets/17006
+# https://mediux.io/sets/17006
 
 metadata:
 
   310555: # Wrecked (2016)
-    url_poster: "https://api.mediux.pro/assets/599704c0-4cff-471c-a56c-83204120567d"
+    url_poster: "https://img.mediux.io/assets/original/599704c0-4cff-471c-a56c-83204120567d.jpg"
     seasons:
       1:
-        url_poster: "https://api.mediux.pro/assets/41fd90a1-cc22-4cfb-b47f-5cd54bd79b50"
+        url_poster: "https://img.mediux.io/assets/original/41fd90a1-cc22-4cfb-b47f-5cd54bd79b50.jpg"
       2:
-        url_poster: "https://api.mediux.pro/assets/bc48ae75-b576-4160-907b-644994cbb4de"
+        url_poster: "https://img.mediux.io/assets/original/bc48ae75-b576-4160-907b-644994cbb4de.jpg"
       3:
-        url_poster: "https://api.mediux.pro/assets/8aa20a76-290a-4c58-bb39-41cf754a5fea"
+        url_poster: "https://img.mediux.io/assets/original/8aa20a76-290a-4c58-bb39-41cf754a5fea.jpg"

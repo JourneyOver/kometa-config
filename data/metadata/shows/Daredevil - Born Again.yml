@@ -1,12 +1,12 @@
 # Posters from:
-# https://mediux.pro/sets/45923
+# https://mediux.io/sets/45923
 
 metadata:
 
   422712: # Daredevil: Born Again (2025)
-    url_poster: "https://api.mediux.pro/assets/7928b4c9-5ae0-4ddf-9152-f955bafce522"
+    url_poster: "https://img.mediux.io/assets/original/7928b4c9-5ae0-4ddf-9152-f955bafce522.png"
     seasons:
       1:
-        url_poster: "https://api.mediux.pro/assets/cd133ace-0750-43c0-84fc-f7f5b5a9d218"
+        url_poster: "https://img.mediux.io/assets/original/cd133ace-0750-43c0-84fc-f7f5b5a9d218.png"
       2:
-        url_poster: "https://api.mediux.pro/assets/621ab1f0-50c6-4751-891f-e2d62c10e8bb"
+        url_poster: "https://img.mediux.io/assets/original/621ab1f0-50c6-4751-891f-e2d62c10e8bb.png"

@@ -1,16 +1,16 @@
 # Posters from:
-# https://mediux.pro/sets/22958
+# https://mediux.io/sets/22958
 
 metadata:
 
   9502: # Kung Fu Panda (2008)
-    url_poster: "https://api.mediux.pro/assets/27377254-cc40-4ed2-88b5-e658371c4c55"
+    url_poster: "https://img.mediux.io/assets/original/27377254-cc40-4ed2-88b5-e658371c4c55.png"
 
   49444: # Kung Fu Panda 2 (2011)
-    url_poster: "https://api.mediux.pro/assets/a561dda4-47de-45c4-a0b1-f953e47e67f1"
+    url_poster: "https://img.mediux.io/assets/original/a561dda4-47de-45c4-a0b1-f953e47e67f1.png"
 
   140300: # Kung Fu Panda 3 (2016)
-    url_poster: "https://api.mediux.pro/assets/094f336a-d92a-46df-a68f-b7482b21f49b"
+    url_poster: "https://img.mediux.io/assets/original/094f336a-d92a-46df-a68f-b7482b21f49b.png"
 
   1011985: # Kung Fu Panda 4 (2024)
-    url_poster: "https://api.mediux.pro/assets/d56d265a-ee71-4ba3-b48d-3983e4c6ea20"
+    url_poster: "https://img.mediux.io/assets/original/d56d265a-ee71-4ba3-b48d-3983e4c6ea20.png"

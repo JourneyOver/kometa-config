@@ -1,16 +1,16 @@
 # Posters from:
-# https://mediux.pro/sets/58452
+# https://mediux.io/sets/58452
 
 metadata:
 
   391246: # Helluva Boss (2019)
-    url_poster: "https://api.mediux.pro/assets/d9e9cc20-6482-4a50-8d54-2c7088cbd67d"
+    url_poster: "https://img.mediux.io/assets/original/d9e9cc20-6482-4a50-8d54-2c7088cbd67d.png"
     seasons:
       0:
-        url_poster: "https://api.mediux.pro/assets/c3b85e95-25d1-4ab3-8e7a-b457059014d3"
+        url_poster: "https://img.mediux.io/assets/original/c3b85e95-25d1-4ab3-8e7a-b457059014d3.png"
       1:
-        url_poster: "https://api.mediux.pro/assets/62987270-953a-43a4-8e74-8bbef0acad1e"
+        url_poster: "https://img.mediux.io/assets/original/62987270-953a-43a4-8e74-8bbef0acad1e.png"
       2:
-        url_poster: "https://api.mediux.pro/assets/e157d82a-5e76-4334-88f5-99824b684811"
+        url_poster: "https://img.mediux.io/assets/original/e157d82a-5e76-4334-88f5-99824b684811.png"
       3:
-        url_poster: "https://api.mediux.pro/assets/a79c2541-de46-44bf-b091-b3f7774aaae1"
+        url_poster: "https://img.mediux.io/assets/original/a79c2541-de46-44bf-b091-b3f7774aaae1.png"

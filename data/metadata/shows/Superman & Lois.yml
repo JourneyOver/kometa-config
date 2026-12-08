@@ -1,18 +1,18 @@
 # Posters from:
-# https://mediux.pro/sets/23379
+# https://mediux.io/sets/23379
 
 metadata:
 
   375655: # Superman & Lois (2021)
-    url_poster: "https://api.mediux.pro/assets/568ef0db-0ac7-492d-a8cf-f51472a9fc08"
+    url_poster: "https://img.mediux.io/assets/original/568ef0db-0ac7-492d-a8cf-f51472a9fc08.jpg"
     seasons:
 #      0:
-#        url_poster: "https://api.mediux.pro/assets/f7e05046-d497-4a2c-8358-76cb70cdb29d"
+#        url_poster: "https://img.mediux.io/assets/original/f7e05046-d497-4a2c-8358-76cb70cdb29d.jpg"
       1:
-        url_poster: "https://api.mediux.pro/assets/e8a45ee7-4200-4eb0-9695-c13af8e5c991"
+        url_poster: "https://img.mediux.io/assets/original/e8a45ee7-4200-4eb0-9695-c13af8e5c991.jpg"
       2:
-        url_poster: "https://api.mediux.pro/assets/455f8f8f-36cb-46b6-82d2-a467ac60c291"
+        url_poster: "https://img.mediux.io/assets/original/455f8f8f-36cb-46b6-82d2-a467ac60c291.jpg"
       3:
-        url_poster: "https://api.mediux.pro/assets/ac73e754-b5ab-4ea7-a5e2-ce9519fd28dd"
+        url_poster: "https://img.mediux.io/assets/original/ac73e754-b5ab-4ea7-a5e2-ce9519fd28dd.jpg"
       4:
-        url_poster: "https://api.mediux.pro/assets/aedc0a9a-6faa-462e-ae29-90072a57714f"
+        url_poster: "https://img.mediux.io/assets/original/aedc0a9a-6faa-462e-ae29-90072a57714f.jpg"

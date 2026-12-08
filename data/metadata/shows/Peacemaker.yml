@@ -1,14 +1,14 @@
 # Posters from:
-# https://mediux.pro/sets/13527
+# https://mediux.io/sets/13527
 
 metadata:
 
   391153: # Peacemaker (2022)
-    url_poster: "https://api.mediux.pro/assets/b076f57f-56f9-4e03-8560-5e5c3077cc72"
+    url_poster: "https://img.mediux.io/assets/original/b076f57f-56f9-4e03-8560-5e5c3077cc72.jpg"
     seasons:
 #      0:
-#        url_poster: "https://api.mediux.pro/assets/f15c0a18-07ad-4270-9a0d-825d9c99b09b"
+#        url_poster: "https://img.mediux.io/assets/original/f15c0a18-07ad-4270-9a0d-825d9c99b09b.jpg"
       1:
-        url_poster: "https://api.mediux.pro/assets/ebc7c045-188a-4f9f-8088-cbed5100f75a"
+        url_poster: "https://img.mediux.io/assets/original/ebc7c045-188a-4f9f-8088-cbed5100f75a.jpg"
       2:
-        url_poster: "https://api.mediux.pro/assets/91beaf52-e1d2-47fe-bc91-c063261ad83c"
+        url_poster: "https://img.mediux.io/assets/original/91beaf52-e1d2-47fe-bc91-c063261ad83c.jpg"

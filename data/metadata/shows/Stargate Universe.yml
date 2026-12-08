@@ -1,12 +1,12 @@
 # Posters from:
-# https://mediux.pro/sets/58459
+# https://mediux.io/sets/58459
 
 metadata:
 
   83237: # Stargate Universe (2009)
-    url_poster: "https://api.mediux.pro/assets/5c18680f-9344-444c-bd38-f7e33119401e"
+    url_poster: "https://img.mediux.io/assets/original/5c18680f-9344-444c-bd38-f7e33119401e.png"
     seasons:
       1:
-        url_poster: "https://api.mediux.pro/assets/a7dba7c3-dbc7-45af-8a4a-2a040299c2e4"
+        url_poster: "https://img.mediux.io/assets/original/a7dba7c3-dbc7-45af-8a4a-2a040299c2e4.png"
       2:
-        url_poster: "https://api.mediux.pro/assets/ca78b358-b17a-4495-b878-81a4c0a06c5e"
+        url_poster: "https://img.mediux.io/assets/original/ca78b358-b17a-4495-b878-81a4c0a06c5e.png"

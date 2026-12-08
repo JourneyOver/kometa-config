@@ -1,11 +1,11 @@
 # Posters from:
-# https://mediux.pro/sets/3115
+# https://mediux.io/sets/3115
 
 metadata:
 
   368613: # She-Hulk: Attorney at Law (2022)
-    url_poster: "https://api.mediux.pro/assets/12a4c8c9-ad0c-4ea3-b71b-19d9cfd8f751"
-    url_background: "https://api.mediux.pro/assets/e0b55fa2-e17c-4fe7-acfd-698d6e23a2be"
+    url_poster: "https://img.mediux.io/assets/original/12a4c8c9-ad0c-4ea3-b71b-19d9cfd8f751.jpg"
+    url_background: "https://img.mediux.io/assets/original/e0b55fa2-e17c-4fe7-acfd-698d6e23a2be.jpg"
     seasons:
       1:
-        url_poster: "https://api.mediux.pro/assets/ab7d609d-a471-47c6-a42f-c659d0823305"
+        url_poster: "https://img.mediux.io/assets/original/ab7d609d-a471-47c6-a42f-c659d0823305.jpg"

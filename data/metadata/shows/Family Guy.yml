@@ -1,58 +1,58 @@
 # Posters from:
-# https://mediux.pro/sets/58186
+# https://mediux.io/sets/58186
 
 metadata:
 
   75978: # Family Guy (1999)
-    url_poster: "https://api.mediux.pro/assets/840bd2dc-5345-4a3d-92b9-887ff4771909"
+    url_poster: "https://img.mediux.io/assets/original/840bd2dc-5345-4a3d-92b9-887ff4771909.jpg"
     seasons:
 #      0:
-#        url_poster: "https://api.mediux.pro/assets/4bd6c68f-8ee7-4db0-ac36-13818d3ffb9d"
+#        url_poster: "https://img.mediux.io/assets/original/4bd6c68f-8ee7-4db0-ac36-13818d3ffb9d.jpg"
       1:
-        url_poster: "https://api.mediux.pro/assets/a9b6e658-5f62-4c48-b3a2-6325f8b41640"
+        url_poster: "https://img.mediux.io/assets/original/a9b6e658-5f62-4c48-b3a2-6325f8b41640.jpg"
       2:
-        url_poster: "https://api.mediux.pro/assets/4619a1c3-4019-410f-bd97-ee9fc001608d"
+        url_poster: "https://img.mediux.io/assets/original/4619a1c3-4019-410f-bd97-ee9fc001608d.jpg"
       3:
-        url_poster: "https://api.mediux.pro/assets/493235c6-a846-40f7-af57-0cc54590f747"
+        url_poster: "https://img.mediux.io/assets/original/493235c6-a846-40f7-af57-0cc54590f747.jpg"
       4:
-        url_poster: "https://api.mediux.pro/assets/59301b32-10bc-471f-a27a-c321379a5ae6"
+        url_poster: "https://img.mediux.io/assets/original/59301b32-10bc-471f-a27a-c321379a5ae6.jpg"
       5:
-        url_poster: "https://api.mediux.pro/assets/6a2e7742-3da6-4d0c-804f-eb7172c7e66e"
+        url_poster: "https://img.mediux.io/assets/original/6a2e7742-3da6-4d0c-804f-eb7172c7e66e.jpg"
       6:
-        url_poster: "https://api.mediux.pro/assets/247eba1d-0444-4609-947c-d680b642680a"
+        url_poster: "https://img.mediux.io/assets/original/247eba1d-0444-4609-947c-d680b642680a.jpg"
       7:
-        url_poster: "https://api.mediux.pro/assets/184ca7e7-0e91-4825-a97a-ea6ac0fd37d9"
+        url_poster: "https://img.mediux.io/assets/original/184ca7e7-0e91-4825-a97a-ea6ac0fd37d9.jpg"
       8:
-        url_poster: "https://api.mediux.pro/assets/e4f665fc-ed41-45ef-a37f-fd9187f05e0e"
+        url_poster: "https://img.mediux.io/assets/original/e4f665fc-ed41-45ef-a37f-fd9187f05e0e.jpg"
       9:
-        url_poster: "https://api.mediux.pro/assets/2a92cf8b-e5d7-4f7f-861d-094ee135c2a4"
+        url_poster: "https://img.mediux.io/assets/original/2a92cf8b-e5d7-4f7f-861d-094ee135c2a4.jpg"
       10:
-        url_poster: "https://api.mediux.pro/assets/7b5f1fc0-d66d-4c6c-bccc-6c023d97920e"
+        url_poster: "https://img.mediux.io/assets/original/7b5f1fc0-d66d-4c6c-bccc-6c023d97920e.jpg"
       11:
-        url_poster: "https://api.mediux.pro/assets/aaffed52-949f-44ad-9ee8-3cacf736423b"
+        url_poster: "https://img.mediux.io/assets/original/aaffed52-949f-44ad-9ee8-3cacf736423b.jpg"
       12:
-        url_poster: "https://api.mediux.pro/assets/d775001e-36d7-42f4-87f8-7652c144e7e8"
+        url_poster: "https://img.mediux.io/assets/original/d775001e-36d7-42f4-87f8-7652c144e7e8.jpg"
       13:
-        url_poster: "https://api.mediux.pro/assets/72226f4c-9c4c-447a-b2c6-9392bee4bec1"
+        url_poster: "https://img.mediux.io/assets/original/72226f4c-9c4c-447a-b2c6-9392bee4bec1.jpg"
       14:
-        url_poster: "https://api.mediux.pro/assets/3df225e3-18ba-4073-b446-7940d9f71877"
+        url_poster: "https://img.mediux.io/assets/original/3df225e3-18ba-4073-b446-7940d9f71877.jpg"
       15:
-        url_poster: "https://api.mediux.pro/assets/3ff457ad-2542-4cc8-8f08-fe540fdd661f"
+        url_poster: "https://img.mediux.io/assets/original/3ff457ad-2542-4cc8-8f08-fe540fdd661f.jpg"
       16:
-        url_poster: "https://api.mediux.pro/assets/b8f90953-1dbe-4295-877b-5910ec7583ba"
+        url_poster: "https://img.mediux.io/assets/original/b8f90953-1dbe-4295-877b-5910ec7583ba.jpg"
       17:
-        url_poster: "https://api.mediux.pro/assets/c4c4edb0-6054-4dcb-82e6-95920e9b33e8"
+        url_poster: "https://img.mediux.io/assets/original/c4c4edb0-6054-4dcb-82e6-95920e9b33e8.jpg"
       18:
-        url_poster: "https://api.mediux.pro/assets/0169667e-5809-4360-9f87-956daafd0d7f"
+        url_poster: "https://img.mediux.io/assets/original/0169667e-5809-4360-9f87-956daafd0d7f.jpg"
       19:
-        url_poster: "https://api.mediux.pro/assets/86ad514f-65c1-48a4-b321-a84a16d4bda2"
+        url_poster: "https://img.mediux.io/assets/original/86ad514f-65c1-48a4-b321-a84a16d4bda2.jpg"
       20:
-        url_poster: "https://api.mediux.pro/assets/3f6dff9d-aafa-4d5b-8d3e-1133f63a2917"
+        url_poster: "https://img.mediux.io/assets/original/3f6dff9d-aafa-4d5b-8d3e-1133f63a2917.jpg"
       21:
-        url_poster: "https://api.mediux.pro/assets/14cd54ec-7844-4ce0-a449-898efc00869c"
+        url_poster: "https://img.mediux.io/assets/original/14cd54ec-7844-4ce0-a449-898efc00869c.jpg"
       22:
-        url_poster: "https://api.mediux.pro/assets/dd893402-b242-4a31-9697-28c0c4c0d842"
+        url_poster: "https://img.mediux.io/assets/original/dd893402-b242-4a31-9697-28c0c4c0d842.jpg"
       23:
-        url_poster: "https://api.mediux.pro/assets/5f2cd162-bdbf-47be-b993-0eea3cfe3986"
+        url_poster: "https://img.mediux.io/assets/original/5f2cd162-bdbf-47be-b993-0eea3cfe3986.jpg"
       24:
-        url_poster: "https://api.mediux.pro/assets/ac6dc1a1-ac26-4db2-9e01-15f54515464b"
+        url_poster: "https://img.mediux.io/assets/original/ac6dc1a1-ac26-4db2-9e01-15f54515464b.jpg"

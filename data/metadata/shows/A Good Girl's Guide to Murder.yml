@@ -1,12 +1,12 @@
 # Posters from:
-# https://mediux.pro/sets/51283
+# https://mediux.io/sets/51283
 
 metadata:
 
   430061: # A Good Girl's Guide to Murder (2024)
-    url_poster: "https://api.mediux.pro/assets/1c2655cf-cf31-48f8-9971-8040ed836be4"
+    url_poster: "https://img.mediux.io/assets/original/1c2655cf-cf31-48f8-9971-8040ed836be4.png"
     seasons:
       1:
-        url_poster: "https://api.mediux.pro/assets/711cb453-004a-4d14-8bab-7f65a81f2173"
+        url_poster: "https://img.mediux.io/assets/original/711cb453-004a-4d14-8bab-7f65a81f2173.png"
       2:
-        url_poster: "https://api.mediux.pro/assets/38ba60f0-c0c6-4876-9580-f8643db900ae"
+        url_poster: "https://img.mediux.io/assets/original/38ba60f0-c0c6-4876-9580-f8643db900ae.png"

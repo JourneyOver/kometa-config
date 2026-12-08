@@ -1,12 +1,12 @@
 # Posters from:
-# https://mediux.pro/sets/46344
+# https://mediux.io/sets/46344
 
 metadata:
 
   413074: # Mayfair Witches (2023)
-    url_poster: "https://api.mediux.pro/assets/539d5625-a6f1-42cc-b947-1cfd102b9113"
+    url_poster: "https://img.mediux.io/assets/original/539d5625-a6f1-42cc-b947-1cfd102b9113.png"
     seasons:
       1:
-        url_poster: "https://api.mediux.pro/assets/5edf5c97-2603-41b9-b8b6-33ed3a77f8ab"
+        url_poster: "https://img.mediux.io/assets/original/5edf5c97-2603-41b9-b8b6-33ed3a77f8ab.png"
       2:
-        url_poster: "https://api.mediux.pro/assets/e8c4a722-1e95-430b-8234-2d7789cacbe0"
+        url_poster: "https://img.mediux.io/assets/original/e8c4a722-1e95-430b-8234-2d7789cacbe0.png"

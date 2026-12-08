@@ -1,11 +1,11 @@
 # Posters from:
-# https://mediux.pro/sets/26563
+# https://mediux.io/sets/26563
 
 metadata:
 
   446180: # Teacup (2024)
-    url_poster: "https://api.mediux.pro/assets/aa59cca2-ca07-43f2-97ff-234c16ac0f20"
-    url_background: "https://api.mediux.pro/assets/cd9cf8d4-978b-43fd-a4c1-bbba6dfac2d7"
+    url_poster: "https://img.mediux.io/assets/original/aa59cca2-ca07-43f2-97ff-234c16ac0f20.png"
+    url_background: "https://img.mediux.io/assets/original/cd9cf8d4-978b-43fd-a4c1-bbba6dfac2d7.jpg"
     seasons:
       1:
-        url_poster: "https://api.mediux.pro/assets/55d48518-367f-4a34-8de7-d441be1ccdef"
+        url_poster: "https://img.mediux.io/assets/original/55d48518-367f-4a34-8de7-d441be1ccdef.png"

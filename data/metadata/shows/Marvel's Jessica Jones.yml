@@ -1,15 +1,15 @@
 # Posters from:
-# https://mediux.pro/sets/3041
+# https://mediux.io/sets/3041
 
 metadata:
 
   284190: # Marvel's Jessica Jones (2015)
-    url_poster: "https://api.mediux.pro/assets/e04361b0-1919-4792-9774-8129d1e099bb"
-    url_background: "https://api.mediux.pro/assets/a6b14929-2328-4117-96fe-3e0cd6110b75"
+    url_poster: "https://img.mediux.io/assets/original/e04361b0-1919-4792-9774-8129d1e099bb.png"
+    url_background: "https://img.mediux.io/assets/original/a6b14929-2328-4117-96fe-3e0cd6110b75.jpg"
     seasons:
       1:
-        url_poster: "https://api.mediux.pro/assets/0d2d09bb-4112-4534-aa3d-f8f8f9884841"
+        url_poster: "https://img.mediux.io/assets/original/0d2d09bb-4112-4534-aa3d-f8f8f9884841.png"
       2:
-        url_poster: "https://api.mediux.pro/assets/4a7a78ab-dd16-4469-a3c9-77b72ce6ef61"
+        url_poster: "https://img.mediux.io/assets/original/4a7a78ab-dd16-4469-a3c9-77b72ce6ef61.png"
       3:
-        url_poster: "https://api.mediux.pro/assets/e80d4bad-fc56-45d6-a299-3c4f52391dc4"
+        url_poster: "https://img.mediux.io/assets/original/e80d4bad-fc56-45d6-a299-3c4f52391dc4.png"

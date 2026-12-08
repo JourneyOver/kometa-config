@@ -1,12 +1,12 @@
 # Posters from:
-# https://mediux.pro/sets/54960
+# https://mediux.io/sets/54960
 
 metadata:
 
   412432: # X-Men '97 (2024)
-    url_poster: "https://api.mediux.pro/assets/a96b2052-47cc-412b-b7c3-0114f2094ea6"
+    url_poster: "https://img.mediux.io/assets/original/a96b2052-47cc-412b-b7c3-0114f2094ea6.png"
     seasons:
       1:
-        url_poster: "https://api.mediux.pro/assets/88215c66-a2e4-429a-8d93-5d43be7fc212"
+        url_poster: "https://img.mediux.io/assets/original/88215c66-a2e4-429a-8d93-5d43be7fc212.png"
       2:
-        url_poster: "https://api.mediux.pro/assets/8c9044ff-0c9b-4b98-8fd2-d02e14b95113"
+        url_poster: "https://img.mediux.io/assets/original/8c9044ff-0c9b-4b98-8fd2-d02e14b95113.png"

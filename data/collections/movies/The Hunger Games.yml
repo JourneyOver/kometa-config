@@ -1,5 +1,5 @@
 # Poster from:
-# https://mediux.pro/sets/7026
+# https://mediux.io/sets/7026
 
 external_templates:
   - file: data/_templates.yml
@@ -8,7 +8,7 @@ collections:
 
   "The Hunger Games":
     template: { name: Collection, collection: 131635, movies: "695721, 1300968", order: release }
-    url_poster: "https://api.mediux.pro/assets/2d74542d-7a66-4d01-a662-63514227f04e"
+    url_poster: "https://img.mediux.io/assets/original/2d74542d-7a66-4d01-a662-63514227f04e.jpg"
     url_background: "https://image.tmdb.org/t/p/original/sCv97nXYJhoLrTgGHFsMnqVDTcF.jpg"
     sort_title: "Hunger Games"
     summary: "A spark of defiance in a trapped girl becomes a fire that consumes an empire. From the blood-soaked arena where children fight for survival to the halls of power where tyrants tighten their grip, every tribute carries the weight of a revolution waiting to ignite. Through propaganda, sacrifice, and the unbearable cost of hope, the line between pawn and player dissolves until all that remains is the question of who will be left to build a world worth living in."

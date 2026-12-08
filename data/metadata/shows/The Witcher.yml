@@ -1,16 +1,16 @@
 # Posters from:
-# https://mediux.pro/sets/31656
+# https://mediux.io/sets/31656
 
 metadata:
 
   362696: # The Witcher (2019)
-    url_poster: "https://api.mediux.pro/assets/b4e300b2-75e9-45f8-8dc6-0603473c3eaf"
+    url_poster: "https://img.mediux.io/assets/original/b4e300b2-75e9-45f8-8dc6-0603473c3eaf.jpg"
     seasons:
       1:
-        url_poster: "https://api.mediux.pro/assets/ca35332d-9549-4824-a127-e4502e129f5a"
+        url_poster: "https://img.mediux.io/assets/original/ca35332d-9549-4824-a127-e4502e129f5a.jpg"
       2:
-        url_poster: "https://api.mediux.pro/assets/99511b6e-4251-435e-bf6c-d2f1ac7c093f"
+        url_poster: "https://img.mediux.io/assets/original/99511b6e-4251-435e-bf6c-d2f1ac7c093f.jpg"
       3:
-        url_poster: "https://api.mediux.pro/assets/c580c00e-11f0-4c4d-a6c6-1f4bcfa76779"
+        url_poster: "https://img.mediux.io/assets/original/c580c00e-11f0-4c4d-a6c6-1f4bcfa76779.jpg"
       4:
-        url_poster: "https://api.mediux.pro/assets/ccd592f8-e1dd-49f5-987e-5291380d4389"
+        url_poster: "https://img.mediux.io/assets/original/ccd592f8-e1dd-49f5-987e-5291380d4389.jpg"

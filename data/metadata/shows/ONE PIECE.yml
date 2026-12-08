@@ -1,12 +1,12 @@
 # Posters from:
-# https://mediux.pro/sets/31516
+# https://mediux.io/sets/31516
 
 metadata:
 
   392276: # ONE PIECE (2023)
-    url_poster: "https://api.mediux.pro/assets/6eb9b877-a95c-495a-8412-dc8841b452a2"
+    url_poster: "https://img.mediux.io/assets/original/6eb9b877-a95c-495a-8412-dc8841b452a2.jpg"
     seasons:
       1:
-        url_poster: "https://api.mediux.pro/assets/c647e948-2a2e-4b89-a21c-7c94c535ac29"
+        url_poster: "https://img.mediux.io/assets/original/c647e948-2a2e-4b89-a21c-7c94c535ac29.jpg"
       2:
-        url_poster: "https://api.mediux.pro/assets/69599524-05b7-40ff-987e-c3a83dbc2fce"
+        url_poster: "https://img.mediux.io/assets/original/69599524-05b7-40ff-987e-c3a83dbc2fce.jpg"

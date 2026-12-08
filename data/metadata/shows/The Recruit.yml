@@ -1,12 +1,12 @@
 # Posters from:
-# https://mediux.pro/sets/30098
+# https://mediux.io/sets/30098
 
 metadata:
 
   425260: # The Recruit (2022)
-    url_poster: "https://api.mediux.pro/assets/76ecc6fa-9ba7-4126-b563-0a55fab4fbbe"
+    url_poster: "https://img.mediux.io/assets/original/76ecc6fa-9ba7-4126-b563-0a55fab4fbbe.png"
     seasons:
       1:
-        url_poster: "https://api.mediux.pro/assets/a733be40-83b8-41a7-8e9b-a75e38396a3a"
+        url_poster: "https://img.mediux.io/assets/original/a733be40-83b8-41a7-8e9b-a75e38396a3a.png"
       2:
-        url_poster: "https://api.mediux.pro/assets/c2a0145d-cf07-4200-b89c-71a95dc1cd93"
+        url_poster: "https://img.mediux.io/assets/original/c2a0145d-cf07-4200-b89c-71a95dc1cd93.png"

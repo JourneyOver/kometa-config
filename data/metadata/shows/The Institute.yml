@@ -1,12 +1,12 @@
 # Posters from:
-# https://mediux.pro/sets/61664
+# https://mediux.io/sets/61664
 
 metadata:
 
   451177: # The Institute (2025)
-    url_poster: "https://api.mediux.pro/assets/b831e1da-143f-40ea-a576-c9b0d6fafee6"
+    url_poster: "https://img.mediux.io/assets/original/b831e1da-143f-40ea-a576-c9b0d6fafee6.png"
     seasons:
       1:
-        url_poster: "https://api.mediux.pro/assets/77e4391e-4d61-4502-b96d-be9bd3e2cac3"
+        url_poster: "https://img.mediux.io/assets/original/77e4391e-4d61-4502-b96d-be9bd3e2cac3.png"
       2:
-        url_poster: "https://api.mediux.pro/assets/889993e8-0498-447f-b354-bb57dacf0ac7"
+        url_poster: "https://img.mediux.io/assets/original/889993e8-0498-447f-b354-bb57dacf0ac7.png"

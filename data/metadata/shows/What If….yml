@@ -1,15 +1,15 @@
 # Posters from:
-# https://mediux.pro/sets/3118
+# https://mediux.io/sets/3118
 
 metadata:
 
   367147: # What If…? (2021)
-    url_poster: "https://api.mediux.pro/assets/359f8d3a-a91b-4f13-ab55-30f8737ea5ab"
-    url_background: "https://api.mediux.pro/assets/0ed27830-a764-460a-adad-56024d3c37f8"
+    url_poster: "https://img.mediux.io/assets/original/359f8d3a-a91b-4f13-ab55-30f8737ea5ab.jpg"
+    url_background: "https://img.mediux.io/assets/original/0ed27830-a764-460a-adad-56024d3c37f8.jpg"
     seasons:
       1:
-        url_poster: "https://api.mediux.pro/assets/a27451b9-7922-4c85-bccb-77121ed21c18"
+        url_poster: "https://img.mediux.io/assets/original/a27451b9-7922-4c85-bccb-77121ed21c18.jpg"
       2:
-        url_poster: "https://api.mediux.pro/assets/ea735ff0-4716-4714-8b85-7351da03e16b"
+        url_poster: "https://img.mediux.io/assets/original/ea735ff0-4716-4714-8b85-7351da03e16b.jpg"
       3:
-        url_poster: "https://api.mediux.pro/assets/3709ac52-6f6d-4b09-b9dc-0577957404b5"
+        url_poster: "https://img.mediux.io/assets/original/3709ac52-6f6d-4b09-b9dc-0577957404b5.jpg"

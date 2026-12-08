@@ -1,5 +1,5 @@
 # Poster from:
-# https://mediux.pro/sets/12339
+# https://mediux.io/sets/12339
 
 external_templates:
   - file: data/_templates.yml
@@ -8,7 +8,7 @@ collections:
 
   "The Nut Job":
     template: { name: Collection, collection: 464308, order: release }
-    url_poster: "https://api.mediux.pro/assets/1fd97419-0a2d-4316-bd08-08412864b6da"
+    url_poster: "https://img.mediux.io/assets/original/1fd97419-0a2d-4316-bd08-08412864b6da.jpg"
     url_background: "https://image.tmdb.org/t/p/original/3ZTAW64G4WHrW7kTr8dutANgf7B.jpg"
     sort_title: "Nut Job"
     summary: "Surly never cared about anyone but himself, until the stash he chases turns out to be the only thing standing between a whole park of animals and a starving winter. Banished and broke, the scrappiest squirrel in the city has to learn that a heist goes better with a crew, and that a home is worth far more than a stockpile. When a greedy mayor decides Liberty Park looks better as an amusement park, that same ragtag bunch of animals turns their chaos into a fight to take back the only place that ever wanted them."

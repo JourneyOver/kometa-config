@@ -1,16 +1,16 @@
 # Posters from:
-# https://mediux.pro/sets/60113
+# https://mediux.io/sets/60113
 
 metadata:
 
   90: # Beverly Hills Cop (1984)
-    url_poster: "https://api.mediux.pro/assets/bf1ffd4c-ea3e-4e5d-9b09-d1f950a7d277"
+    url_poster: "https://img.mediux.io/assets/original/bf1ffd4c-ea3e-4e5d-9b09-d1f950a7d277.png"
 
   96: # Beverly Hills Cop II (1987)
-    url_poster: "https://api.mediux.pro/assets/cdfe9bcb-53ab-4b1d-9cbb-1e8c1a0bc36e"
+    url_poster: "https://img.mediux.io/assets/original/cdfe9bcb-53ab-4b1d-9cbb-1e8c1a0bc36e.png"
 
   306: # Beverly Hills Cop III (1994)
-    url_poster: "https://api.mediux.pro/assets/9088068b-d46c-4cee-ba8f-66c94347678b"
+    url_poster: "https://img.mediux.io/assets/original/9088068b-d46c-4cee-ba8f-66c94347678b.png"
 
   280180: # Beverly Hills Cop: Axel F (2024)
-    url_poster: "https://api.mediux.pro/assets/95b5b59c-8acd-47bc-9683-63c366b3a3db"
+    url_poster: "https://img.mediux.io/assets/original/95b5b59c-8acd-47bc-9683-63c366b3a3db.png"

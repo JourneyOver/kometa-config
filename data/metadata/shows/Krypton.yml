@@ -1,14 +1,14 @@
 # Posters from:
-# https://mediux.pro/sets/59995
+# https://mediux.io/sets/59995
 
 metadata:
 
   328599: # Krypton (2018)
-    url_poster: "https://api.mediux.pro/assets/1bc3a8e4-65a6-4b74-977f-f8ef2bb91a88"
+    url_poster: "https://img.mediux.io/assets/original/1bc3a8e4-65a6-4b74-977f-f8ef2bb91a88.png"
     seasons:
 #      0:
-#        url_poster: "https://api.mediux.pro/assets/0307977c-1160-4758-a793-47d3ce3d05c8"
+#        url_poster: "https://img.mediux.io/assets/original/0307977c-1160-4758-a793-47d3ce3d05c8.png"
       1:
-        url_poster: "https://api.mediux.pro/assets/f8b67ca1-3c86-4975-9e59-7140fc8295ee"
+        url_poster: "https://img.mediux.io/assets/original/f8b67ca1-3c86-4975-9e59-7140fc8295ee.png"
       2:
-        url_poster: "https://api.mediux.pro/assets/5515368b-61a1-4d8b-a88b-d1402f63224c"
+        url_poster: "https://img.mediux.io/assets/original/5515368b-61a1-4d8b-a88b-d1402f63224c.png"

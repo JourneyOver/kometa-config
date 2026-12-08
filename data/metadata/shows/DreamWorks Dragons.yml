@@ -1,10 +1,10 @@
 # Posters from:
-# https://mediux.pro/sets/60034
+# https://mediux.io/sets/60034
 
 metadata:
 
   261202: # DreamWorks Dragons (2012)
-    url_poster: "https://api.mediux.pro/assets/3b8a5722-9b7e-43b4-8261-f205b1352f62"
+    url_poster: "https://img.mediux.io/assets/original/3b8a5722-9b7e-43b4-8261-f205b1352f62.png"
     seasons:
       1:
         url_poster: "https://api.mediux.pro/assets/2e4fcda1-0190-4c90-a59d-08bcfdcb0e7e"

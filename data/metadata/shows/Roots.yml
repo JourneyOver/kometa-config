@@ -1,10 +1,10 @@
 # Posters from:
-# https://mediux.pro/sets/64704
+# https://mediux.io/sets/64704
 
 metadata:
 
   307474: # Roots (2016)
-    url_poster: "https://api.mediux.pro/assets/d2d9421c-3b5d-4fe3-ba33-46de9ef8d052"
+    url_poster: "https://img.mediux.io/assets/original/d2d9421c-3b5d-4fe3-ba33-46de9ef8d052.png"
     seasons:
       1:
-        url_poster: "https://api.mediux.pro/assets/2b7b7ed3-181b-4f14-b03d-df7fd68ffa1b"
+        url_poster: "https://img.mediux.io/assets/original/2b7b7ed3-181b-4f14-b03d-df7fd68ffa1b.png"

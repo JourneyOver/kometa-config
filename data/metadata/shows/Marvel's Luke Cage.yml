@@ -1,13 +1,13 @@
 # Posters from:
-# https://mediux.pro/sets/3042
+# https://mediux.io/sets/3042
 
 metadata:
 
   304219: # Marvel's Luke Cage (2016)
-    url_poster: "https://api.mediux.pro/assets/2bb061af-d27f-45cb-853c-fa31220df600"
-    url_background: "https://api.mediux.pro/assets/0c6d8d0b-14a9-40a0-ad93-32a302797131"
+    url_poster: "https://img.mediux.io/assets/original/2bb061af-d27f-45cb-853c-fa31220df600.png"
+    url_background: "https://img.mediux.io/assets/original/0c6d8d0b-14a9-40a0-ad93-32a302797131.jpg"
     seasons:
       1:
-        url_poster: "https://api.mediux.pro/assets/0d890573-1b1c-4c35-a3b9-7f9c88871591"
+        url_poster: "https://img.mediux.io/assets/original/0d890573-1b1c-4c35-a3b9-7f9c88871591.png"
       2:
-        url_poster: "https://api.mediux.pro/assets/6ad76e9b-6870-479a-96d2-a2bf1c01df89"
+        url_poster: "https://img.mediux.io/assets/original/6ad76e9b-6870-479a-96d2-a2bf1c01df89.png"

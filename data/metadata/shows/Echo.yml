@@ -1,11 +1,11 @@
 # Posters from:
-# https://mediux.pro/sets/3107
+# https://mediux.io/sets/3107
 
 metadata:
 
   412431: # Echo (2024)
-    url_poster: "https://api.mediux.pro/assets/930ed32b-aa4f-42d5-a115-dc49cd451792"
-    url_background: "https://api.mediux.pro/assets/fc0630cc-4373-4658-b180-4cebbfdd0a54"
+    url_poster: "https://img.mediux.io/assets/original/930ed32b-aa4f-42d5-a115-dc49cd451792.jpg"
+    url_background: "https://img.mediux.io/assets/original/fc0630cc-4373-4658-b180-4cebbfdd0a54.jpg"
     seasons:
       1:
-        url_poster: "https://api.mediux.pro/assets/bdb71a5a-1e49-4884-92e2-de7602eed5fa"
+        url_poster: "https://img.mediux.io/assets/original/bdb71a5a-1e49-4884-92e2-de7602eed5fa.jpg"

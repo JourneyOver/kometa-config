@@ -1,13 +1,13 @@
 # Posters from:
-# https://mediux.pro/sets/60114
+# https://mediux.io/sets/60114
 
 metadata:
 
   9600: # Big Momma's House (2000)
-    url_poster: "https://api.mediux.pro/assets/7ad2a529-d46a-4e69-9b87-21ecc9fc37bb"
+    url_poster: "https://img.mediux.io/assets/original/7ad2a529-d46a-4e69-9b87-21ecc9fc37bb.png"
 
   11565: # Big Momma's House 2 (2006)
-    url_poster: "https://api.mediux.pro/assets/0b50f7c8-6bbc-499c-9f91-5a5496cc444c"
+    url_poster: "https://img.mediux.io/assets/original/0b50f7c8-6bbc-499c-9f91-5a5496cc444c.png"
 
   38322: # Big Mommas: Like Father, Like Son (2011)
-    url_poster: "https://api.mediux.pro/assets/2bf02f33-8246-49d0-94f6-7c9f4b07c76e"
+    url_poster: "https://img.mediux.io/assets/original/2bf02f33-8246-49d0-94f6-7c9f4b07c76e.png"

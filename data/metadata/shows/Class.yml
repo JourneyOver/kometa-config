@@ -1,10 +1,10 @@
 # Posters from:
-# https://mediux.pro/sets/18367
+# https://mediux.io/sets/18367
 
 metadata:
 
   309893: # Class (2016)
-    url_poster: "https://api.mediux.pro/assets/eb58a6f0-10fe-4295-a8cb-a23346677444"
+    url_poster: "https://img.mediux.io/assets/original/eb58a6f0-10fe-4295-a8cb-a23346677444.jpg"
     seasons:
       1:
-        url_poster: "https://api.mediux.pro/assets/319fbfef-3e79-4617-9e77-da646a2a0207"
+        url_poster: "https://img.mediux.io/assets/original/319fbfef-3e79-4617-9e77-da646a2a0207.jpg"

@@ -1,12 +1,12 @@
 # Posters from:
-# https://mediux.pro/sets/1710
+# https://mediux.io/sets/1710
 
 metadata:
 
   404604: # ted (2024)
-    url_poster: "https://api.mediux.pro/assets/95b39d6e-a729-4f6e-8a8e-12a4c845715f"
+    url_poster: "https://img.mediux.io/assets/original/95b39d6e-a729-4f6e-8a8e-12a4c845715f.jpg"
     seasons:
       1:
-        url_poster: "https://api.mediux.pro/assets/e6794d34-a120-41aa-984a-cc2c3df21a77"
+        url_poster: "https://img.mediux.io/assets/original/e6794d34-a120-41aa-984a-cc2c3df21a77.jpg"
       2:
-        url_poster: "https://api.mediux.pro/assets/715943eb-f389-4579-97a6-2163157b8812"
+        url_poster: "https://img.mediux.io/assets/original/715943eb-f389-4579-97a6-2163157b8812.jpg"

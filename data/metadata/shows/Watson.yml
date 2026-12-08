@@ -1,12 +1,12 @@
 # Posters from:
-# https://mediux.pro/sets/60116
+# https://mediux.io/sets/60116
 
 metadata:
 
   444195: # Watson (2025)
-    url_poster: "https://api.mediux.pro/assets/eda5014e-2a72-4cd7-b581-2d5afc80b00a"
+    url_poster: "https://img.mediux.io/assets/original/eda5014e-2a72-4cd7-b581-2d5afc80b00a.png"
     seasons:
       1:
-        url_poster: "https://api.mediux.pro/assets/c0e13204-cece-420e-840b-ae6aa7f2fddc"
+        url_poster: "https://img.mediux.io/assets/original/c0e13204-cece-420e-840b-ae6aa7f2fddc.png"
       2:
-        url_poster: "https://api.mediux.pro/assets/b11c0234-e5f5-4443-9cfa-fb3f3a9dce8b"
+        url_poster: "https://img.mediux.io/assets/original/b11c0234-e5f5-4443-9cfa-fb3f3a9dce8b.png"

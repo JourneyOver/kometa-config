@@ -1,12 +1,12 @@
 # Posters from:
-# https://mediux.pro/sets/53978
+# https://mediux.io/sets/53978
 
 metadata:
 
   361585: # Blood & Treasure (2019)
-    url_poster: "https://api.mediux.pro/assets/515d8900-44d4-40b1-90b3-9873dae25b7f"
+    url_poster: "https://img.mediux.io/assets/original/515d8900-44d4-40b1-90b3-9873dae25b7f.png"
     seasons:
       1:
-        url_poster: "https://api.mediux.pro/assets/dd8e228d-162d-472b-a266-6b4cfefdb1aa"
+        url_poster: "https://img.mediux.io/assets/original/dd8e228d-162d-472b-a266-6b4cfefdb1aa.png"
       2:
-        url_poster: "https://api.mediux.pro/assets/9188b2ac-0639-4da1-aedd-9c2b39e4f36e"
+        url_poster: "https://img.mediux.io/assets/original/9188b2ac-0639-4da1-aedd-9c2b39e4f36e.png"

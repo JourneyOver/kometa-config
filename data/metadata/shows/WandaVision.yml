@@ -1,11 +1,11 @@
 # Posters from:
-# https://mediux.pro/sets/3117
+# https://mediux.io/sets/3117
 
 metadata:
 
   362392: # WandaVision (2021)
-    url_poster: "https://api.mediux.pro/assets/20f525ea-5747-405e-9a41-37b246508e1f"
-    url_background: "https://api.mediux.pro/assets/27332d90-cdd4-43ad-aece-df652fe5944d"
+    url_poster: "https://img.mediux.io/assets/original/20f525ea-5747-405e-9a41-37b246508e1f.jpg"
+    url_background: "https://img.mediux.io/assets/original/27332d90-cdd4-43ad-aece-df652fe5944d.jpg"
     seasons:
       1:
-        url_poster: "https://api.mediux.pro/assets/1f255074-b08a-450e-b707-984041965005"
+        url_poster: "https://img.mediux.io/assets/original/1f255074-b08a-450e-b707-984041965005.jpg"

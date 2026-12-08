@@ -1,5 +1,5 @@
 # Poster from:
-# https://mediux.pro/sets/22966
+# https://mediux.io/sets/22966
 
 external_templates:
   - file: data/_templates.yml
@@ -8,6 +8,6 @@ collections:
 
   "Finding Nemo":
     template: { name: Collection, collection: 137697, order: release }
-    url_poster: "https://api.mediux.pro/assets/929f5535-e30b-4f91-9eea-8fa0f66544cd"
+    url_poster: "https://img.mediux.io/assets/original/929f5535-e30b-4f91-9eea-8fa0f66544cd.png"
     url_background: "https://image.tmdb.org/t/p/original/yzqaKAhglTrkeOfuIXYYArf0WnA.jpg"
     summary: "In the vibrant depths of the ocean, an overprotective clownfish embarks on a daring quest to rescue his son, encountering an array of unforgettable marine life and hidden dangers. The adventure deepens when a determined blue tang sets out on her own journey to rediscover her roots, forging unexpected bonds along the way. These underwater escapades celebrate the enduring magic of family, friendship, and the wonders of a mysterious aquatic world."

@@ -1,14 +1,14 @@
 # Posters from:
-# https://mediux.pro/sets/39601
+# https://mediux.io/sets/39601
 
 metadata:
 
   358805: # Hazbin Hotel (2024)
-    url_poster: "https://api.mediux.pro/assets/a5822de6-e976-488d-93e5-e82951dd3c00"
+    url_poster: "https://img.mediux.io/assets/original/a5822de6-e976-488d-93e5-e82951dd3c00.jpg"
     seasons:
 #      0:
-#        url_poster: "https://api.mediux.pro/assets/0646d912-b8f4-4139-bc29-c946ae76747b"
+#        url_poster: "https://img.mediux.io/assets/original/0646d912-b8f4-4139-bc29-c946ae76747b.jpg"
       1:
-        url_poster: "https://api.mediux.pro/assets/08ae6071-37cd-4e28-bb18-3606bc4e0e57"
+        url_poster: "https://img.mediux.io/assets/original/08ae6071-37cd-4e28-bb18-3606bc4e0e57.jpg"
       2:
-        url_poster: "https://api.mediux.pro/assets/4958dfc2-072b-427c-aff8-4412361f4f6a"
+        url_poster: "https://img.mediux.io/assets/original/4958dfc2-072b-427c-aff8-4412361f4f6a.jpg"

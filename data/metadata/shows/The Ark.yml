@@ -1,14 +1,14 @@
 # Posters from:
-# https://mediux.pro/sets/56917
+# https://mediux.io/sets/56917
 
 metadata:
 
   415089: # The Ark (2023)
-    url_poster: "https://api.mediux.pro/assets/e6434e9d-93f5-4798-8140-6d9ddee85a25"
+    url_poster: "https://img.mediux.io/assets/original/e6434e9d-93f5-4798-8140-6d9ddee85a25.png"
     seasons:
       1:
-        url_poster: "https://api.mediux.pro/assets/82100a55-4520-435a-8360-7855f544a716"
+        url_poster: "https://img.mediux.io/assets/original/82100a55-4520-435a-8360-7855f544a716.png"
       2:
-        url_poster: "https://api.mediux.pro/assets/a72356be-896b-4a7e-8636-ac82bb71cba1"
+        url_poster: "https://img.mediux.io/assets/original/a72356be-896b-4a7e-8636-ac82bb71cba1.png"
       3:
-        url_poster: "https://api.mediux.pro/assets/99d1ab15-edbc-42c2-a3de-b68cb9728299"
+        url_poster: "https://img.mediux.io/assets/original/99d1ab15-edbc-42c2-a3de-b68cb9728299.png"

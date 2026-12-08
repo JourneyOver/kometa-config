@@ -1,18 +1,18 @@
 # Posters from:
-# https://mediux.pro/sets/58458
+# https://mediux.io/sets/58458
 
 metadata:
 
   70851: # Stargate Atlantis (2004)
-    url_poster: "https://api.mediux.pro/assets/53ce524e-370d-4319-93b0-bc7197cc4a65"
+    url_poster: "https://img.mediux.io/assets/original/53ce524e-370d-4319-93b0-bc7197cc4a65.png"
     seasons:
       1:
-        url_poster: "https://api.mediux.pro/assets/52690974-dc2d-4294-9dda-e213594fb262"
+        url_poster: "https://img.mediux.io/assets/original/52690974-dc2d-4294-9dda-e213594fb262.png"
       2:
-        url_poster: "https://api.mediux.pro/assets/3d3e0242-c29c-4b30-b56f-fa903a84ad0b"
+        url_poster: "https://img.mediux.io/assets/original/3d3e0242-c29c-4b30-b56f-fa903a84ad0b.png"
       3:
-        url_poster: "https://api.mediux.pro/assets/ab50a508-8a80-474a-8b6d-51291ba557dd"
+        url_poster: "https://img.mediux.io/assets/original/ab50a508-8a80-474a-8b6d-51291ba557dd.png"
       4:
-        url_poster: "https://api.mediux.pro/assets/fb74c313-f3f3-41c3-8e27-a67d7d0008e7"
+        url_poster: "https://img.mediux.io/assets/original/fb74c313-f3f3-41c3-8e27-a67d7d0008e7.png"
       5:
-        url_poster: "https://api.mediux.pro/assets/aea15b66-ad30-472b-b1f2-b0fcf445e390"
+        url_poster: "https://img.mediux.io/assets/original/aea15b66-ad30-472b-b1f2-b0fcf445e390.png"

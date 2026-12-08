@@ -1,10 +1,10 @@
 # Posters from:
-# https://mediux.pro/sets/58722
+# https://mediux.io/sets/58722
 
 metadata:
 
   463308: # Dutton Ranch (2026)
-    url_poster: "https://api.mediux.pro/assets/71cdc9cc-a9d4-455c-b345-8b0ba5b99bbe"
+    url_poster: "https://img.mediux.io/assets/original/71cdc9cc-a9d4-455c-b345-8b0ba5b99bbe.png"
     seasons:
       1:
-        url_poster: "https://api.mediux.pro/assets/cadf4d1d-7ca5-43f3-a847-86084f14c6ce"
+        url_poster: "https://img.mediux.io/assets/original/cadf4d1d-7ca5-43f3-a847-86084f14c6ce.png"

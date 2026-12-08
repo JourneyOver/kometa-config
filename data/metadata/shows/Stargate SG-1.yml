@@ -1,28 +1,28 @@
 # Posters from:
-# https://mediux.pro/sets/58456
+# https://mediux.io/sets/58456
 
 metadata:
 
   72449: # Stargate SG-1 (1997)
-    url_poster: "https://api.mediux.pro/assets/91afeb16-8b1a-4e4f-a0ec-00b698472f2c"
+    url_poster: "https://img.mediux.io/assets/original/91afeb16-8b1a-4e4f-a0ec-00b698472f2c.png"
     seasons:
       1:
-        url_poster: "https://api.mediux.pro/assets/78d93fec-8398-403b-9cac-18330b79eae0"
+        url_poster: "https://img.mediux.io/assets/original/78d93fec-8398-403b-9cac-18330b79eae0.png"
       2:
-        url_poster: "https://api.mediux.pro/assets/be09e8ea-c472-4431-872f-62ef0d8d6042"
+        url_poster: "https://img.mediux.io/assets/original/be09e8ea-c472-4431-872f-62ef0d8d6042.png"
       3:
-        url_poster: "https://api.mediux.pro/assets/cf9b0698-4744-4e60-bf95-47f8a1e4f7b6"
+        url_poster: "https://img.mediux.io/assets/original/cf9b0698-4744-4e60-bf95-47f8a1e4f7b6.png"
       4:
-        url_poster: "https://api.mediux.pro/assets/1edb71b2-fb97-43b2-98c4-2d02c8dac510"
+        url_poster: "https://img.mediux.io/assets/original/1edb71b2-fb97-43b2-98c4-2d02c8dac510.png"
       5:
-        url_poster: "https://api.mediux.pro/assets/5a6a5139-740c-4ab8-9d0b-1605b7acec2f"
+        url_poster: "https://img.mediux.io/assets/original/5a6a5139-740c-4ab8-9d0b-1605b7acec2f.png"
       6:
-        url_poster: "https://api.mediux.pro/assets/d09ddeb7-9f5c-4a49-adce-5515c8fb1f91"
+        url_poster: "https://img.mediux.io/assets/original/d09ddeb7-9f5c-4a49-adce-5515c8fb1f91.png"
       7:
-        url_poster: "https://api.mediux.pro/assets/a06de662-e684-492e-b01f-3ff47a7f68ce"
+        url_poster: "https://img.mediux.io/assets/original/a06de662-e684-492e-b01f-3ff47a7f68ce.png"
       8:
-        url_poster: "https://api.mediux.pro/assets/00961ea1-83ce-4c86-b321-f1272b00f375"
+        url_poster: "https://img.mediux.io/assets/original/00961ea1-83ce-4c86-b321-f1272b00f375.png"
       9:
-        url_poster: "https://api.mediux.pro/assets/ba844a59-930e-48c6-b2b0-d5a861650bee"
+        url_poster: "https://img.mediux.io/assets/original/ba844a59-930e-48c6-b2b0-d5a861650bee.png"
       10:
-        url_poster: "https://api.mediux.pro/assets/28fbfcf3-0c99-4b04-a8dd-cc4625c837ea"
+        url_poster: "https://img.mediux.io/assets/original/28fbfcf3-0c99-4b04-a8dd-cc4625c837ea.png"

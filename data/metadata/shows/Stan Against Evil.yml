@@ -1,14 +1,14 @@
 # Posters from:
-# https://mediux.pro/sets/60160
+# https://mediux.io/sets/60160
 
 metadata:
 
   315153: # Stan Against Evil (2016)
-    url_poster: "https://api.mediux.pro/assets/f8e6f194-168e-4bda-8817-43b5bb3fd484"
+    url_poster: "https://img.mediux.io/assets/original/f8e6f194-168e-4bda-8817-43b5bb3fd484.png"
     seasons:
       1:
-        url_poster: "https://api.mediux.pro/assets/d57989f7-105c-4673-9dbb-1b9d340981c4"
+        url_poster: "https://img.mediux.io/assets/original/d57989f7-105c-4673-9dbb-1b9d340981c4.png"
       2:
-        url_poster: "https://api.mediux.pro/assets/feba5261-a004-43a2-beb2-06638d280cc7"
+        url_poster: "https://img.mediux.io/assets/original/feba5261-a004-43a2-beb2-06638d280cc7.png"
       3:
-        url_poster: "https://api.mediux.pro/assets/87f98065-9749-416e-84cb-d350970b7111"
+        url_poster: "https://img.mediux.io/assets/original/87f98065-9749-416e-84cb-d350970b7111.png"

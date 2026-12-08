@@ -1,10 +1,10 @@
 # Posters from:
-# https://mediux.pro/sets/7258
+# https://mediux.io/sets/7258
 
 metadata:
 
   411314: # Tales of the Walking Dead (2022)
-    url_poster: "https://api.mediux.pro/assets/55ba6bfe-ac47-4b5a-87d9-008ed2a33cf6"
+    url_poster: "https://img.mediux.io/assets/original/55ba6bfe-ac47-4b5a-87d9-008ed2a33cf6.jpg"
     seasons:
       1:
-        url_poster: "https://api.mediux.pro/assets/cb74340e-eaf2-4b8d-ae0a-3e89e531c8f5"
+        url_poster: "https://img.mediux.io/assets/original/cb74340e-eaf2-4b8d-ae0a-3e89e531c8f5.jpg"

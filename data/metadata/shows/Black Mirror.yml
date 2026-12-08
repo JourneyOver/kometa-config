@@ -1,10 +1,10 @@
 # Posters from:
-# https://mediux.pro/sets/57033
+# https://mediux.io/sets/57033
 
 metadata:
 
   253463: # Black Mirror (2011)
-    url_poster: "https://api.mediux.pro/assets/7c099106-1abb-430f-b1e8-4e0e880fa01a"
+    url_poster: "https://img.mediux.io/assets/original/7c099106-1abb-430f-b1e8-4e0e880fa01a.png"
     seasons:
       0:
         url_poster: "https://api.mediux.pro/assets/ba6b99a8-fc83-4206-94d6-ed90b4f4e3a8"

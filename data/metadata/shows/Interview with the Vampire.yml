@@ -1,10 +1,10 @@
 # Posters from:
-# https://mediux.pro/sets/52484
+# https://mediux.io/sets/52484
 
 metadata:
 
   405535: # Interview with the Vampire (2022)
-    url_poster: "https://api.mediux.pro/assets/0535e127-3c5d-4966-9cd7-277934c041d0"
+    url_poster: "https://img.mediux.io/assets/original/0535e127-3c5d-4966-9cd7-277934c041d0.png"
     seasons:
       1:
         url_poster: "https://api.mediux.pro/assets/a8bbd2e7-3948-4cea-b89d-3d0488de47b8"

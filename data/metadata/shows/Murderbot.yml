@@ -1,10 +1,10 @@
 # Posters from:
-# https://mediux.pro/sets/32934
+# https://mediux.io/sets/32934
 
 metadata:
 
   443396: # Murderbot (2025)
-    url_poster: "https://api.mediux.pro/assets/ffe2a461-bb20-4e0d-814c-48ad4ccbae2a"
+    url_poster: "https://img.mediux.io/assets/original/ffe2a461-bb20-4e0d-814c-48ad4ccbae2a.jpg"
     seasons:
       1:
-        url_poster: "https://api.mediux.pro/assets/57d5164b-d73d-4d7c-aa19-98eb442dff2c"
+        url_poster: "https://img.mediux.io/assets/original/57d5164b-d73d-4d7c-aa19-98eb442dff2c.jpg"

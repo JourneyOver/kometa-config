@@ -1,12 +1,12 @@
 # Posters from:
-# https://mediux.pro/sets/58560
+# https://mediux.io/sets/58560
 
 metadata:
 
   435926: # Average Joe (2023)
-    url_poster: "https://api.mediux.pro/assets/dd34acf2-64fb-49d6-93c7-4fd96456457d"
+    url_poster: "https://img.mediux.io/assets/original/dd34acf2-64fb-49d6-93c7-4fd96456457d.png"
     seasons:
       1:
-        url_poster: "https://api.mediux.pro/assets/3d146ef2-5eb6-4031-baca-42290eaffff0"
+        url_poster: "https://img.mediux.io/assets/original/3d146ef2-5eb6-4031-baca-42290eaffff0.png"
       2:
-        url_poster: "https://api.mediux.pro/assets/56cb21af-638d-4160-861a-0a756faef581"
+        url_poster: "https://img.mediux.io/assets/original/56cb21af-638d-4160-861a-0a756faef581.png"

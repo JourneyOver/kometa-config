@@ -1,11 +1,11 @@
 # Posters from:
-# https://mediux.pro/sets/3116
+# https://mediux.io/sets/3116
 
 metadata:
 
   362496: # The Falcon and the Winter Soldier (2021)
-    url_poster: "https://api.mediux.pro/assets/73404640-a6a1-416b-8f3a-d1c6cd918c18"
-    url_background: "https://api.mediux.pro/assets/6deb3e33-3193-46fc-8c1e-9a89ac505a42"
+    url_poster: "https://img.mediux.io/assets/original/73404640-a6a1-416b-8f3a-d1c6cd918c18.jpg"
+    url_background: "https://img.mediux.io/assets/original/6deb3e33-3193-46fc-8c1e-9a89ac505a42.jpg"
     seasons:
       1:
-        url_poster: "https://api.mediux.pro/assets/3e171adb-ed47-489d-b3bb-d08f865d8cd1"
+        url_poster: "https://img.mediux.io/assets/original/3e171adb-ed47-489d-b3bb-d08f865d8cd1.jpg"

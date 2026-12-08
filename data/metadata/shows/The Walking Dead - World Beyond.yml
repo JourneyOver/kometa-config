@@ -1,12 +1,12 @@
 # Posters from:
-# https://mediux.pro/sets/7259
+# https://mediux.io/sets/7259
 
 metadata:
 
   372787: # The Walking Dead: World Beyond (2020)
-    url_poster: "https://api.mediux.pro/assets/c62c6fec-5b16-4bfb-a256-d0c65f896f77"
+    url_poster: "https://img.mediux.io/assets/original/c62c6fec-5b16-4bfb-a256-d0c65f896f77.jpg"
     seasons:
       1:
-        url_poster: "https://api.mediux.pro/assets/d365b7b1-cad0-4979-9b45-f3005a37ec26"
+        url_poster: "https://img.mediux.io/assets/original/d365b7b1-cad0-4979-9b45-f3005a37ec26.jpg"
       2:
-        url_poster: "https://api.mediux.pro/assets/07dea2ff-52b3-41da-a9c4-6dc30e6dc0f9"
+        url_poster: "https://img.mediux.io/assets/original/07dea2ff-52b3-41da-a9c4-6dc30e6dc0f9.jpg"

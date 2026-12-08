@@ -1,12 +1,12 @@
 # Posters from:
-# https://mediux.pro/sets/39081
+# https://mediux.io/sets/39081
 
 metadata:
 
   449708: # Sheriff Country (2025)
-    url_poster: "https://api.mediux.pro/assets/af712dd3-10a6-45e7-b3df-1ccd666fba28"
+    url_poster: "https://img.mediux.io/assets/original/af712dd3-10a6-45e7-b3df-1ccd666fba28.jpg"
     seasons:
       1:
-        url_poster: "https://api.mediux.pro/assets/17d83ded-d335-48da-bd68-971cb2b20f7b"
+        url_poster: "https://img.mediux.io/assets/original/17d83ded-d335-48da-bd68-971cb2b20f7b.jpg"
       2:
-        url_poster: "https://api.mediux.pro/assets/847a7025-525c-4bde-a246-a799f460228a"
+        url_poster: "https://img.mediux.io/assets/original/847a7025-525c-4bde-a246-a799f460228a.jpg"

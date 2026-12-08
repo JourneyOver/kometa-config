@@ -1,12 +1,12 @@
 # Posters from:
-# https://mediux.pro/sets/31505
+# https://mediux.io/sets/31505
 
 metadata:
 
   446831: # MobLand (2025)
-    url_poster: "https://api.mediux.pro/assets/fe5cfbee-68d4-4f4e-a7dd-02bc893c499b"
+    url_poster: "https://img.mediux.io/assets/original/fe5cfbee-68d4-4f4e-a7dd-02bc893c499b.jpg"
     seasons:
       1:
-        url_poster: "https://api.mediux.pro/assets/002fcda5-400a-4a79-97ec-c445726d6dd3"
+        url_poster: "https://img.mediux.io/assets/original/002fcda5-400a-4a79-97ec-c445726d6dd3.jpg"
       2:
-        url_poster: "https://api.mediux.pro/assets/2d69cef1-bcc1-4131-8336-c304acf8ed9a"
+        url_poster: "https://img.mediux.io/assets/original/2d69cef1-bcc1-4131-8336-c304acf8ed9a.jpg"

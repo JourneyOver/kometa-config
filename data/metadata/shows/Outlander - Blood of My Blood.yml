@@ -1,14 +1,14 @@
 # Posters from:
-# https://mediux.pro/sets/59962
+# https://mediux.io/sets/59962
 
 metadata:
 
   429964: # Outlander: Blood of My Blood (2025)
-    url_poster: "https://api.mediux.pro/assets/9890d569-427e-4366-90ec-24354df6cf6a"
+    url_poster: "https://img.mediux.io/assets/original/9890d569-427e-4366-90ec-24354df6cf6a.png"
     seasons:
 #      0:
-#        url_poster: "https://api.mediux.pro/assets/90f45f2d-84d1-4656-a31d-332a8c4a6291"
+#        url_poster: "https://img.mediux.io/assets/original/90f45f2d-84d1-4656-a31d-332a8c4a6291.png"
       1:
-        url_poster: "https://api.mediux.pro/assets/88c3c5e9-daff-4595-9f28-fbb5eb4a63d1"
+        url_poster: "https://img.mediux.io/assets/original/88c3c5e9-daff-4595-9f28-fbb5eb4a63d1.png"
       2:
-        url_poster: "https://api.mediux.pro/assets/91af2a91-fa07-4a54-8114-b141cc69496f"
+        url_poster: "https://img.mediux.io/assets/original/91af2a91-fa07-4a54-8114-b141cc69496f.png"

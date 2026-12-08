@@ -1,12 +1,12 @@
 # Posters from:
-# https://mediux.pro/sets/42829
+# https://mediux.io/sets/42829
 
 metadata:
 
   462856: # CIA (2026)
-    url_poster: "https://api.mediux.pro/assets/13e3c0d0-32f3-4547-bcb7-4403f5b74915"
+    url_poster: "https://img.mediux.io/assets/original/13e3c0d0-32f3-4547-bcb7-4403f5b74915.jpg"
     seasons:
       1:
-        url_poster: "https://api.mediux.pro/assets/5d8d3421-7b94-47b0-8409-d617f410f824"
+        url_poster: "https://img.mediux.io/assets/original/5d8d3421-7b94-47b0-8409-d617f410f824.jpg"
       2:
-        url_poster: "https://api.mediux.pro/assets/2951e677-fe6f-426e-9cb2-910f5717a596"
+        url_poster: "https://img.mediux.io/assets/original/2951e677-fe6f-426e-9cb2-910f5717a596.jpg"

@@ -1,19 +1,19 @@
 # Posters from:
-# https://mediux.pro/sets/16102
+# https://mediux.io/sets/16102
 
 metadata:
 
   79511: # Torchwood (2006)
-    url_poster: "https://api.mediux.pro/assets/debc15f7-a3d3-4cb6-b8a7-50dd774bb3d2"
-    url_background: "https://api.mediux.pro/assets/60799c38-1e72-4aaf-81fd-62a7c94ee1fa"
+    url_poster: "https://img.mediux.io/assets/original/debc15f7-a3d3-4cb6-b8a7-50dd774bb3d2.jpg"
+    url_background: "https://img.mediux.io/assets/original/60799c38-1e72-4aaf-81fd-62a7c94ee1fa.jpg"
     seasons:
 #      0:
-#        url_poster: "https://api.mediux.pro/assets/ed1c62dc-1a50-4585-a38e-7825fed0a923"
+#        url_poster: "https://img.mediux.io/assets/original/ed1c62dc-1a50-4585-a38e-7825fed0a923.jpg"
       1:
-        url_poster: "https://api.mediux.pro/assets/fc03d8ee-ff3d-4382-92c1-724a77ec9557"
+        url_poster: "https://img.mediux.io/assets/original/fc03d8ee-ff3d-4382-92c1-724a77ec9557.jpg"
       2:
-        url_poster: "https://api.mediux.pro/assets/8d8bfdb4-6c5c-4b38-a16a-6876e698e6d2"
+        url_poster: "https://img.mediux.io/assets/original/8d8bfdb4-6c5c-4b38-a16a-6876e698e6d2.jpg"
       3:
-        url_poster: "https://api.mediux.pro/assets/15c1cf7a-39a5-4c4e-a437-bfb61ea732a0"
+        url_poster: "https://img.mediux.io/assets/original/15c1cf7a-39a5-4c4e-a437-bfb61ea732a0.jpg"
       4:
-        url_poster: "https://api.mediux.pro/assets/1e12a36f-c648-4655-844f-a93f41b2d0d8"
+        url_poster: "https://img.mediux.io/assets/original/1e12a36f-c648-4655-844f-a93f41b2d0d8.jpg"

@@ -1,10 +1,10 @@
 # Posters from:
-# https://mediux.pro/sets/28639
+# https://mediux.io/sets/28639
 
 metadata:
 
   448175: # Earth Abides (2024)
-    url_poster: "https://api.mediux.pro/assets/27053cb4-0bd5-4c14-b1d7-38a37d1e43b2"
+    url_poster: "https://img.mediux.io/assets/original/27053cb4-0bd5-4c14-b1d7-38a37d1e43b2.jpg"
     seasons:
       1:
-        url_poster: "https://api.mediux.pro/assets/54393af9-a649-4752-9361-138005b3c9fc"
+        url_poster: "https://img.mediux.io/assets/original/54393af9-a649-4752-9361-138005b3c9fc.jpg"

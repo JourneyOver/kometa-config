@@ -1,14 +1,14 @@
 # Posters from:
-# https://mediux.pro/sets/59624
+# https://mediux.io/sets/59624
 
 metadata:
 
   269550: # Bitten (2014)
-    url_poster: "https://api.mediux.pro/assets/f7fa9fab-fa46-4370-8043-27aa5d84d882"
+    url_poster: "https://img.mediux.io/assets/original/f7fa9fab-fa46-4370-8043-27aa5d84d882.png"
     seasons:
       1:
-        url_poster: "https://api.mediux.pro/assets/f0aa4f23-4120-49fb-ad6f-a8b028062555"
+        url_poster: "https://img.mediux.io/assets/original/f0aa4f23-4120-49fb-ad6f-a8b028062555.png"
       2:
-        url_poster: "https://api.mediux.pro/assets/7351335e-8245-4887-99f2-b7af2611f44d"
+        url_poster: "https://img.mediux.io/assets/original/7351335e-8245-4887-99f2-b7af2611f44d.png"
       3:
-        url_poster: "https://api.mediux.pro/assets/ef7fca99-4435-4081-8b3d-4f51f7e1231b"
+        url_poster: "https://img.mediux.io/assets/original/ef7fca99-4435-4081-8b3d-4f51f7e1231b.png"

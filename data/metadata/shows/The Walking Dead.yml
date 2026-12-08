@@ -1,32 +1,32 @@
 # Posters from:
-# https://mediux.pro/sets/7260
+# https://mediux.io/sets/7260
 
 metadata:
 
   153021: # The Walking Dead (2010)
-    url_poster: "https://api.mediux.pro/assets/f2ff841c-3c1e-444d-9116-1c8f100658fc"
+    url_poster: "https://img.mediux.io/assets/original/f2ff841c-3c1e-444d-9116-1c8f100658fc.jpg"
     seasons:
 #      0:
-#        url_poster: "https://api.mediux.pro/assets/3185a690-f3ab-4393-b0d2-44cdf5324a64"
+#        url_poster: "https://img.mediux.io/assets/original/3185a690-f3ab-4393-b0d2-44cdf5324a64.jpg"
       1:
-        url_poster: "https://api.mediux.pro/assets/6eae809c-f193-4456-b976-08afab994bb0"
+        url_poster: "https://img.mediux.io/assets/original/6eae809c-f193-4456-b976-08afab994bb0.jpg"
       2:
-        url_poster: "https://api.mediux.pro/assets/5ea82989-1365-497c-8f64-480d102d762e"
+        url_poster: "https://img.mediux.io/assets/original/5ea82989-1365-497c-8f64-480d102d762e.jpg"
       3:
-        url_poster: "https://api.mediux.pro/assets/b08d382a-df5a-4a9d-8af4-85f4953618cd"
+        url_poster: "https://img.mediux.io/assets/original/b08d382a-df5a-4a9d-8af4-85f4953618cd.jpg"
       4:
-        url_poster: "https://api.mediux.pro/assets/c4c8c0a4-6118-4872-80a6-70c28e066f7a"
+        url_poster: "https://img.mediux.io/assets/original/c4c8c0a4-6118-4872-80a6-70c28e066f7a.jpg"
       5:
-        url_poster: "https://api.mediux.pro/assets/872a5e9f-cd32-4577-b234-bd6f7610fa1f"
+        url_poster: "https://img.mediux.io/assets/original/872a5e9f-cd32-4577-b234-bd6f7610fa1f.jpg"
       6:
-        url_poster: "https://api.mediux.pro/assets/f041366d-ff07-498f-af0c-ec7ec401d67e"
+        url_poster: "https://img.mediux.io/assets/original/f041366d-ff07-498f-af0c-ec7ec401d67e.jpg"
       7:
-        url_poster: "https://api.mediux.pro/assets/ac8cc0c1-823d-49f1-8977-3b2b069034b1"
+        url_poster: "https://img.mediux.io/assets/original/ac8cc0c1-823d-49f1-8977-3b2b069034b1.jpg"
       8:
-        url_poster: "https://api.mediux.pro/assets/391a721b-b90d-46df-a34c-42a0f4f8992b"
+        url_poster: "https://img.mediux.io/assets/original/391a721b-b90d-46df-a34c-42a0f4f8992b.jpg"
       9:
-        url_poster: "https://api.mediux.pro/assets/5dcfcd4b-4f2d-442e-8f99-a8b98be17303"
+        url_poster: "https://img.mediux.io/assets/original/5dcfcd4b-4f2d-442e-8f99-a8b98be17303.jpg"
       10:
-        url_poster: "https://api.mediux.pro/assets/f3acb69b-ab54-4ecc-a132-c889ee52e4f7"
+        url_poster: "https://img.mediux.io/assets/original/f3acb69b-ab54-4ecc-a132-c889ee52e4f7.jpg"
       11:
-        url_poster: "https://api.mediux.pro/assets/68c7f1fa-583f-4b82-94f0-7b667968dff4"
+        url_poster: "https://img.mediux.io/assets/original/68c7f1fa-583f-4b82-94f0-7b667968dff4.jpg"

@@ -1,11 +1,11 @@
 # Posters from:
-# https://mediux.pro/sets/3038
+# https://mediux.io/sets/3038
 
 metadata:
 
   320558: # Marvel's Inhumans (2017)
-    url_poster: "https://api.mediux.pro/assets/273966b3-4141-4f12-a854-ef0513d0dfc4"
-    url_background: "https://api.mediux.pro/assets/6ac1b449-0d12-4bc4-ae27-8f2061142661"
+    url_poster: "https://img.mediux.io/assets/original/273966b3-4141-4f12-a854-ef0513d0dfc4.png"
+    url_background: "https://img.mediux.io/assets/original/6ac1b449-0d12-4bc4-ae27-8f2061142661.jpg"
     seasons:
       1:
-        url_poster: "https://api.mediux.pro/assets/e2eacd25-9696-4dc4-aa0f-bf6fabfc067c"
+        url_poster: "https://img.mediux.io/assets/original/e2eacd25-9696-4dc4-aa0f-bf6fabfc067c.png"

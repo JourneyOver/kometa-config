@@ -1,12 +1,12 @@
 # Posters from:
-# https://mediux.pro/sets/2452
+# https://mediux.io/sets/2452
 
 metadata:
 
   415840: # Goosebumps (2023)
-    url_poster: "https://api.mediux.pro/assets/b1d9e65c-d8cf-4989-902b-7f513202a986"
+    url_poster: "https://img.mediux.io/assets/original/b1d9e65c-d8cf-4989-902b-7f513202a986.jpg"
     seasons:
       1:
-        url_poster: "https://api.mediux.pro/assets/ae3f0c5c-79e3-4744-9d88-a0b4e7fd3ad1"
+        url_poster: "https://img.mediux.io/assets/original/ae3f0c5c-79e3-4744-9d88-a0b4e7fd3ad1.jpg"
       2:
-        url_poster: "https://api.mediux.pro/assets/c4636706-4d0c-4e05-afd4-feec87454534"
+        url_poster: "https://img.mediux.io/assets/original/c4636706-4d0c-4e05-afd4-feec87454534.jpg"

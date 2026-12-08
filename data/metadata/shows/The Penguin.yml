@@ -1,11 +1,11 @@
 # Posters from:
-# https://mediux.pro/sets/25512
+# https://mediux.io/sets/25512
 
 metadata:
 
   417648: # The Penguin (2024)
-    url_poster: "https://api.mediux.pro/assets/ce3bbe7b-2d9d-4150-97cc-588488100de7"
-    url_background: "https://api.mediux.pro/assets/dec783be-7df5-4003-af8b-d671258b74de"
+    url_poster: "https://img.mediux.io/assets/original/ce3bbe7b-2d9d-4150-97cc-588488100de7.jpg"
+    url_background: "https://img.mediux.io/assets/original/dec783be-7df5-4003-af8b-d671258b74de.jpg"
     seasons:
       1:
-        url_poster: "https://api.mediux.pro/assets/4a37abb1-1db3-4191-a86c-e65fc23f928b"
+        url_poster: "https://img.mediux.io/assets/original/4a37abb1-1db3-4191-a86c-e65fc23f928b.jpg"

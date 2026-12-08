@@ -1,12 +1,12 @@
 # Posters from:
-# https://mediux.pro/sets/61221
+# https://mediux.io/sets/61221
 
 metadata:
 
   399917: # The Terminal List (2022)
-    url_poster: "https://api.mediux.pro/assets/c4620aad-527c-4d5e-913f-073023b27e4c"
+    url_poster: "https://img.mediux.io/assets/original/c4620aad-527c-4d5e-913f-073023b27e4c.png"
     seasons:
       1:
-        url_poster: "https://api.mediux.pro/assets/8fb58cfd-872a-4738-bcb3-8a9454457cdc"
+        url_poster: "https://img.mediux.io/assets/original/8fb58cfd-872a-4738-bcb3-8a9454457cdc.png"
       2:
-        url_poster: "https://api.mediux.pro/assets/c4b210e1-ae37-48a8-8237-95556b94eea8"
+        url_poster: "https://img.mediux.io/assets/original/c4b210e1-ae37-48a8-8237-95556b94eea8.png"

@@ -1,16 +1,16 @@
 # Posters from:
-# https://mediux.pro/sets/7422
+# https://mediux.io/sets/7422
 
 metadata:
 
   332525: # Black Lightning (2018)
-    url_poster: "https://api.mediux.pro/assets/0496983c-873b-40a0-982d-29aaaf1d9203"
+    url_poster: "https://img.mediux.io/assets/original/0496983c-873b-40a0-982d-29aaaf1d9203.jpg"
     seasons:
       1:
-        url_poster: "https://api.mediux.pro/assets/76337132-e172-45b7-a879-5bf4b3884f8d"
+        url_poster: "https://img.mediux.io/assets/original/76337132-e172-45b7-a879-5bf4b3884f8d.jpg"
       2:
-        url_poster: "https://api.mediux.pro/assets/76fb7f5e-34a2-4d94-9366-8011e08b5dca"
+        url_poster: "https://img.mediux.io/assets/original/76fb7f5e-34a2-4d94-9366-8011e08b5dca.jpg"
       3:
-        url_poster: "https://api.mediux.pro/assets/89794775-b564-45a2-9ac1-5bce366b52b8"
+        url_poster: "https://img.mediux.io/assets/original/89794775-b564-45a2-9ac1-5bce366b52b8.jpg"
       4:
-        url_poster: "https://api.mediux.pro/assets/1614e491-19c5-4eec-be6a-b858e8a6ebd2"
+        url_poster: "https://img.mediux.io/assets/original/1614e491-19c5-4eec-be6a-b858e8a6ebd2.jpg"

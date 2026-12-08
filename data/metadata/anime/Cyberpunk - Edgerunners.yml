@@ -1,12 +1,12 @@
 # Posters from:
-# https://mediux.pro/sets/61200
+# https://mediux.io/sets/61200
 
 metadata:
 
   384541: # Cyberpunk: Edgerunners (2022)
-    url_poster: "https://api.mediux.pro/assets/cb9d55fb-523e-4fa4-b1cc-d8cef65031a0"
+    url_poster: "https://img.mediux.io/assets/original/cb9d55fb-523e-4fa4-b1cc-d8cef65031a0.png"
     seasons:
       1:
-        url_poster: "https://api.mediux.pro/assets/1fbebde3-0848-4461-b361-ea0f0d9b9477"
+        url_poster: "https://img.mediux.io/assets/original/1fbebde3-0848-4461-b361-ea0f0d9b9477.png"
       2:
-        url_poster: "https://api.mediux.pro/assets/f4abc20c-f215-4ef6-9f3d-35f41a275333"
+        url_poster: "https://img.mediux.io/assets/original/f4abc20c-f215-4ef6-9f3d-35f41a275333.png"

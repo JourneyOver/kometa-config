@@ -1,11 +1,11 @@
 # Posters from:
-# https://mediux.pro/sets/3047
+# https://mediux.io/sets/3047
 
 metadata:
 
   326490: # Marvel's The Defenders (2017)
-    url_poster: "https://api.mediux.pro/assets/a32275a9-1d14-468c-8ecd-d6ece18d80e2"
-    url_background: "https://api.mediux.pro/assets/05ae695b-e769-4019-85a2-5f0db6d14617"
+    url_poster: "https://img.mediux.io/assets/original/a32275a9-1d14-468c-8ecd-d6ece18d80e2.png"
+    url_background: "https://img.mediux.io/assets/original/05ae695b-e769-4019-85a2-5f0db6d14617.jpg"
     seasons:
       1:
-        url_poster: "https://api.mediux.pro/assets/baf40c71-1584-428c-a6a0-890834f717c9"
+        url_poster: "https://img.mediux.io/assets/original/baf40c71-1584-428c-a6a0-890834f717c9.png"

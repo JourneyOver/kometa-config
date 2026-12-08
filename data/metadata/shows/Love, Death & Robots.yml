@@ -1,16 +1,16 @@
 # Posters from:
-# https://mediux.pro/sets/33112
+# https://mediux.io/sets/33112
 
 metadata:
 
   357888: # Love, Death & Robots (2019)
-    url_poster: "https://api.mediux.pro/assets/a12c0210-5d58-493a-9fb5-624833c75b53"
+    url_poster: "https://img.mediux.io/assets/original/a12c0210-5d58-493a-9fb5-624833c75b53.jpg"
     seasons:
       1:
-        url_poster: "https://api.mediux.pro/assets/26e55bb3-72c8-4585-99db-0cd2680e305e"
+        url_poster: "https://img.mediux.io/assets/original/26e55bb3-72c8-4585-99db-0cd2680e305e.jpg"
       2:
-        url_poster: "https://api.mediux.pro/assets/00610045-2447-4377-be25-f9b016c2919c"
+        url_poster: "https://img.mediux.io/assets/original/00610045-2447-4377-be25-f9b016c2919c.jpg"
       3:
-        url_poster: "https://api.mediux.pro/assets/005d5831-36c6-46e8-a37b-3ed17c649b92"
+        url_poster: "https://img.mediux.io/assets/original/005d5831-36c6-46e8-a37b-3ed17c649b92.jpg"
       4:
-        url_poster: "https://api.mediux.pro/assets/9248379c-166d-4831-a3bc-a978223c3829"
+        url_poster: "https://img.mediux.io/assets/original/9248379c-166d-4831-a3bc-a978223c3829.jpg"

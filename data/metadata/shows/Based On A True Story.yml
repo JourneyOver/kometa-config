@@ -1,12 +1,12 @@
 # Posters from:
-# https://mediux.pro/sets/28368
+# https://mediux.io/sets/28368
 
 metadata:
 
   418934: # Based on a True Story (2023)
-    url_poster: "https://api.mediux.pro/assets/0ab0f640-d0a0-4cb6-9e28-420977f5abd3"
+    url_poster: "https://img.mediux.io/assets/original/0ab0f640-d0a0-4cb6-9e28-420977f5abd3.jpg"
     seasons:
       1:
-        url_poster: "https://api.mediux.pro/assets/9ce3f2c6-210f-445f-8685-9d7fc928b3f7"
+        url_poster: "https://img.mediux.io/assets/original/9ce3f2c6-210f-445f-8685-9d7fc928b3f7.jpg"
       2:
-        url_poster: "https://api.mediux.pro/assets/fc51d320-28f6-4afb-a6fd-c98309ce6459"
+        url_poster: "https://img.mediux.io/assets/original/fc51d320-28f6-4afb-a6fd-c98309ce6459.jpg"

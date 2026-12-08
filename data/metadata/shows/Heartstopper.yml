@@ -1,14 +1,14 @@
 # Posters from:
-# https://mediux.pro/sets/46140
+# https://mediux.io/sets/46140
 
 metadata:
 
   395494: # Heartstopper (2022)
-    url_poster: "https://api.mediux.pro/assets/cada3e24-627d-44da-b523-e38fd0195c80"
+    url_poster: "https://img.mediux.io/assets/original/cada3e24-627d-44da-b523-e38fd0195c80.png"
     seasons:
       1:
-        url_poster: "https://api.mediux.pro/assets/2d3d0bdc-3a09-446b-acac-b7c32eaea8bd"
+        url_poster: "https://img.mediux.io/assets/original/2d3d0bdc-3a09-446b-acac-b7c32eaea8bd.png"
       2:
-        url_poster: "https://api.mediux.pro/assets/ed7bb415-ae5e-4855-ab18-e7b746d84ee1"
+        url_poster: "https://img.mediux.io/assets/original/ed7bb415-ae5e-4855-ab18-e7b746d84ee1.png"
       3:
-        url_poster: "https://api.mediux.pro/assets/e34983af-484a-412b-b41f-d6f08df8902c"
+        url_poster: "https://img.mediux.io/assets/original/e34983af-484a-412b-b41f-d6f08df8902c.png"

@@ -1,28 +1,28 @@
 # Posters from:
-# https://mediux.pro/sets/33402
+# https://mediux.io/sets/33402
 
 metadata:
 
   275274: # Rick and Morty (2013)
-    url_poster: "https://api.mediux.pro/assets/3e288d65-570c-4b9b-959a-71a5ddcdcf85"
+    url_poster: "https://img.mediux.io/assets/original/3e288d65-570c-4b9b-959a-71a5ddcdcf85.jpg"
     seasons:
 #      0:
-#        url_poster: "https://api.mediux.pro/assets/e079fc93-0127-4df2-8edc-563e239cb903"
+#        url_poster: "https://img.mediux.io/assets/original/e079fc93-0127-4df2-8edc-563e239cb903.jpg"
       1:
-        url_poster: "https://api.mediux.pro/assets/a0d3d374-1e61-443a-8ba9-e4d8f05f9c09"
+        url_poster: "https://img.mediux.io/assets/original/a0d3d374-1e61-443a-8ba9-e4d8f05f9c09.jpg"
       2:
-        url_poster: "https://api.mediux.pro/assets/57b6641c-0de2-432a-9e41-9ceb66872163"
+        url_poster: "https://img.mediux.io/assets/original/57b6641c-0de2-432a-9e41-9ceb66872163.jpg"
       3:
-        url_poster: "https://api.mediux.pro/assets/87391214-502a-486f-8e68-db4f17633009"
+        url_poster: "https://img.mediux.io/assets/original/87391214-502a-486f-8e68-db4f17633009.jpg"
       4:
-        url_poster: "https://api.mediux.pro/assets/20eaef47-a992-4286-955e-88e43b6aca15"
+        url_poster: "https://img.mediux.io/assets/original/20eaef47-a992-4286-955e-88e43b6aca15.jpg"
       5:
-        url_poster: "https://api.mediux.pro/assets/5e7d1970-15f4-4faf-bcd3-eaf8af55dfdd"
+        url_poster: "https://img.mediux.io/assets/original/5e7d1970-15f4-4faf-bcd3-eaf8af55dfdd.jpg"
       6:
-        url_poster: "https://api.mediux.pro/assets/9db56e54-aabb-4f41-bc2c-f998b3909ca6"
+        url_poster: "https://img.mediux.io/assets/original/9db56e54-aabb-4f41-bc2c-f998b3909ca6.jpg"
       7:
-        url_poster: "https://api.mediux.pro/assets/ac66a5f5-fe66-4e03-a579-8f6b82169514"
+        url_poster: "https://img.mediux.io/assets/original/ac66a5f5-fe66-4e03-a579-8f6b82169514.jpg"
       8:
-        url_poster: "https://api.mediux.pro/assets/5a4e0a3d-9408-4736-b0fc-e6b344dfe83a"
+        url_poster: "https://img.mediux.io/assets/original/5a4e0a3d-9408-4736-b0fc-e6b344dfe83a.jpg"
       9:
-        url_poster: "https://api.mediux.pro/assets/5b70f18b-695e-498a-9dca-e1443bea95ca"
+        url_poster: "https://img.mediux.io/assets/original/5b70f18b-695e-498a-9dca-e1443bea95ca.jpg"

@@ -1,10 +1,10 @@
 # Posters from:
-# https://mediux.pro/sets/60117
+# https://mediux.io/sets/60117
 
 metadata:
 
   410925: # Washington Black (2025)
-    url_poster: "https://api.mediux.pro/assets/f2fea3c2-0863-40c6-a536-c268f2c72446"
+    url_poster: "https://img.mediux.io/assets/original/f2fea3c2-0863-40c6-a536-c268f2c72446.png"
     seasons:
       1:
-        url_poster: "https://api.mediux.pro/assets/d435c82a-3f95-4d54-8ce3-889028eee7d5"
+        url_poster: "https://img.mediux.io/assets/original/d435c82a-3f95-4d54-8ce3-889028eee7d5.png"

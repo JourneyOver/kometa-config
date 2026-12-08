@@ -1,10 +1,10 @@
 # Posters from:
-# https://mediux.pro/sets/60109
+# https://mediux.io/sets/60109
 
 metadata:
 
   410488: # Wolf Pack (2023)
-    url_poster: "https://api.mediux.pro/assets/440c986f-e500-43a8-91b7-1bde75beab35"
+    url_poster: "https://img.mediux.io/assets/original/440c986f-e500-43a8-91b7-1bde75beab35.png"
     seasons:
       1:
-        url_poster: "https://api.mediux.pro/assets/244ac7c3-2616-4930-8b02-37968f82ce4a"
+        url_poster: "https://img.mediux.io/assets/original/244ac7c3-2616-4930-8b02-37968f82ce4a.png"

@@ -1,12 +1,12 @@
 # Posters from:
-# https://mediux.pro/sets/55259
+# https://mediux.io/sets/55259
 
 metadata:
 
   440853: # The Amazing Digital Circus (2023)
-    url_poster: "https://api.mediux.pro/assets/97f401e9-5e05-461b-9e4c-f79b511e4fdd"
+    url_poster: "https://img.mediux.io/assets/original/97f401e9-5e05-461b-9e4c-f79b511e4fdd.png"
     seasons:
 #      0:
-#        url_poster: "https://api.mediux.pro/assets/7ac56478-ac68-495e-943f-797d0d466ab7"
+#        url_poster: "https://img.mediux.io/assets/original/7ac56478-ac68-495e-943f-797d0d466ab7.png"
       1:
-        url_poster: "https://api.mediux.pro/assets/eebfe0fa-3314-4482-8179-5d90f9cca7bf"
+        url_poster: "https://img.mediux.io/assets/original/eebfe0fa-3314-4482-8179-5d90f9cca7bf.png"

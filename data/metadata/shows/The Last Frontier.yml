@@ -1,10 +1,10 @@
 # Posters from:
-# https://mediux.pro/sets/38876
+# https://mediux.io/sets/38876
 
 metadata:
 
   431488: # The Last Frontier (2025)
-    url_poster: "https://api.mediux.pro/assets/e19ee567-ead1-4362-8d60-b124fc56ef1e"
+    url_poster: "https://img.mediux.io/assets/original/e19ee567-ead1-4362-8d60-b124fc56ef1e.jpg"
     seasons:
       1:
-        url_poster: "https://api.mediux.pro/assets/1f6bbe11-c7bf-4017-87b7-1ddaf14fbadd"
+        url_poster: "https://img.mediux.io/assets/original/1f6bbe11-c7bf-4017-87b7-1ddaf14fbadd.jpg"

@@ -1,10 +1,10 @@
 # Posters from:
-# https://mediux.pro/sets/58632
+# https://mediux.io/sets/58632
 
 metadata:
 
   381028: # Little Demon (2022)
-    url_poster: "https://api.mediux.pro/assets/bceb8e7a-2381-4ec0-8d0b-8baf7017cdc8"
+    url_poster: "https://img.mediux.io/assets/original/bceb8e7a-2381-4ec0-8d0b-8baf7017cdc8.png"
     seasons:
       1:
-        url_poster: "https://api.mediux.pro/assets/e2050239-cb5a-4376-8037-ea42679012b8"
+        url_poster: "https://img.mediux.io/assets/original/e2050239-cb5a-4376-8037-ea42679012b8.png"

@@ -1,16 +1,16 @@
 # Posters from:
-# https://mediux.pro/sets/46930
+# https://mediux.io/sets/46930
 
 metadata:
 
   401003: # FROM (2022)
-    url_poster: "https://api.mediux.pro/assets/1909e3fd-1213-466b-ae8a-ee5f6540a529"
+    url_poster: "https://img.mediux.io/assets/original/1909e3fd-1213-466b-ae8a-ee5f6540a529.jpg"
     seasons:
       1:
-        url_poster: "https://api.mediux.pro/assets/e97d9b81-b4ca-47ed-8e62-22f5e14568a4"
+        url_poster: "https://img.mediux.io/assets/original/e97d9b81-b4ca-47ed-8e62-22f5e14568a4.jpg"
       2:
-        url_poster: "https://api.mediux.pro/assets/ab80db5f-df9f-4f3e-a110-983a372a62e8"
+        url_poster: "https://img.mediux.io/assets/original/ab80db5f-df9f-4f3e-a110-983a372a62e8.jpg"
       3:
-        url_poster: "https://api.mediux.pro/assets/966b7ae8-ed67-436f-9150-8cf1cc237391"
+        url_poster: "https://img.mediux.io/assets/original/966b7ae8-ed67-436f-9150-8cf1cc237391.jpg"
       4:
-        url_poster: "https://api.mediux.pro/assets/047a2373-92fd-4c9a-8925-a953336338a8"
+        url_poster: "https://img.mediux.io/assets/original/047a2373-92fd-4c9a-8925-a953336338a8.jpg"

@@ -1,12 +1,12 @@
 # Posters from:
-# https://mediux.pro/sets/2446
+# https://mediux.io/sets/2446
 
 metadata:
 
   417909: # Gen V (2023)
-    url_poster: "https://api.mediux.pro/assets/142ceb75-8507-41e0-9d39-023ad4feaa89"
+    url_poster: "https://img.mediux.io/assets/original/142ceb75-8507-41e0-9d39-023ad4feaa89.jpg"
     seasons:
       1:
-        url_poster: "https://api.mediux.pro/assets/b4513741-c733-427a-8f50-d24bbced7c70"
+        url_poster: "https://img.mediux.io/assets/original/b4513741-c733-427a-8f50-d24bbced7c70.jpg"
       2:
-        url_poster: "https://api.mediux.pro/assets/187e5484-54ca-47f2-8c84-7278ff33cf6c"
+        url_poster: "https://img.mediux.io/assets/original/187e5484-54ca-47f2-8c84-7278ff33cf6c.jpg"

@@ -1,12 +1,12 @@
 # Posters from:
-# https://mediux.pro/sets/60033
+# https://mediux.io/sets/60033
 
 metadata:
 
   298305: # Vixen (2015)
-    url_poster: "https://api.mediux.pro/assets/58606750-e99d-4780-9e7d-7b71dd83e52b"
+    url_poster: "https://img.mediux.io/assets/original/58606750-e99d-4780-9e7d-7b71dd83e52b.png"
     seasons:
       1:
-        url_poster: "https://api.mediux.pro/assets/ffb6bdf1-3783-49c8-bb52-2f571fe3e68b"
+        url_poster: "https://img.mediux.io/assets/original/ffb6bdf1-3783-49c8-bb52-2f571fe3e68b.png"
       2:
-        url_poster: "https://api.mediux.pro/assets/8d0c2602-c25d-461c-a651-711d109c26a0"
+        url_poster: "https://img.mediux.io/assets/original/8d0c2602-c25d-461c-a651-711d109c26a0.png"

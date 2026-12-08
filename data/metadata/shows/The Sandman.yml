@@ -1,12 +1,12 @@
 # Posters from:
-# https://mediux.pro/sets/31687
+# https://mediux.io/sets/31687
 
 metadata:
 
   366211: # The Sandman (2022)
-    url_poster: "https://api.mediux.pro/assets/9d5ce0c0-f182-4fd5-a66d-9e06b615f247"
+    url_poster: "https://img.mediux.io/assets/original/9d5ce0c0-f182-4fd5-a66d-9e06b615f247.jpg"
     seasons:
       1:
-        url_poster: "https://api.mediux.pro/assets/84dd52d8-fe53-4174-bba7-790a809e61cc"
+        url_poster: "https://img.mediux.io/assets/original/84dd52d8-fe53-4174-bba7-790a809e61cc.jpg"
       2:
-        url_poster: "https://api.mediux.pro/assets/fb88c646-7a37-45ad-b432-d2b9b75b96aa"
+        url_poster: "https://img.mediux.io/assets/original/fb88c646-7a37-45ad-b432-d2b9b75b96aa.jpg"

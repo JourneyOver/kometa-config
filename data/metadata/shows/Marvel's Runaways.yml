@@ -1,15 +1,15 @@
 # Posters from:
-# https://mediux.pro/sets/3046
+# https://mediux.io/sets/3046
 
 metadata:
 
   332027: # Marvel's Runaways (2017)
-    url_poster: "https://api.mediux.pro/assets/93881608-3f86-4788-bf9a-4c778ccc54fa"
-    url_background: "https://api.mediux.pro/assets/296cf1a1-369e-431b-a246-0951f54a08f6"
+    url_poster: "https://img.mediux.io/assets/original/93881608-3f86-4788-bf9a-4c778ccc54fa.png"
+    url_background: "https://img.mediux.io/assets/original/296cf1a1-369e-431b-a246-0951f54a08f6.jpg"
     seasons:
       1:
-        url_poster: "https://api.mediux.pro/assets/0fa8d125-5d27-48a3-becb-ab79860a4d34"
+        url_poster: "https://img.mediux.io/assets/original/0fa8d125-5d27-48a3-becb-ab79860a4d34.png"
       2:
-        url_poster: "https://api.mediux.pro/assets/20e23f13-df68-4754-be99-77892536f097"
+        url_poster: "https://img.mediux.io/assets/original/20e23f13-df68-4754-be99-77892536f097.png"
       3:
-        url_poster: "https://api.mediux.pro/assets/fa395862-6406-40c8-849f-439123a55f21"
+        url_poster: "https://img.mediux.io/assets/original/fa395862-6406-40c8-849f-439123a55f21.png"

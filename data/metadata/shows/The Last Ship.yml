@@ -1,20 +1,20 @@
 # Posters from:
-# https://mediux.pro/sets/14679
+# https://mediux.io/sets/14679
 
 metadata:
 
   269533: # The Last Ship (2014)
-    url_poster: "https://api.mediux.pro/assets/8df3ca98-991e-4649-ab7c-86fca9cb8512"
+    url_poster: "https://img.mediux.io/assets/original/8df3ca98-991e-4649-ab7c-86fca9cb8512.jpg"
     seasons:
 #      0:
-#        url_poster: "https://api.mediux.pro/assets/2c97ed9b-0eae-4dd9-aa8d-01fb93dfe9cc"
+#        url_poster: "https://img.mediux.io/assets/original/2c97ed9b-0eae-4dd9-aa8d-01fb93dfe9cc.jpg"
       1:
-        url_poster: "https://api.mediux.pro/assets/59e09c47-2131-4f3c-8684-724f209aa7bc"
+        url_poster: "https://img.mediux.io/assets/original/59e09c47-2131-4f3c-8684-724f209aa7bc.jpg"
       2:
-        url_poster: "https://api.mediux.pro/assets/1a4e5ecc-35f9-4a7a-b47e-d01a28856186"
+        url_poster: "https://img.mediux.io/assets/original/1a4e5ecc-35f9-4a7a-b47e-d01a28856186.jpg"
       3:
-        url_poster: "https://api.mediux.pro/assets/dbb4aea1-4326-4d5b-aa12-cecfc0e376d1"
+        url_poster: "https://img.mediux.io/assets/original/dbb4aea1-4326-4d5b-aa12-cecfc0e376d1.jpg"
       4:
-        url_poster: "https://api.mediux.pro/assets/af3c2947-91de-417f-9daa-84deac8ef5ee"
+        url_poster: "https://img.mediux.io/assets/original/af3c2947-91de-417f-9daa-84deac8ef5ee.jpg"
       5:
-        url_poster: "https://api.mediux.pro/assets/0d1186ee-5aa0-4fa1-bb95-dc9f9ac45eb6"
+        url_poster: "https://img.mediux.io/assets/original/0d1186ee-5aa0-4fa1-bb95-dc9f9ac45eb6.jpg"

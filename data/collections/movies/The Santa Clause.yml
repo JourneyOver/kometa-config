@@ -1,5 +1,5 @@
 # Poster from:
-# https://mediux.pro/sets/13433
+# https://mediux.io/sets/13433
 
 external_templates:
   - file: data/_templates.yml
@@ -8,7 +8,7 @@ collections:
 
   "The Santa Clause":
     template: { name: Collection, collection: 53159, order: release }
-    url_poster: "https://api.mediux.pro/assets/e9a2eec3-b31e-46cf-bcd6-a0b830dc1330"
+    url_poster: "https://img.mediux.io/assets/original/e9a2eec3-b31e-46cf-bcd6-a0b830dc1330.jpg"
     url_background: "https://image.tmdb.org/t/p/original/wyp76CqgCZNJPT282YOdk02Ym8c.jpg"
     sort_title: "Santa Clause"
     summary: "A cynical toy executive watches Santa Claus slip off his roof on Christmas Eve, and one red suit later his entire life belongs to a job he never asked for. The fine print keeps writing itself: a wife he has to find, a workshop of elves he has to lead, and a frostbitten schemer happy to freeze the holiday out of existence just to wear the beard himself. Through a body slowly turning into the part, a son who never stops believing, and a North Pole running on cocoa and impossible deadlines, Scott learns that becoming the season's biggest symbol of joy has less to do with magic than with showing up for the people who count on you."
