@@ -7,8 +7,11 @@ custom posters (i.e. have no matching url_poster/file_poster entry in the YML
 metadata files). Anime and TV-Shows are also checked for missing seasonal
 posters.
 
-Matching is done by ID (tvdb_id or tmdb_id) rather than title to avoid
-false positives/negatives from title normalisation differences.
+Matching is done by ID rather than title to avoid false
+positives/negatives from title normalisation differences. TV libraries
+(Anime, TV-Shows) match on TVDb or IMDb IDs; movie libraries (Anime-Movies,
+Movies) match on IMDb, TMDb or TVDb IDs. A title may use whichever ID Kometa
+matches on.
 
 Rules:
   * Titles in EXCLUDED_TITLES are skipped entirely (known-unreliable IDs, but
@@ -41,9 +44,10 @@ OUTPUT_FILE = BASE / "config" / "reports" / "custom" / "missing_posters.txt"
 
 # -- Regex patterns / constants -----------------------------------------------
 
-# Top-level metadata ID line, e.g. "  12345: # Title (Year)".
-# Captures the indentation and the numeric ID.
-RE_ENTRY = re.compile(r'^(\s+)(\d+)\s*:(?:\s*#.*)?$')
+# Top-level metadata ID line, e.g. "  12345: # Title (Year)" or
+# "  tt6763664: # Title (Year)". Captures the indentation and the ID, which
+# may be an IMDb ID ("tt" + digits) or a numeric TMDb/TVDb ID.
+RE_ENTRY = re.compile(r'^(\s+)((?:tt)?\d+)\s*:(?:\s*#.*)?$')
 
 # YAML inline comment: whitespace followed by '#' (so '#' inside a URL is safe).
 RE_INLINE_COMMENT = re.compile(r'\s+#.*$')
@@ -91,7 +95,7 @@ class Category:
     name: str
     csv_path: Path
     title_col: str
-    id_col: str
+    id_cols: tuple[str, ...]
     yml_dir: Path
     episode_csv: Path | None = None
 
@@ -105,7 +109,7 @@ class Entry:
     """One row of a library CSV."""
     title: str
     year: str
-    id: str
+    ids: tuple[str, ...]
     seasons: int = 0
 
     @property
@@ -133,14 +137,21 @@ class CategoryReport:
 
 
 CATEGORIES: list[Category] = [
-    Category("Anime", BASE / "plex" / "Anime.csv", "series_title", "tvdb_id",
+    # TV libraries match on TVDb or IMDb only: Kometa's show mappings use
+    # those, and TMDb IDs can collide numerically with unrelated titles.
+    Category("Anime", BASE / "plex" / "Anime.csv", "series_title",
+             ("tvdb_id", "imdb_id"),
              BASE / "data" / "metadata" / "anime",
              BASE / "plex" / "Anime-episodes.csv"),
-    Category("Anime-Movies", BASE / "plex" / "Anime-Movies.csv", "title", "tmdb_id",
+    # Movie libraries match on any of the three IDs.
+    Category("Anime-Movies", BASE / "plex" / "Anime-Movies.csv", "title",
+             ("tmdb_id", "tvdb_id", "imdb_id"),
              BASE / "data" / "metadata" / "anime-movies"),
-    Category("Movies", BASE / "plex" / "Movies.csv", "title", "tmdb_id",
+    Category("Movies", BASE / "plex" / "Movies.csv", "title",
+             ("tmdb_id", "tvdb_id", "imdb_id"),
              BASE / "data" / "metadata" / "movies"),
-    Category("TV-Shows", BASE / "plex" / "TV-Shows.csv", "series_title", "tvdb_id",
+    Category("TV-Shows", BASE / "plex" / "TV-Shows.csv", "series_title",
+             ("tvdb_id", "imdb_id"),
              BASE / "data" / "metadata" / "shows",
              BASE / "plex" / "TV-Shows-episodes.csv"),
 ]
@@ -248,10 +259,14 @@ def read_entries(cat: Category) -> list[Entry]:
                 continue
             seasons_str = (row.get("seasons") or "").strip()
             seasons = int(seasons_str) if cat.is_tv and seasons_str.isdigit() else 0
+            ids = tuple(sorted({
+                (row.get(col) or "").strip() for col in cat.id_cols
+                if (row.get(col) or "").strip()
+            }))
             entries.append(Entry(
                 title=title,
                 year=(row.get("year") or "").strip(),
-                id=(row.get(cat.id_col) or "").strip(),
+                ids=ids,
                 seasons=seasons,
             ))
     return entries
@@ -288,6 +303,14 @@ def find_missing_seasons(entry: Entry,
     return sorted(seasons - have) if seasons else []
 
 
+def entry_season_posters(entry: Entry, index: PosterIndex) -> set[int]:
+    """Season numbers with a poster under any of *entry*'s IDs."""
+    have: set[int] = set()
+    for entry_id in entry.ids:
+        have |= index.season_posters.get(entry_id, set())
+    return have
+
+
 def check_category(cat: Category,
                    index: PosterIndex,
                    episode_seasons: dict[str, set[int]]) -> CategoryReport:
@@ -300,12 +323,13 @@ def check_category(cat: Category,
             report.excluded += 1
             continue
 
-        if entry.id not in index.has_poster:
+        # A poster under any of the title's IDs (IMDb/TMDb/TVDb) counts.
+        if not any(entry_id in index.has_poster for entry_id in entry.ids):
             report.missing_main.append(entry.label)
 
         if cat.is_tv:
             missing = find_missing_seasons(
-                entry, index.season_posters.get(entry.id, set()), episode_seasons)
+                entry, entry_season_posters(entry, index), episode_seasons)
             if missing:
                 nums = ", ".join(map(str, missing))
                 report.missing_seasons.append(f"{entry.label} (Missing Seasons: {nums})")
