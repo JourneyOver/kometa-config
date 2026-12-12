@@ -1,12 +1,11 @@
 # Posters from:
 # https://mediux.io/sets/21209
 
-# This series needs to use the IMDb ID for now
 # TODO: This needs to be switched to TMDB episode layout as soon as Sonarr supports TMDB metadata...
 
 metadata:
 
-  tt6763664: # The Haunting (2018)
+  345246: # The Haunting (2018)
     url_poster: "https://img.mediux.io/assets/original/70501fe8-1278-4d16-93d5-599c214e2e09.jpg"
     seasons:
       1:

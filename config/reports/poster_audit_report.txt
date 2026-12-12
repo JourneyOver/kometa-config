@@ -1,6 +1,6 @@
 POSTER AUDIT REPORT
 ============================================================
-Total .yml files scanned (metadata): 1886
+Total .yml files scanned (metadata): 1898
 Total .yml files scanned (collections): 228
 
 ============================================================
@@ -16,7 +16,7 @@ Count: 0
 ============================================================
 SECTION 3: METADATA - FILES USING theposterdb.com
 (Excludes anime/ and anime-movies/ directories)
-Count: 38
+Count: 37
 ============================================================
 metadata/movies/A Nightmare on Elm Street.yml
 metadata/movies/Ballerina.yml
@@ -28,7 +28,6 @@ metadata/movies/Happy Death Day.yml
 metadata/movies/Harold & Kumar.yml
 metadata/movies/Home Alone.yml
 metadata/movies/Hostel.yml
-metadata/movies/I Can Only Imagine.yml
 metadata/movies/I Know What You Did Last Summer.yml
 metadata/movies/Jeepers Creepers.yml
 metadata/movies/Lake Placid.yml
@@ -71,9 +70,8 @@ collections/movies/How to Train Your Dragon.yml
 ============================================================
 SECTION 6: COLLECTIONS - FILES USING theposterdb.com
 (Excludes anime/ and anime-movies/ directories)
-Count: 47
+Count: 43
 ============================================================
-collections/movies/100% Wolf.yml
 collections/movies/A Nightmare on Elm Street.yml
 collections/movies/Alien-Predator Universe.yml
 collections/movies/Blair Witch.yml
@@ -85,13 +83,11 @@ collections/movies/Happy Death Day.yml
 collections/movies/Harold & Kumar.yml
 collections/movies/Home Alone.yml
 collections/movies/Hostel.yml
-collections/movies/I Can Only Imagine.yml
 collections/movies/I Know What You Did Last Summer.yml
 collections/movies/Jeepers Creepers.yml
 collections/movies/Lake Placid.yml
 collections/movies/Middle-Earth.yml
 collections/movies/Naked Gun.yml
-collections/movies/One Mile.yml
 collections/movies/Pet Sematary (Reboot).yml
 collections/movies/Pet Sematary.yml
 collections/movies/Ready or Not.yml
@@ -113,7 +109,6 @@ collections/movies/dc/DC Extended Universe.yml
 collections/movies/dc/DC Universe.yml
 collections/movies/marvel/Marvel Cinematic Universe.yml
 collections/shows/Arrowverse.yml
-collections/shows/Dexter.yml
 collections/shows/Doctor Who.yml
 collections/shows/Marvel Cinematic Universe.yml
 collections/shows/The Boys.yml
