@@ -22,7 +22,7 @@ Usage:
     python scripts/check_missing_posters.py
 
 Output:
-    config/reports/missing_posters.txt -- sorted alphabetically, one entry per line
+    config/reports/custom/missing_posters.txt -- sorted alphabetically, one entry per line
 """
 
 from __future__ import annotations
@@ -37,7 +37,7 @@ from pathlib import Path
 # -- Paths --------------------------------------------------------------------
 
 BASE = Path(__file__).resolve().parent.parent  # repo root
-OUTPUT_FILE = BASE / "config" / "reports" / "missing_posters.txt"
+OUTPUT_FILE = BASE / "config" / "reports" / "custom" / "missing_posters.txt"
 
 # -- Regex patterns / constants -----------------------------------------------
 

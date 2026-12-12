@@ -1,12 +1,19 @@
+# Kometa runtime files
 config/config.*
 config/UUID
-config/logs
-config/reports/missing_*.yml
-plex/*
-.venv
-__pycache__
-config/mediux_audit.toml
-config/reports/mediux_author_cache.json
-requirements.txt
+config/logs/
+.source-integrity/
 
-config/.source-integrity/
+# Generated reports and caches
+config/reports/missing_*.yml
+config/reports/custom/dead_images.txt
+config/reports/custom/image_link_cache.json
+config/reports/custom/mediux_author_cache.json
+
+# Plex exports
+plex/*
+
+# Python and local tooling
+.venv/
+__pycache__/
+requirements.txt

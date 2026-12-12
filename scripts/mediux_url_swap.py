@@ -23,7 +23,9 @@ Examples:
 
 Results of the API lookups are saved to a cache file (mediux_url_cache.json in
 the current folder by default) so a second run does not ask about the same
-asset again. Only standard-library Python 3.8+ is needed.
+asset again. Links that could not be replaced are also written to
+config/reports/custom/unresolved_mediux.txt. Only standard-library Python 3.8+
+is needed.
 """
 import argparse
 import json
@@ -41,6 +43,8 @@ from urllib.request import Request, urlopen
 
 API_BASE = "https://api.mediux.io"
 NEW_BASE = "https://img.mediux.io/assets/original"
+BASE = Path(__file__).resolve().parent.parent
+DEFAULT_REPORT = BASE / "config" / "reports" / "custom" / "unresolved_mediux.txt"
 YAML_EXTS = {".yml", ".yaml"}
 USER_AGENT = "Mozilla/5.0 (compatible; mediux-url-migrate/2.0)"
 RETRY_STATUSES = {429, 500, 502, 503, 504}
@@ -182,6 +186,38 @@ def find_yaml_files(folder, recursive):
     return sorted(files)
 
 
+def build_unresolved_lines(unresolved, results):
+    """Lines describing asset IDs that could not be replaced."""
+    if not unresolved:
+        return ["Unresolved asset IDs (left as-is): 0"]
+
+    missing = [i for i in unresolved if results[i][0] == "missing"]
+    errored = [i for i in unresolved if results[i][0] == "error"]
+    lines = [f"Unresolved asset IDs (left as-is): {len(unresolved)}"]
+    if missing:
+        lines.append(f"  Mediux API reports these as gone ({len(missing)}):")
+        for i in sorted(missing):
+            lines.append(
+                f"    {i}  [{', '.join(unresolved[i][:3])}"
+                f"{' ...' if len(unresolved[i]) > 3 else ''}]")
+    if errored:
+        lines.append(f"  These could not be read ({len(errored)}):")
+        for i in sorted(errored):
+            lines.append(
+                f"    {i}  {results[i][1]}  [{', '.join(unresolved[i][:3])}"
+                f"{' ...' if len(unresolved[i]) > 3 else ''}]")
+    return lines
+
+
+def write_report(path, lines):
+    try:
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text("\n".join(lines) + "\n", encoding="utf-8")
+        print(f"Report written to: {path}")
+    except OSError as e:
+        print(f"Warning: could not write report {path}: {e}")
+
+
 def main():
     ap = argparse.ArgumentParser(
         description="Migrate api.mediux.pro asset links to img.mediux.io (verified) in YAML files.")
@@ -205,6 +241,8 @@ def main():
     ap.add_argument("--no-cache", action="store_true", help="don't read or write the cache file")
     ap.add_argument("--recheck", action="store_true",
                     help="ignore cached results and check every link again")
+    ap.add_argument("--report", type=Path, default=DEFAULT_REPORT,
+                    help=f"where to write unresolved links (default: {DEFAULT_REPORT})")
     args = ap.parse_args()
 
     if hasattr(sys.stdout, "reconfigure"):
@@ -215,6 +253,7 @@ def main():
         print(f"Error: {folder} is not a folder", file=sys.stderr)
         return 2
     cache_path = None if args.no_cache else args.cache.expanduser().resolve()
+    report_path = args.report.expanduser().resolve()
 
     print("DRY RUN - no YAML files will be changed" if args.dry_run else "APPLYING CHANGES")
     print(f"Folder: {folder}{' (recursive)' if args.recursive else ''}")
@@ -238,6 +277,7 @@ def main():
 
     if not ids:
         print("No old MediUX asset links found.")
+        write_report(report_path, build_unresolved_lines({}, {}))
         return 1 if read_errors else 0
     print(f"Found {len(ids)} unique asset ID(s) across {len(files)} file(s).")
 
@@ -340,21 +380,14 @@ def main():
     print(f"Files with old links: {len(files)}")
     print(f"{'Files that would change' if args.dry_run else 'Files changed'}: {changed_files}")
     print(f"{'Links that would be replaced' if args.dry_run else 'Links replaced'}: {replaced}")
-    if unresolved:
-        missing = [i for i in unresolved if results[i][0] == "missing"]
-        errored = [i for i in unresolved if results[i][0] == "error"]
-        print(f"Unresolved asset IDs (left as-is): {len(unresolved)}")
-        if missing:
-            print(f"  Mediux API reports these as gone ({len(missing)}):")
-            for i in sorted(missing):
-                print(f"    {i}  [{', '.join(unresolved[i][:3])}{' ...' if len(unresolved[i]) > 3 else ''}]")
-        if errored:
-            print(f"  These could not be read ({len(errored)}):")
-            for i in sorted(errored):
-                print(f"    {i}  {results[i][1]}  [{', '.join(unresolved[i][:3])}"
-                      f"{' ...' if len(unresolved[i]) > 3 else ''}]")
+
+    unresolved_lines = build_unresolved_lines(unresolved, results)
+    print("\n".join(unresolved_lines))
     if read_errors or write_errors:
         print(f"Read/write errors: {read_errors + write_errors}")
+
+    write_report(report_path, unresolved_lines)
+
     if args.dry_run and changed_files:
         print("\nRun again without --dry-run to apply.")
 

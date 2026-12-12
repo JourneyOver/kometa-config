@@ -10,13 +10,14 @@ Audits the poster metadata and collection YAML files for consistency issues:
      anime-movies/ directories).
 
 Both ``data/metadata`` and ``data/collections`` are scanned recursively and a
-plain-text report is written to ``config/reports/poster_audit_report.txt``.
+plain-text report is written to
+``config/reports/custom/poster_audit_report.txt``.
 
 Usage:
     python scripts/audit_script.py
 
 Output:
-    config/reports/poster_audit_report.txt
+    config/reports/custom/poster_audit_report.txt
 """
 
 from __future__ import annotations
@@ -29,7 +30,7 @@ from pathlib import Path
 BASE = Path(__file__).resolve().parent.parent
 METADATA_ROOT = BASE / "data" / "metadata"
 COLLECTIONS_ROOT = BASE / "data" / "collections"
-REPORTS_DIR = BASE / "config" / "reports"
+REPORTS_DIR = BASE / "config" / "reports" / "custom"
 REPORT_PATH = REPORTS_DIR / "poster_audit_report.txt"
 
 # -- Constants ----------------------------------------------------------------
