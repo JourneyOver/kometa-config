@@ -1,12 +1,14 @@
 # Posters from:
-# https://mediux.io/sets/35206
+# https://mediux.io/sets/87378
 
 metadata:
 
   452595: # Dexter: Resurrection (2025)
-    url_poster: "https://img.mediux.io/assets/original/5cc7fccf-8379-4b59-8044-768048312f37.jpg"
+    url_poster: "https://img.mediux.io/assets/original/ddc6af73-19fd-4329-aeda-5e6699b3bdb3.png"
     seasons:
+#      0:
+#        url_poster: "https://img.mediux.io/assets/original/f5afc0e8-5641-4b1e-8861-6670c9917926.png"
       1:
-        url_poster: "https://img.mediux.io/assets/original/36b654a1-0f63-4376-a817-1d113e7e32ee.jpg"
+        url_poster: "https://img.mediux.io/assets/original/0d274767-93bf-4d44-bf29-13218a33413d.png"
       2:
-        url_poster: "https://img.mediux.io/assets/original/83aca10c-a628-4a65-bddd-d053bab21a1e.jpg"
+        url_poster: "https://img.mediux.io/assets/original/c835cfaa-673e-441d-a6d4-2ac6f8586333.png"

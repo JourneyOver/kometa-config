@@ -1,11 +1,12 @@
 # Posters from:
-# https://mediux.io/sets/2301
+# https://mediux.io/sets/87376
 
 metadata:
 
   412366: # Dexter: New Blood (2021)
-    url_poster: "https://img.mediux.io/assets/original/78dcd4ec-7364-4bc0-98bf-ba647f021bc4.jpg"
-    url_background: "https://img.mediux.io/assets/original/2ae96d58-d86c-4351-9398-4577f7953bed.jpg"
+    url_poster: "https://img.mediux.io/assets/original/6e0da265-dd84-4851-9bcc-8743a67744d2.png"
     seasons:
+#      0:
+#        url_poster: "https://img.mediux.io/assets/original/0f8f43fa-e382-40f0-81fc-522671608fac.png"
       1:
-        url_poster: "https://img.mediux.io/assets/original/86f6988d-4c58-48c0-86b0-3697ff4f440c.jpg"
+        url_poster: "https://img.mediux.io/assets/original/f573e6b8-02fa-4bc5-9852-918e57bff535.png"

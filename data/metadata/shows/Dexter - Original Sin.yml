@@ -1,11 +1,10 @@
 # Posters from:
-# https://mediux.io/sets/29179
+# https://mediux.io/sets/87377
 
 metadata:
 
   430780: # Dexter: Original Sin (2024)
-    url_poster: "https://img.mediux.io/assets/original/f2d1afc6-04ee-4e7f-954d-ac71b8fa3391.jpg"
-    url_background: "https://img.mediux.io/assets/original/40ee0513-d700-4e3f-aba5-1ef0f5c2f65a.jpg"
+    url_poster: "https://img.mediux.io/assets/original/300f0628-6e5d-44d0-9023-66a055174542.png"
     seasons:
       1:
-        url_poster: "https://img.mediux.io/assets/original/cdc7c553-759a-4e21-b383-8851e6712ee6.jpg"
+        url_poster: "https://img.mediux.io/assets/original/40e42613-b727-4b87-ad4b-2c464b09d2ae.png"
