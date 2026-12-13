@@ -27,6 +27,6 @@
     <img src="https://wetrakr.com/assets/images/we_small.png" width="60" height="60"></a>
   <a href="https://theposterdb.com" title="ThePosterDB">
     <img src="https://theposterdb.com/assets/logos/icon/color.svg" width="60" height="60"></a>
-  <a href="https://mediux.pro/" title="MediUX">
-    <img src="https://mediux.pro/mediux.svg" width="60" height="60"></a>
+  <a href="https://mediux.io/" title="MediUX">
+    <img src="https://cdn.jsdelivr.net/gh/selfhst/icons/svg/mediux.svg" width="60" height="60"></a>
 </p>

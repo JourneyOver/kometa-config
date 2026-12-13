@@ -19,8 +19,9 @@ Usage:
     python scripts/mediux_to_kometa.py https://mediux.io/sets/45123 13032
 
 What is generated:
-    Shows        metadata entry keyed by the show's TVDb ID, with season posters
-                 and, with --titlecards, episode titlecards under each season.
+    Shows        metadata entry keyed by the show's TVDb ID, or its IMDb ID when
+                 Mediux has no TVDb ID, with season posters and, with --titlecards,
+                 episode titlecards under each season.
     Movies       metadata entry keyed by the movie's TMDb ID.
     Collections  a `collections:` entry keyed by the collection title and built
                  from `tmdb_collection`, plus a second `metadata:` document with
@@ -448,6 +449,7 @@ class Media:
     year: int | None
     tmdb_id: str | None
     tvdb_id: str | None
+    imdb_id: str | None
     poster: Asset | None
     backdrop: Asset | None
     logo: Asset | None
@@ -463,9 +465,10 @@ class Media:
 
     @property
     def metadata_key(self) -> str:
-        # Kometa matches shows by TVDb ID and movies/collections by TMDb ID.
+        # Kometa matches shows by TVDb ID and movies/collections by TMDb ID. When a
+        # show has no TVDb ID, Kometa also accepts its IMDb ID as the metadata key.
         if self.kind == "show":
-            return self.tvdb_id or self.tmdb_id or str(self.mediux_id)
+            return self.tvdb_id or self.imdb_id or self.tmdb_id or str(self.mediux_id)
         return self.tmdb_id or str(self.mediux_id)
 
 
@@ -549,6 +552,7 @@ def media_from_set(ref: SetRef) -> Media:
             year=to_year(raw.get("year"), "firstAirDate", payload=raw),
             tmdb_id=None,
             tvdb_id=None,
+            imdb_id=None,
             poster=parse_asset(raw.get("poster")),
             backdrop=parse_asset(raw.get("backdrop")),
             logo=parse_asset(raw.get("logo")),
@@ -566,6 +570,7 @@ def media_from_set(ref: SetRef) -> Media:
             year=to_year(raw.get("year"), "releaseDate", payload=raw),
             tmdb_id=None,
             tvdb_id=None,
+            imdb_id=None,
             poster=parse_asset(raw.get("poster")),
             backdrop=parse_asset(raw.get("backdrop")),
             logo=parse_asset(raw.get("logo")),
@@ -587,6 +592,7 @@ def media_from_set(ref: SetRef) -> Media:
             year=to_year(raw.get("year"), "firstReleaseDate", payload=raw),
             tmdb_id=None,
             tvdb_id=None,
+            imdb_id=None,
             poster=parse_asset(raw.get("poster")),
             backdrop=parse_asset(raw.get("backdrop")),
             logo=parse_asset(raw.get("logo")),
@@ -605,6 +611,7 @@ def member_from_set(raw: dict) -> Media:
         year=to_year(raw.get("year"), "releaseDate", payload=raw),
         tmdb_id=None,
         tvdb_id=None,
+        imdb_id=None,
         poster=parse_asset(raw.get("poster")),
         backdrop=parse_asset(raw.get("backdrop")),
         logo=parse_asset(raw.get("logo")),
@@ -627,6 +634,7 @@ def with_external_ids(client: MediuxClient, media: Media) -> Media:
         title=str(detail.get("title") or media.title),
         tmdb_id=_as_id(external.get("tmdb")),
         tvdb_id=_as_id(external.get("tvdb")),
+        imdb_id=_as_id(external.get("imdb")),
         provider_ids_missing=False,
     )
 
@@ -777,19 +785,19 @@ def build_artifacts(
     if media.provider_ids_missing:
         warnings.append(
             "Mediux has no title record for this media (it may have been removed), so the "
-            "TVDb/TMDb ID could not be read. The Mediux ID is used as the metadata key and "
-            "Kometa may not match it."
+            "TVDb/TMDb/IMDb ID could not be read. The Mediux ID is used as the metadata "
+            "key and Kometa may not match it."
         )
-    elif ref.kind == "show" and not media.tvdb_id:
+    elif ref.kind == "show" and not media.tvdb_id and not media.imdb_id:
         if media.tmdb_id:
             warnings.append(
-                "Mediux has no TVDb ID for this show. Kometa matches shows by TVDb ID, "
-                "so this entry may not apply."
+                "Mediux has no TVDb or IMDb ID for this show. Kometa matches shows by "
+                "TVDb ID, so this entry may not apply."
             )
         else:
             warnings.append(
-                "Mediux has no TVDb or TMDb ID for this show; the Mediux ID is used as "
-                "the metadata key and Kometa will probably not match it."
+                "Mediux has no TVDb, IMDb or TMDb ID for this show; the Mediux ID is used "
+                "as the metadata key and Kometa will probably not match it."
             )
 
     if ref.kind == "movie" and not media.tmdb_id and not media.provider_ids_missing:
@@ -985,6 +993,7 @@ def describe(target: Target, ref: SetRef, media: Media, *, titlecards: bool) -> 
         for part in (
             f"TMDb {media.tmdb_id}" if media.tmdb_id else "",
             f"TVDb {media.tvdb_id}" if media.tvdb_id else "",
+            f"IMDb {media.imdb_id}" if media.imdb_id else "",
         )
         if part
     )
