@@ -1,0 +1,13 @@
+# Poster from:
+# https://mediux.io/sets/87539
+
+external_templates:
+  - file: data/_templates.yml
+
+collections:
+
+  "Vacation Friends":
+    template: { name: Collection, collection: 1156429, order: release }
+    url_poster: "https://img.mediux.io/assets/original/96cf845d-7f82-4b90-a4d5-f370d891b513.png"
+    url_background: "https://image.tmdb.org/t/p/original/gtZpuSgQZBNFj5aDyOM8CO5yCyk.jpg"
+    summary: "A carefully planned life gets hijacked by the last people anyone would invite. A straight-laced couple's wild resort fling with two glorious disasters follows them home, then drags them back to the Caribbean for a wedding, a baby, and a business deal that never had a chance of staying professional. Beneath the tequila and the terrible decisions, both couples learn that the friends who wreck your itinerary are usually the ones who show up when it counts, and that letting go of control is the only way to actually have fun."

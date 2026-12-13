@@ -1,7 +1,7 @@
 POSTER AUDIT REPORT
 ============================================================
-Total .yml files scanned (metadata): 1898
-Total .yml files scanned (collections): 228
+Total .yml files scanned (metadata): 1905
+Total .yml files scanned (collections): 229
 
 ============================================================
 SECTION 1: METADATA - MISSING "# Posters from:" HEADER
@@ -16,7 +16,7 @@ Count: 0
 ============================================================
 SECTION 3: METADATA - FILES USING theposterdb.com
 (Excludes anime/ and anime-movies/ directories)
-Count: 37
+Count: 36
 ============================================================
 metadata/movies/A Nightmare on Elm Street.yml
 metadata/movies/Ballerina.yml
@@ -34,7 +34,6 @@ metadata/movies/Lake Placid.yml
 metadata/movies/Naked Gun.yml
 metadata/movies/Pet Sematary (Reboot).yml
 metadata/movies/Pet Sematary.yml
-metadata/movies/Ready or Not.yml
 metadata/movies/Resident Evil.yml
 metadata/movies/RoboCop.yml
 metadata/movies/Rush Hour.yml
@@ -70,7 +69,7 @@ collections/movies/How to Train Your Dragon.yml
 ============================================================
 SECTION 6: COLLECTIONS - FILES USING theposterdb.com
 (Excludes anime/ and anime-movies/ directories)
-Count: 43
+Count: 42
 ============================================================
 collections/movies/A Nightmare on Elm Street.yml
 collections/movies/Alien-Predator Universe.yml
@@ -90,7 +89,6 @@ collections/movies/Middle-Earth.yml
 collections/movies/Naked Gun.yml
 collections/movies/Pet Sematary (Reboot).yml
 collections/movies/Pet Sematary.yml
-collections/movies/Ready or Not.yml
 collections/movies/Resident Evil.yml
 collections/movies/RoboCop.yml
 collections/movies/Rush Hour.yml
