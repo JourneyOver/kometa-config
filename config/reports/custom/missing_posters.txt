@@ -1,12 +1,11 @@
-Total YML files scanned: 173
-Total unique YML poster entries: 173
-Total missing series/movie posters: 2334
-Total missing seasonal posters: 740
+Total YML files scanned: 175
+Total unique YML poster entries: 175
+Total missing series/movie posters: 2332
+Total missing seasonal posters: 739
 Total excluded titles: 0
 ------------------------------------------------------------
 
-=== Anime (Missing Series/Movie Posters: 263) ===
-#I'm Looking for a Zombie (2026)
+=== Anime (Missing Series/Movie Posters: 262) ===
 A Misanthrope Teaches a Class for Demi-Humans (2026)
 A Place Further than the Universe (2018)
 A Returner's Magic Should Be Special (2023)
@@ -270,8 +269,7 @@ Zom 100: Bucket List of the Dead (2023)
 ZOMBIE LAND SAGA (2018)
 【OSHI NO KO】 (2023)
 
-=== Anime-Movies (Missing Series/Movie Posters: 77) ===
-5 Centimeters per Second (2007)
+=== Anime-Movies (Missing Series/Movie Posters: 76) ===
 A Silent Voice: The Movie (2016)
 A Whisker Away (2020)
 Belle (2021)
@@ -2347,8 +2345,7 @@ Your Friendly Neighborhood Spider-Man (2025)
 Your Friends & Neighbors (2025)
 Z Nation (2014)
 
-=== Anime (Missing Seasonal Posters: 263) ===
-#I'm Looking for a Zombie (2026) (Missing Seasons: 1)
+=== Anime (Missing Seasonal Posters: 262) ===
 A Misanthrope Teaches a Class for Demi-Humans (2026) (Missing Seasons: 1)
 A Place Further than the Universe (2018) (Missing Seasons: 1)
 A Returner's Magic Should Be Special (2023) (Missing Seasons: 1, 2)
