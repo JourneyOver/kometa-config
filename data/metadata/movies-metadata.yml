@@ -1,5 +1,134 @@
 metadata:
 
+  176068: # +1 (2013)
+    url_poster: "https://img.mediux.io/assets/original/f316bd96-d97f-4c35-aa9e-974e8fd99555.png"
+
+  520946: # 100% Wolf (2020)
+    url_poster: "https://img.mediux.io/assets/original/2e7aab75-4766-4d93-bea8-3e7f79d756f7.png"
+
+  11674: # 101 Dalmatians (1996)
+    url_poster: "https://img.mediux.io/assets/original/773c7689-6520-4ab6-894e-1090a2b885f5.jpg"
+
+  13654: # 101 Dalmatians II: Patch's London Adventure (2003)
+    url_poster: "https://img.mediux.io/assets/original/42ced276-b9ab-4b6f-8da9-6da104c627f9.jpg"
+
+  10481: # 102 Dalmatians (2000)
+    url_poster: "https://img.mediux.io/assets/original/449fc07b-072a-493d-9b1b-8919aeb71cad.jpg"
+
+  76203: # 12 Years a Slave (2013)
+    url_poster: "https://img.mediux.io/assets/original/6666e192-2315-4dbd-9771-467916526c88.png"
+
+  44115: # 127 Hours (2010)
+    url_poster: "https://img.mediux.io/assets/original/8a6e1d3d-021d-4ac1-824c-6a7dc3c79633.png"
+
+  787723: # 13 Minutes (2021)
+    url_poster: "https://img.mediux.io/assets/original/14e7e896-1696-466f-87a8-c5b23570d551.png"
+
+  3021: # 1408 (2007)
+    url_poster: "https://img.mediux.io/assets/original/ab339662-067a-4a95-9ebb-2f8ff6dc39fe.png"
+
+  530915: # 1917 (2019)
+    url_poster: "https://img.mediux.io/assets/original/6744b632-82f4-4444-8c88-97ad8a49a613.jpg"
+
+  974663: # 200% Wolf (2024)
+    url_poster: "https://img.mediux.io/assets/original/6b5f9f2a-8cd8-4a42-9463-96e10aba6fb6.png"
+
+  14161: # 2012 (2009)
+    url_poster: "https://img.mediux.io/assets/original/2bd33530-8066-4c99-82b3-834276ed4eb1.png"
+
+  528085: # 2067 (2020)
+    url_poster: "https://img.mediux.io/assets/original/287a91ad-14dd-4ce9-9e80-de43a8084275.png"
+
+  1023915: # 2073 (2024)
+    url_poster: "https://img.mediux.io/assets/original/f20a33df-5084-46dc-b8ce-670034dc0d3d.jpg"
+
+  170: # 28 Days Later (2002)
+    url_poster: "https://img.mediux.io/assets/original/df063cb8-455a-4a9a-9dfc-a5b1fd161bd2.jpg"
+
+  1562: # 28 Weeks Later (2007)
+    url_poster: "https://img.mediux.io/assets/original/a4819998-d85c-418b-b6c3-eefe180e79cc.jpg"
+
+  1100988: # 28 Years Later (2025)
+    url_poster: "https://img.mediux.io/assets/original/02763373-4e62-4620-893b-9e6c7df13b70.jpg"
+
+  1272837: # 28 Years Later: The Bone Temple (2026)
+    url_poster: "https://img.mediux.io/assets/original/4fc78187-3728-4fe6-bef5-a84edca08919.jpg"
+
+  4513: # 30 Days of Night (2007)
+    url_poster: "https://img.mediux.io/assets/original/63351416-825f-4099-adc3-212fd0dbf3fa.png"
+
+  564082: # 30 Miles from Nowhere (2018)
+    url_poster: "https://img.mediux.io/assets/original/f7768692-9098-4f3a-b968-0fca1ec5ea13.png"
+
+  1271: # 300 (2007)
+    url_poster: "https://img.mediux.io/assets/original/baadd914-8e41-473a-aac1-4d4cb5aa57a2.jpg"
+
+  53182: # 300: Rise of an Empire (2014)
+    url_poster: "https://img.mediux.io/assets/original/574ca4bf-6c84-494b-bd1b-2afd35a64cc4.jpg"
+
+  1319951: # 40 Acres (2025)
+    url_poster: "https://img.mediux.io/assets/original/c1c052a5-0f12-4d3d-b700-36cedb9d8c9b.png"
+
+  403119: # 47 Meters Down (2017)
+    url_poster: "https://img.mediux.io/assets/original/667a962e-d7db-4f2c-bcbf-6b7fd3dc6d14.png"
+
+  480105: # 47 Meters Down: Uncaged (2019)
+    url_poster: "https://img.mediux.io/assets/original/2dc96a12-0361-4ea4-b7be-4d05457573fe.png"
+
+  40807: # 50/50 (2011)
+    url_poster: "https://img.mediux.io/assets/original/14a7b908-3a84-4988-9da0-52f0de4af149.png"
+
+  1824: # 50 First Dates (2004)
+    url_poster: "https://img.mediux.io/assets/original/48032012-88ba-4368-b571-162178efbfde.png"
+
+  19913: # (500) Days of Summer (2009)
+    url_poster: "https://img.mediux.io/assets/original/4cdd4b8c-e6a3-467d-99e2-3a6decb1b605.png"
+
+  244801: # 52 Tuesdays (2014)
+    url_poster: "https://img.mediux.io/assets/original/ce5a29c7-71e5-404c-90eb-34b6de02d09c.png"
+
+  323674: # 6 Years (2015)
+    url_poster: "https://img.mediux.io/assets/original/4ebba7a2-ca5b-465b-9544-6155af4a1fdb.png"
+
+  700391: # 65 (2023)
+    url_poster: "https://img.mediux.io/assets/original/8e9ba332-9c3c-473a-8ee5-c732474999c4.png"
+
+  509585: # 7500 (2019)
+    url_poster: "https://img.mediux.io/assets/original/6fb06deb-b702-4772-a596-3e290481a104.png"
+
+  65: # 8 Mile (2002)
+    url_poster: "https://img.mediux.io/assets/original/6d3c0907-008e-414a-80b4-76c53baaa1b5.png"
+
+  12244: # 9 (2009)
+    url_poster: "https://img.mediux.io/assets/original/0e5a6b86-d7e1-4f76-950b-f3c6deea3a27.png"
+
+  501907: # A Beautiful Day in the Neighborhood (2019)
+    url_poster: "https://img.mediux.io/assets/original/4ebd558a-d2b1-4179-881c-6d8e2eb886c9.png"
+
+  453: # A Beautiful Mind (2001)
+    url_poster: "https://img.mediux.io/assets/original/04e00d44-5a9c-4b20-acb8-e87dceb0a1cb.png"
+
+  9487: # A Bug's Life (1998)
+    url_poster: "https://img.mediux.io/assets/original/781e4c18-6b50-4343-be2b-b2acd1bbc262.png"
+
+  850: # A Christmas Story (1983)
+    url_poster: "https://img.mediux.io/assets/original/76a061ce-eba5-4684-8d72-de5bc8adff9e.png"
+
+  1290159: # A House of Dynamite (2025)
+    url_poster: "https://img.mediux.io/assets/original/e07ee889-e7d7-4be6-ad79-dee44d86f947.jpg"
+
+  467917: # A Kid Like Jake (2018)
+    url_poster: "https://img.mediux.io/assets/original/ff3d5bb8-c461-42dc-84b9-825d6d1de6de.png"
+
+  141043: # A Long Way Down (2014)
+    url_poster: "https://img.mediux.io/assets/original/a3b14f22-1f98-43d8-8eff-09518dafdac1.png"
+
+  188161: # A Million Ways to Die in the West (2014)
+    url_poster: "https://img.mediux.io/assets/original/fdce93b0-1773-497c-a741-0e32c94dd5b9.png"
+
+  950387: # A Minecraft Movie (2025)
+    url_poster: "https://img.mediux.io/assets/original/877035ad-e899-42b6-9542-0a5b8b6a36db.jpg"
+
   348: # Alien (1979)
     url_poster: "https://img.mediux.io/assets/original/677d1a2b-3dab-4140-9b6c-736bcc9f601a.jpg"
 
@@ -185,6 +314,9 @@ metadata:
 
   526896: # Morbius (2022)
     url_poster: "https://img.mediux.io/assets/original/37b8c972-c80f-4be9-bf1c-d124ad7bd56f.jpg"
+
+  12230: # One Hundred and One Dalmatians (1961)
+    url_poster: "https://img.mediux.io/assets/original/8c31e0a3-3a9f-41c3-b34e-f226fce52f34.jpg"
 
   106: # Predator (1987)
     url_poster: "https://img.mediux.io/assets/original/eaaee3c9-e142-4f77-9049-b2227bcb6fcd.jpg"
