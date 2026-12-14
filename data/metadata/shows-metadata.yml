@@ -1,0 +1,47 @@
+metadata:
+
+  411959: # 3 Body Problem (2024)
+    url_poster: "https://img.mediux.io/assets/original/a6d42e50-b203-45d4-bd69-23b696633c0f.jpg"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/51c697b1-f480-462a-a072-69eee73fa93b.jpg"
+
+  79349: # Dexter (2006)
+    url_poster: "https://img.mediux.io/assets/original/0d16e4e3-1d1e-438c-b130-f94004fcfd68.png"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/0aded731-3986-4a6d-b709-c8bf16e584b7.png"
+      2:
+        url_poster: "https://img.mediux.io/assets/original/cfe9195d-ade3-42bd-b93e-208c04070b68.png"
+      3:
+        url_poster: "https://img.mediux.io/assets/original/bc327be0-2560-415f-87a4-7b4de8b3890b.png"
+      4:
+        url_poster: "https://img.mediux.io/assets/original/8d3242d1-3496-406a-addd-b2b7c143da4f.png"
+      5:
+        url_poster: "https://img.mediux.io/assets/original/1de9691a-1be2-44a3-8cfb-a47ca4210b78.png"
+      6:
+        url_poster: "https://img.mediux.io/assets/original/b847a3cc-332a-4491-aa89-5dfd68a17826.png"
+      7:
+        url_poster: "https://img.mediux.io/assets/original/60d8a5bd-82c7-4240-a2ab-0f43ad6493a0.png"
+      8:
+        url_poster: "https://img.mediux.io/assets/original/4aa3ccb0-0429-4f22-878d-9dbc15d6dd2e.png"
+
+  412366: # Dexter: New Blood (2021)
+    url_poster: "https://img.mediux.io/assets/original/6e0da265-dd84-4851-9bcc-8743a67744d2.png"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/f573e6b8-02fa-4bc5-9852-918e57bff535.png"
+
+  430780: # Dexter: Original Sin (2024)
+    url_poster: "https://img.mediux.io/assets/original/300f0628-6e5d-44d0-9023-66a055174542.png"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/40e42613-b727-4b87-ad4b-2c464b09d2ae.png"
+
+  452595: # Dexter: Resurrection (2025)
+    url_poster: "https://img.mediux.io/assets/original/ddc6af73-19fd-4329-aeda-5e6699b3bdb3.png"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/0d274767-93bf-4d44-bf29-13218a33413d.png"
+      2:
+        url_poster: "https://img.mediux.io/assets/original/c835cfaa-673e-441d-a6d4-2ac6f8586333.png"

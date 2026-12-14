@@ -2,40 +2,52 @@
 """
 mediux_to_kometa.py
 
-Turn a Mediux Set into Kometa metadata (or collection) YAML and print it.
+Turn a Mediux Set into Kometa metadata YAML files inside a Kometa config.
 
 The set is read from the Mediux public API (https://api.mediux.io), so no page
 scraping, account, API key or token is involved. Artwork URLs are built from the
 image IDs the API returns, at full size on https://img.mediux.io.
 
-Nothing is written to your config: the YAML goes to stdout for you to paste into a
-file, and progress and reminders go to stderr.
+Files are written to the config's metadata folders; progress and reminders go to
+stderr. Pass --dry-run to see what would be written without touching disk.
 
 Usage:
     python scripts/mediux_to_kometa.py https://mediux.io/sets/13032
     python scripts/mediux_to_kometa.py https://mediux.pro/sets/13032
     python scripts/mediux_to_kometa.py 13032 --backdrops --logos
     python scripts/mediux_to_kometa.py 45123 --titlecards
-    python scripts/mediux_to_kometa.py https://mediux.io/sets/45123 13032
+    python scripts/mediux_to_kometa.py https://mediux.io/sets/45123 13032 --anime
 
 What is generated:
-    Shows        metadata entry keyed by the show's TVDb ID, or its IMDb ID when
-                 Mediux has no TVDb ID, with season posters and, with --titlecards,
-                 episode titlecards under each season.
-    Movies       metadata entry keyed by the movie's TMDb ID.
-    Collections  a `collections:` entry keyed by the collection title and built
-                 from `tmdb_collection`, plus a second `metadata:` document with
-                 the set's member movie posters.
+    Shows        one metadata file in data/metadata/shows, keyed by the show's
+                 TVDb ID (or its IMDb ID when Mediux has no TVDb ID), with season
+                 posters and, with --titlecards, episode titlecards.
+    Movies       one metadata file in data/metadata/movies, keyed by the movie's
+                 TMDb ID.
+    Collections  no collection file. Every member movie with artwork gets its
+                 own metadata file in data/metadata/movies, so a collection set
+                 is never grouped into a single "Movies" file.
+
+Pass --anime to send shows to data/metadata/anime and movies (including the
+member movies of a collection) to data/metadata/anime-movies instead.
+
+Files are named "<Title> (<Year>) {<provider>-<id>}.yml", where the provider is
+the one whose ID Kometa matches on: tmdb for movies, tvdb for shows (imdb when
+TVDb is absent). When no provider ID is available the Mediux ID is used with the
+provider "mediux". For example a set with two Godzilla movies writes
+"Godzilla Minus One (2023) {tmdb-940721}.yml" and
+"Godzilla Minus Zero (2026) {tmdb-1381071}.yml".
 
 Posters are always included. Backdrops (`url_background`), logos (`url_logo`) and
 episode titlecards are added with --backdrops, --logos and --titlecards.
 
-Each document starts with the same source comment the rest of the repo uses:
+Each file starts with the same source comment the rest of the repo uses:
     # Posters from:
     # https://mediux.io/sets/XXXXX
 
-Metadata files belong in data/metadata/; collection files belong in
-data/collections/ and must be listed under `collection_files` in config.yml.
+Metadata files belong in data/metadata/ (movies/, shows/, anime/ and
+anime-movies/). Collection files in data/collections/ are never written by this
+script.
 
 Responses are cached and revalidated with ETags under the user cache directory,
 and 429/503 answers from Mediux are honoured via Retry-After.
@@ -62,7 +74,7 @@ try:
 except ImportError:  # pragma: no cover - dependency error path
     sys.exit("Error: the 'requests' library is required. Install it with: pip install requests")
 
-__version__ = "2.2.0"
+__version__ = "2.3.0"
 
 API_BASE = "https://api.mediux.io"
 IMG_BASE = "https://img.mediux.io"
@@ -471,6 +483,20 @@ class Media:
             return self.tvdb_id or self.imdb_id or self.tmdb_id or str(self.mediux_id)
         return self.tmdb_id or str(self.mediux_id)
 
+    @property
+    def metadata_provider(self) -> str:
+        """The provider that owns `metadata_key`, for filenames and comments."""
+        if self.kind == "show":
+            if self.tvdb_id:
+                return "tvdb"
+            if self.imdb_id:
+                return "imdb"
+            if self.tmdb_id:
+                return "tmdb"
+        elif self.tmdb_id:
+            return "tmdb"
+        return "mediux"
+
 
 def parse_asset(raw: object) -> Asset | None:
     """Build an Asset from an API image object, or None when absent."""
@@ -659,10 +685,10 @@ def quoted(value: str) -> str:
     return json.dumps(value, ensure_ascii=False)
 
 
-def render_header(target: Target, *, collection: bool, warnings: list[str]) -> list[str]:
+def render_header(target: Target, *, warnings: list[str]) -> list[str]:
     """The source comment the rest of the repo uses, plus any warnings."""
     lines = [
-        "# Poster from:" if collection else "# Posters from:",
+        "# Posters from:",
         f"# {target.url}",
     ]
     lines += [f"# WARNING: {comment(warning)}" for warning in warnings]
@@ -718,28 +744,6 @@ def render_metadata_entries(
     return "\n".join(lines).rstrip() + "\n"
 
 
-def render_collection_entry(
-    collection: Media,
-    *,
-    header: list[str],
-    include_backdrops: bool,
-    include_logos: bool,
-) -> str:
-    lines = [*header, "", "collections:", ""]
-    if collection.tmdb_id:
-        note = f"TMDb collection {collection.tmdb_id}"
-    else:
-        note = f"Mediux collection {collection.mediux_id}, no TMDb ID"
-    lines.append(f"  {quoted(collection.title)}: # {note}")
-    lines.append(f"    tmdb_collection: {collection.tmdb_id or collection.mediux_id}")
-    lines += asset_lines(collection.poster, "url_poster", indent="    ")
-    if include_backdrops:
-        lines += asset_lines(collection.backdrop, "url_background", indent="    ")
-    if include_logos:
-        lines += asset_lines(collection.logo, "url_logo", indent="    ")
-    return "\n".join(lines) + "\n"
-
-
 # ---------------------------------------------------------------------------
 # Artifacts
 # ---------------------------------------------------------------------------
@@ -747,6 +751,7 @@ def render_collection_entry(
 
 @dataclass(frozen=True)
 class Artifact:
+    folder: str  # metadata sub-folder: "movies" or "shows"
     filename: str
     content: str
 
@@ -764,22 +769,14 @@ def sanitize_filename(name: str) -> str:
 
 def suggested_filename(media: Media) -> str:
     base = media.title
-    if media.kind == "collection":
-        return sanitize_filename(base) + ".yml"
     if media.year:
         base = f"{base} ({media.year})"
-    return sanitize_filename(base) + ".yml"
+    provider_key = f"{{{media.metadata_provider}-{media.metadata_key}}}"
+    return sanitize_filename(f"{base} {provider_key}") + ".yml"
 
 
-def build_artifacts(
-    ref: SetRef,
-    target: Target,
-    media: Media,
-    *,
-    include_backdrops: bool,
-    include_logos: bool,
-    include_titlecards: bool,
-) -> list[Artifact]:
+def media_warnings(media: Media) -> list[str]:
+    """Warnings for one media entry, based on the IDs Kometa will match on."""
     warnings: list[str] = []
 
     if media.provider_ids_missing:
@@ -788,7 +785,7 @@ def build_artifacts(
             "TVDb/TMDb/IMDb ID could not be read. The Mediux ID is used as the metadata "
             "key and Kometa may not match it."
         )
-    elif ref.kind == "show" and not media.tvdb_id and not media.imdb_id:
+    elif media.kind == "show" and not media.tvdb_id and not media.imdb_id:
         if media.tmdb_id:
             warnings.append(
                 "Mediux has no TVDb or IMDb ID for this show. Kometa matches shows by "
@@ -799,89 +796,127 @@ def build_artifacts(
                 "Mediux has no TVDb, IMDb or TMDb ID for this show; the Mediux ID is used "
                 "as the metadata key and Kometa will probably not match it."
             )
-
-    if ref.kind == "movie" and not media.tmdb_id and not media.provider_ids_missing:
+    elif media.kind == "movie" and not media.tmdb_id:
         warnings.append(
             "Mediux has no TMDb ID for this movie; the Mediux ID is used as the "
             "metadata key and may not match Kometa's TMDb lookup."
         )
 
-    if ref.kind == "collection" and not media.tmdb_id and not media.provider_ids_missing:
-        warnings.append(
-            "Mediux has no TMDb ID for this collection; the Mediux collection ID is "
-            "used for tmdb_collection and may not match Kometa's TMDb lookup."
-        )
+    return warnings
 
-    header = render_header(
-        target,
-        collection=ref.kind == "collection",
-        warnings=warnings,
+
+def has_output_art(
+    media: Media,
+    *,
+    include_backdrops: bool,
+    include_logos: bool,
+    include_titlecards: bool,
+) -> bool:
+    """Whether this media would produce at least one asset in its YAML file."""
+    return (
+        media.poster is not None
+        or any(season.poster is not None for season in media.seasons)
+        or (include_backdrops and media.backdrop is not None)
+        or (include_logos and media.logo is not None)
+        or (include_titlecards and count_titlecards(media) > 0)
     )
-    artifacts: list[Artifact] = []
+
+
+def build_artifacts(
+    ref: SetRef,
+    target: Target,
+    media: Media,
+    *,
+    include_backdrops: bool,
+    include_logos: bool,
+    include_titlecards: bool,
+    anime: bool = False,
+) -> list[Artifact]:
+    movie_folder = "anime-movies" if anime else "movies"
+    show_folder = "anime" if anime else "shows"
 
     if ref.kind == "collection":
-        artifacts.append(
-            Artifact(
-                filename=suggested_filename(media),
-                content=render_collection_entry(
-                    media,
-                    header=header,
-                    include_backdrops=include_backdrops,
-                    include_logos=include_logos,
-                ),
-            )
-        )
-    else:
-        artifacts.append(
-            Artifact(
-                filename=suggested_filename(media),
-                content=render_metadata_entries(
-                    [media],
-                    header=header,
-                    include_backdrops=include_backdrops,
-                    include_logos=include_logos,
-                    include_titlecards=include_titlecards,
-                ),
-            )
-        )
-
-    if ref.kind == "collection":
-        members = [member for member in media.members if member.poster]
-        missing_tmdb = [member.title for member in members if not member.tmdb_id]
-        if missing_tmdb:
-            warnings.append(
-                "No TMDb ID for these member movies, so the Mediux ID is used as the key: "
-                + ", ".join(missing_tmdb[:5])
-                + (" and more." if len(missing_tmdb) > 5 else "")
-            )
-        if members:
-            member_header = render_header(
-                target,
-                collection=False,
-                warnings=warnings,
-            )
-            stem = Path(artifacts[0].filename).stem
+        # Collection files are intentionally not generated. Each member movie
+        # with artwork gets its own metadata file instead.
+        artifacts: list[Artifact] = []
+        for member in media.members:
+            if not has_output_art(
+                member,
+                include_backdrops=include_backdrops,
+                include_logos=include_logos,
+                include_titlecards=include_titlecards,
+            ):
+                continue
             artifacts.append(
                 Artifact(
-                    filename=sanitize_filename(f"{stem} - Movies") + ".yml",
+                    folder=movie_folder,
+                    filename=suggested_filename(member),
                     content=render_metadata_entries(
-                        members,
-                        header=member_header,
+                        [member],
+                        header=render_header(target, warnings=media_warnings(member)),
                         include_backdrops=include_backdrops,
                         include_logos=include_logos,
                         include_titlecards=include_titlecards,
                     ),
                 )
             )
+        return artifacts
 
-    return artifacts
+    folder = show_folder if media.kind == "show" else movie_folder
+    return [
+        Artifact(
+            folder=folder,
+            filename=suggested_filename(media),
+            content=render_metadata_entries(
+                [media],
+                header=render_header(target, warnings=media_warnings(media)),
+                include_backdrops=include_backdrops,
+                include_logos=include_logos,
+                include_titlecards=include_titlecards,
+            ),
+        )
+    ]
 
 
-def count_posters(media: Media) -> int:
-    count = 1 if media.poster else 0
-    count += sum(1 for season in media.seasons if season.poster)
-    count += sum(1 for member in media.members if member.poster)
-    return count
+def default_metadata_dir() -> Path:
+    """The config's data/metadata folder, next to this script's scripts/ folder."""
+    return Path(__file__).resolve().parent.parent / "data" / "metadata"
+
+
+def unique_filename(folder: str, filename: str, used: set[tuple[str, str]]) -> str:
+    """Avoid two targets in one run writing over each other."""
+    stem, suffix = os.path.splitext(filename)
+    candidate = filename
+    counter = 2
+    while (folder, candidate.casefold()) in used:
+        candidate = f"{stem} ({counter}){suffix}"
+        counter += 1
+    used.add((folder, candidate.casefold()))
+    return candidate
+
+
+def write_artifact(
+    artifact: Artifact,
+    metadata_dir: Path,
+    *,
+    dry_run: bool,
+    used: set[tuple[str, str]],
+) -> tuple[Path, str]:
+    filename = unique_filename(artifact.folder, artifact.filename, used)
+    path = metadata_dir / artifact.folder / filename
+    existed = path.exists()
+    if dry_run:
+        return path, "would write"
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(artifact.content, encoding="utf-8")
+    return path, "updated" if existed else "wrote"
+
+
+def display_path(path: Path) -> str:
+    try:
+        return str(path.relative_to(Path.cwd()))
+    except ValueError:
+        return str(path)
 
 
 def count_titlecards(media: Media) -> int:
@@ -900,7 +935,7 @@ def count_titlecards(media: Media) -> int:
 
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
-        description="Print Kometa YAML for a Mediux set; no config files are written.",
+        description="Write Kometa metadata YAML for a Mediux set into data/metadata/.",
         formatter_class=argparse.RawDescriptionHelpFormatter,
         epilog=textwrap.dedent(
             """\
@@ -909,10 +944,12 @@ def build_parser() -> argparse.ArgumentParser:
               %(prog)s https://mediux.pro/sets/13032
               %(prog)s 13032 --backdrops --logos
               %(prog)s 45123 --titlecards
-              %(prog)s https://mediux.io/sets/46522
+              %(prog)s https://mediux.io/sets/46522 --dry-run
 
-            Metadata files belong in data/metadata/. Collection files belong in
-            data/collections/ and are listed under collection_files in config.yml.
+            Metadata files are written under data/metadata/movies/ and
+            data/metadata/shows/; --anime switches those to anime-movies/ and
+            anime/. Collection files are never written: a collection set
+            produces one metadata file per member movie.
             """
         ),
     )
@@ -923,6 +960,23 @@ def build_parser() -> argparse.ArgumentParser:
         "--titlecards",
         action="store_true",
         help="Include episode titlecards under each season",
+    )
+    parser.add_argument(
+        "--anime",
+        action="store_true",
+        help="Write to data/metadata/anime and anime-movies instead of shows and movies",
+    )
+    parser.add_argument(
+        "--metadata-dir",
+        type=Path,
+        default=default_metadata_dir(),
+        metavar="PATH",
+        help="Metadata root to write into (default: %(default)s)",
+    )
+    parser.add_argument(
+        "--dry-run",
+        action="store_true",
+        help="Show the files that would be written without writing them",
     )
     parser.add_argument("--no-cache", action="store_true", help="Do not read or write the response cache")
     parser.add_argument(
@@ -944,23 +998,19 @@ def process_target(
 ) -> tuple[SetRef, Media, list[Artifact]]:
     ref = fetch_set(client, target.set_id)
     media = media_from_set(ref)
-    has_requested_art = (
-        count_posters(media) > 0
-        or (args.backdrops and media.backdrop is not None)
-        or (args.logos and media.logo is not None)
-        or (args.titlecards and count_titlecards(media) > 0)
-    )
-    if not has_requested_art:
-        raise NoArtworkError(
-            f"Mediux set {target.set_id} has no artwork that this run would print.\n"
-            "Try --backdrops, --logos or --titlecards if the set holds other artwork."
-        )
     media = with_external_ids(client, media)
     if media.members:
         media = replace(
             media,
             members=tuple(
-                with_external_ids(client, member) if member.poster else member
+                with_external_ids(client, member)
+                if has_output_art(
+                    member,
+                    include_backdrops=args.backdrops,
+                    include_logos=args.logos,
+                    include_titlecards=args.titlecards,
+                )
+                else member
                 for member in media.members
             ),
         )
@@ -971,12 +1021,24 @@ def process_target(
         include_backdrops=args.backdrops,
         include_logos=args.logos,
         include_titlecards=args.titlecards,
+        anime=args.anime,
     )
+    if not artifacts:
+        if ref.kind == "collection":
+            raise NoArtworkError(
+                f"Mediux set {target.set_id} has no member movie artwork to write.\n"
+                "Collection files are not generated; try --backdrops or --logos if the "
+                "set holds other artwork."
+            )
+        raise NoArtworkError(
+            f"Mediux set {target.set_id} has no artwork that this run would write.\n"
+            "Try --backdrops, --logos or --titlecards if the set holds other artwork."
+        )
     return ref, media, artifacts
 
 
 def info(message: str = "") -> None:
-    """Progress and reminders go to stderr; stdout carries only YAML."""
+    """Progress and reminders go to stderr; stdout is left unused."""
     sys.stdout.flush()
     print(message, file=sys.stderr)
 
@@ -1038,7 +1100,7 @@ def main(argv: list[str] | None = None) -> int:
     )
 
     failures = 0
-    first_document = True
+    used: set[tuple[str, str]] = set()
 
     for index, target in enumerate(targets, start=1):
         if len(targets) > 1:
@@ -1051,13 +1113,16 @@ def main(argv: list[str] | None = None) -> int:
             continue
 
         describe(target, ref, media, titlecards=args.titlecards)
+        if ref.kind == "collection":
+            info("  Collection file: skipped; writing each member movie separately.")
         for artifact in artifacts:
-            sys.stdout.flush()
-            if not first_document:
-                print()
-                print(f"# ---- {artifact.filename} ----")
-            sys.stdout.write(artifact.content)
-            first_document = False
+            path, verb = write_artifact(
+                artifact,
+                args.metadata_dir,
+                dry_run=args.dry_run,
+                used=used,
+            )
+            info(f"  {verb}: {display_path(path)}")
 
     return 1 if failures else 0
 
