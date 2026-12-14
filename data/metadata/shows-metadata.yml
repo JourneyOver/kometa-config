@@ -6,6 +6,52 @@ metadata:
       1:
         url_poster: "https://img.mediux.io/assets/original/51c697b1-f480-462a-a072-69eee73fa93b.jpg"
 
+  337907: # 9-1-1 (2018)
+    url_poster: "https://img.mediux.io/assets/original/1c68a1c9-1747-4704-8fb7-4a46d1736649.png"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/51e5538b-33a9-49e3-85ce-79003978edae.png"
+      2:
+        url_poster: "https://img.mediux.io/assets/original/a4b5f27c-59db-4758-b8e5-8d754af1ae6f.png"
+      3:
+        url_poster: "https://img.mediux.io/assets/original/cb5b834a-c352-4508-ae6e-c0a28549b8d4.png"
+      4:
+        url_poster: "https://img.mediux.io/assets/original/ca58c723-45cf-45b4-af56-26494dc1e9b1.png"
+      5:
+        url_poster: "https://img.mediux.io/assets/original/1752f72a-cd96-4c09-9328-fbf4abf64a3a.png"
+      6:
+        url_poster: "https://img.mediux.io/assets/original/1d372576-6829-4db8-a25b-21780eb005a4.png"
+      7:
+        url_poster: "https://img.mediux.io/assets/original/b8f86643-3972-4e32-99bd-587226b87ecb.png"
+      8:
+        url_poster: "https://img.mediux.io/assets/original/97305770-51e1-4191-85ff-36af9da384f7.png"
+      9:
+        url_poster: "https://img.mediux.io/assets/original/ebea442b-8214-4119-b35c-ffb1756e7619.png"
+      10:
+        url_poster: "https://img.mediux.io/assets/original/9fca227b-f5eb-474f-84bd-cc2d7c6a4831.png"
+
+  364080: # 9-1-1: Lone Star (2020)
+    url_poster: "https://img.mediux.io/assets/original/841529ac-ce95-4acb-a925-68493fa66e16.png"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/2b41d164-6b9b-4d12-85ce-c5dd75fed0ab.png"
+      2:
+        url_poster: "https://img.mediux.io/assets/original/d5751b23-3ede-4e35-87e8-712ad7a2d341.png"
+      3:
+        url_poster: "https://img.mediux.io/assets/original/3715ab0d-ab63-4a32-beed-c63b593eede1.png"
+      4:
+        url_poster: "https://img.mediux.io/assets/original/6a7768d3-e338-4629-97eb-135a525b33df.png"
+      5:
+        url_poster: "https://img.mediux.io/assets/original/382985fe-f542-4f2d-904a-9d128cf7f4fd.png"
+
+  460463: # 9-1-1: Nashville (2025)
+    url_poster: "https://img.mediux.io/assets/original/d57d0d38-adec-43dd-8f1e-7b62e59474b3.png"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/2a024090-4222-49dc-bc74-eb6881705eaa.png"
+      2:
+        url_poster: "https://img.mediux.io/assets/original/e7cc1ce4-3347-49e9-be78-02ee9e699bd9.png"
+
   79349: # Dexter (2006)
     url_poster: "https://img.mediux.io/assets/original/0d16e4e3-1d1e-438c-b130-f94004fcfd68.png"
     seasons:
