@@ -1,6 +1,6 @@
-Total YML files scanned: 294
-Total unique YML poster entries: 294
-Total missing series/movie posters: 2215
+Total YML files scanned: 300
+Total unique YML poster entries: 300
+Total missing series/movie posters: 2209
 Total missing seasonal posters: 734
 Total excluded titles: 0
 ------------------------------------------------------------
@@ -267,18 +267,12 @@ Zom 100: Bucket List of the Dead (2023)
 ZOMBIE LAND SAGA (2018)
 【OSHI NO KO】 (2023)
 
-=== Anime-Movies (Missing Series/Movie Posters: 76) ===
-A Silent Voice: The Movie (2016)
-A Whisker Away (2020)
-Belle (2021)
-Black Clover: Sword of the Wizard King (2023)
+=== Anime-Movies (Missing Series/Movie Posters: 70) ===
 Bleach the Movie: Fade to Black (2008)
 Bleach the Movie: Hell Verse (2010)
 Bleach the Movie: Memories of Nobody (2006)
 Bleach the Movie: The DiamondDust Rebellion (2007)
 Castle in the Sky (1986)
-Chainsaw Man - The Movie: Reze Arc (2025)
-Children Who Chase Lost Voices (2011)
 Cowboy Bebop: The Movie (2001)
 Demon Slayer: Kimetsu no Yaiba Infinity Castle (2025)
 Earwig and the Witch (2020)
