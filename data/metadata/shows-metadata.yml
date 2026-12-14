@@ -52,6 +52,12 @@ metadata:
       2:
         url_poster: "https://img.mediux.io/assets/original/e7cc1ce4-3347-49e9-be78-02ee9e699bd9.png"
 
+  393187: # Ahsoka (2023)
+    url_poster: "https://img.mediux.io/assets/original/8f95155c-f64f-4463-b350-8972b1d11754.jpg"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/95407d28-a880-4a27-b7fd-7b72dd92648a.jpg"
+
   79349: # Dexter (2006)
     url_poster: "https://img.mediux.io/assets/original/0d16e4e3-1d1e-438c-b130-f94004fcfd68.png"
     seasons:

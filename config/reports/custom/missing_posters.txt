@@ -1,7 +1,7 @@
-Total YML files scanned: 275
-Total unique YML poster entries: 275
-Total missing series/movie posters: 2233
-Total missing seasonal posters: 735
+Total YML files scanned: 294
+Total unique YML poster entries: 294
+Total missing series/movie posters: 2215
+Total missing seasonal posters: 734
 Total excluded titles: 0
 ------------------------------------------------------------
 
@@ -345,7 +345,7 @@ Whisper of the Heart (1995)
 Wolf Children (2012)
 Your Name. (2016)
 
-=== Movies (Missing Series/Movie Posters: 1422) ===
+=== Movies (Missing Series/Movie Posters: 1405) ===
 10 Cloverfield Lane (2016)
 2 Fast 2 Furious (2003)
 2-Headed Shark Attack (2012)
@@ -358,28 +358,11 @@ A Good Day to Die Hard (2013)
 A Series of Unfortunate Events (2004)
 A Very Harold & Kumar Christmas (2011)
 A View to a Kill (1985)
-Anemone (2025)
 Angel Has Fallen (2019)
-Angel of Mine (2019)
-Anger Management (2003)
-Animal (2014)
-Anna and the Apocalypse (2018)
 Annabelle (2014)
 Annabelle Comes Home (2019)
 Annabelle: Creation (2017)
-Antlers (2021)
-Antz (1998)
-Apex (2026)
-Apocalypse Z: The Beginning of the End (2024)
-Apocalypto (2006)
-April Fool's Day (2008)
-Arachnophobia (1990)
-Archive (2020)
-Are You Here (2013)
-Argylle (2024)
-Arkansas (2020)
 Army of Darkness (1992)
-ARQ (2016)
 Arrival (2016)
 Arsenic and Old Lace (1944)
 Artemis Fowl (2020)
@@ -1769,7 +1752,7 @@ Zookeeper (2011)
 Zootopia (2016)
 Zootopia 2 (2025)
 
-=== TV-Shows (Missing Series/Movie Posters: 475) ===
+=== TV-Shows (Missing Series/Movie Posters: 474) ===
 11.22.63 (2016)
 12 Monkeys (2015)
 1883 (2021)
@@ -1786,7 +1769,6 @@ After Life (2019)
 Aftermath (2016)
 Agatha All Along (2024)
 Agatha Christie's Seven Dials (2026)
-Ahsoka (2023)
 Alien: Earth (2025)
 All Her Fault (2025)
 All of Us Are Dead (2022)
@@ -2508,7 +2490,7 @@ Zom 100: Bucket List of the Dead (2023) (Missing Seasons: 1)
 ZOMBIE LAND SAGA (2018) (Missing Seasons: 1, 2)
 【OSHI NO KO】 (2023) (Missing Seasons: 1, 2, 3)
 
-=== TV-Shows (Missing Seasonal Posters: 475) ===
+=== TV-Shows (Missing Seasonal Posters: 474) ===
 11.22.63 (2016) (Missing Seasons: 1)
 12 Monkeys (2015) (Missing Seasons: 1, 2, 3, 4)
 1883 (2021) (Missing Seasons: 1)
@@ -2525,7 +2507,6 @@ After Life (2019) (Missing Seasons: 1, 2, 3)
 Aftermath (2016) (Missing Seasons: 1)
 Agatha All Along (2024) (Missing Seasons: 1)
 Agatha Christie's Seven Dials (2026) (Missing Seasons: 1)
-Ahsoka (2023) (Missing Seasons: 1)
 Alien: Earth (2025) (Missing Seasons: 1)
 All Her Fault (2025) (Missing Seasons: 1)
 All of Us Are Dead (2022) (Missing Seasons: 1)
