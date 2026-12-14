@@ -123,17 +123,167 @@ metadata:
   141043: # A Long Way Down (2014)
     url_poster: "https://img.mediux.io/assets/original/a3b14f22-1f98-43d8-8eff-09518dafdac1.png"
 
+  612587: # A.M.I. (2019)
+    url_poster: "https://img.mediux.io/assets/original/9bfec4c3-2ac4-4774-8def-015ed8b142db.png"
+
   188161: # A Million Ways to Die in the West (2014)
     url_poster: "https://img.mediux.io/assets/original/fdce93b0-1773-497c-a741-0e32c94dd5b9.png"
 
   950387: # A Minecraft Movie (2025)
     url_poster: "https://img.mediux.io/assets/original/877035ad-e899-42b6-9542-0a5b8b6a36db.jpg"
 
+  377: # A Nightmare on Elm Street (1984)
+    url_poster: "https://theposterdb.com/api/assets/210682"
+
+  23437: # A Nightmare on Elm Street (2010)
+    url_poster: "https://theposterdb.com/api/assets/210689"
+
+  10072: # A Nightmare on Elm Street 3: Dream Warriors (1987)
+    url_poster: "https://theposterdb.com/api/assets/210684"
+
+  10131: # A Nightmare on Elm Street 4: The Dream Master (1988)
+    url_poster: "https://theposterdb.com/api/assets/210685"
+
+  10014: # A Nightmare on Elm Street Part 2: Freddy's Revenge (1985)
+    url_poster: "https://theposterdb.com/api/assets/210683"
+
+  10160: # A Nightmare on Elm Street: The Dream Child (1989)
+    url_poster: "https://theposterdb.com/api/assets/210686"
+
+  447332: # A Quiet Place (2018)
+    url_poster: "https://img.mediux.io/assets/original/92d2df7c-48f8-42d0-884a-7f77f0d20c1b.jpg"
+
+  762441: # A Quiet Place: Day One (2024)
+    url_poster: "https://img.mediux.io/assets/original/7525ac42-8279-4281-829a-a40dd6f5a94c.jpg"
+
+  520763: # A Quiet Place Part II (2021)
+    url_poster: "https://img.mediux.io/assets/original/d321358d-7eef-4149-9884-218a2211852b.jpg"
+
+  1013850: # A Real Pain (2024)
+    url_poster: "https://img.mediux.io/assets/original/bf7c9cd9-bcbb-43ba-9a7d-7e0bee61f7f2.jpg"
+
+  332562: # A Star Is Born (2018)
+    url_poster: "https://img.mediux.io/assets/original/7ea5bf76-945e-4cb8-af37-a799fdff9efb.png"
+
+  72358: # A Thousand Words (2012)
+    url_poster: "https://img.mediux.io/assets/original/b371a74c-d4cf-4a47-86a9-f8483b8b3ab6.png"
+
+  10229: # A Walk to Remember (2002)
+    url_poster: "https://img.mediux.io/assets/original/b98a172f-a74d-42cb-aba1-22ef8f3e5041.png"
+
+  699102: # A Week Away (2021)
+    url_poster: "https://img.mediux.io/assets/original/67337cc6-0d8c-4ced-b254-33ac14453c45.png"
+
+  1197306: # A Working Man (2025)
+    url_poster: "https://img.mediux.io/assets/original/879ad760-f171-4624-88f1-8e8278584387.jpg"
+
+  438590: # A-X-L (2018)
+    url_poster: "https://img.mediux.io/assets/original/7ecbfd6d-51cf-4e86-8aca-fb93f3242630.png"
+
+  575094: # Abigail (2019)
+    url_poster: "https://img.mediux.io/assets/original/0827b8f9-e927-48d8-9357-bf100d281138.png"
+
+  1111873: # Abigail (2024)
+    url_poster: "https://img.mediux.io/assets/original/145a1b4e-8d75-4f8f-b6f7-13057166971a.jpg"
+
+  431580: # Abominable (2019)
+    url_poster: "https://img.mediux.io/assets/original/80eb20b4-36ae-4704-9994-336d4ecdbda4.jpg"
+
+  245: # About a Boy (2002)
+    url_poster: "https://img.mediux.io/assets/original/1827d4ec-65bd-4deb-95ef-257b0762d326.png"
+
+  122906: # About Time (2013)
+    url_poster: "https://img.mediux.io/assets/original/3ed66314-319b-4655-b44a-e1be6ee16196.png"
+
+  609734: # Above the Shadows (2019)
+    url_poster: "https://img.mediux.io/assets/original/58e394d8-f0d5-4fc1-aa3e-14e06eced545.png"
+
+  72331: # Abraham Lincoln: Vampire Hunter (2012)
+    url_poster: "https://img.mediux.io/assets/original/223dc3ed-7151-47d9-980a-381b88d65fbd.png"
+
+  98948: # Abraham Lincoln vs. Zombies (2012)
+    url_poster: "https://img.mediux.io/assets/original/aae169c8-6f49-41ec-8dd7-f6a23d4c17ec.png"
+
+  86828: # Absolutely Anything (2015)
+    url_poster: "https://img.mediux.io/assets/original/4dd197f1-ec1f-4a01-aa4a-9dec823a6006.png"
+
+  9788: # Accepted (2006)
+    url_poster: "https://img.mediux.io/assets/original/1f0e5bd9-2938-4f25-8742-a8909a62141a.png"
+
+  419704: # Ad Astra (2019)
+    url_poster: "https://img.mediux.io/assets/original/19acce9b-d7d6-4764-989a-6741bd963586.png"
+
+  429300: # Adrift (2018)
+    url_poster: "https://img.mediux.io/assets/original/ce467538-036a-4b93-aa12-f142a26d6c63.png"
+
+  287587: # Adult Beginners (2014)
+    url_poster: "https://img.mediux.io/assets/original/098e0e62-d610-434b-87ee-df6ffb93be57.png"
+
+  1083420: # Adulthood (2025)
+    url_poster: "https://img.mediux.io/assets/original/96e2f19b-10aa-4eac-a96b-3e1f249f1f14.jpg"
+
+  1062215: # Afraid (2024)
+    url_poster: "https://img.mediux.io/assets/original/03773720-59f5-4c56-9b34-b9a551540632.png"
+
+  537915: # After (2019)
+    url_poster: "https://img.mediux.io/assets/original/c3ad27b4-1bc0-448e-b46a-0ab465e9584b.png"
+
+  82700: # After Earth (2013)
+    url_poster: "https://img.mediux.io/assets/original/5b78d59f-1384-421d-bda0-24ffcca0e6ec.png"
+
+  744276: # After Ever Happy (2022)
+    url_poster: "https://img.mediux.io/assets/original/964516c4-0c1b-470e-b0b7-24a46456cf60.png"
+
+  820525: # After Everything (2023)
+    url_poster: "https://img.mediux.io/assets/original/e6fc73c6-7bd4-4d23-b660-dd607b051992.png"
+
+  613504: # After We Collided (2020)
+    url_poster: "https://img.mediux.io/assets/original/f7e023da-982d-4e68-9621-9afc71ca2a39.png"
+
+  744275: # After We Fell (2021)
+    url_poster: "https://img.mediux.io/assets/original/e555ebe7-ea71-4d07-bf11-b1f5e5f99f2e.png"
+
+  507244: # Afterburn (2025)
+    url_poster: "https://img.mediux.io/assets/original/28ed2aac-8f9f-4acb-ab9a-7a49a16d1f66.png"
+
+  1081012: # Aftermath (2024)
+    url_poster: "https://img.mediux.io/assets/original/3a28e454-f5b0-44a5-a86f-9f0b53436ec0.png"
+
+  302828: # Against the Sun (2014)
+    url_poster: "https://img.mediux.io/assets/original/96fb4361-ef88-4b81-9c25-6194b5f1be4a.png"
+
+  588921: # Ainbo: Spirit of the Amazon (2021)
+    url_poster: "https://img.mediux.io/assets/original/cf8d2998-5c03-4787-a83d-b6792617cf59.png"
+
+  812: # Aladdin (1992)
+    url_poster: "https://img.mediux.io/assets/original/86f19553-5417-41ad-b647-6d4a13dd97e7.jpg"
+
+  420817: # Aladdin (2019)
+    url_poster: "https://img.mediux.io/assets/original/4054ef38-2e00-4608-a1c1-4eaca3397e82.png"
+
+  11238: # Aladdin and the King of Thieves (1996)
+    url_poster: "https://img.mediux.io/assets/original/bc8c0aa5-feb3-43da-942f-35612d860ff8.jpg"
+
+  511785: # Alex Strangelove (2018)
+    url_poster: "https://img.mediux.io/assets/original/3de52712-3546-4f8c-b1fc-daf3b5a6b98b.png"
+
+  12092: # Alice in Wonderland (1951)
+    url_poster: "https://img.mediux.io/assets/original/fe250902-8a4a-4a63-96d7-6191ce23bbb7.png"
+
+  12155: # Alice in Wonderland (2010)
+    url_poster: "https://img.mediux.io/assets/original/c7e21445-8f66-49d9-8ded-c7913261d4c5.jpg"
+
+  241259: # Alice Through the Looking Glass (2016)
+    url_poster: "https://img.mediux.io/assets/original/33653651-261a-4c51-b2f5-c1d6f9459e2b.jpg"
+
   348: # Alien (1979)
     url_poster: "https://img.mediux.io/assets/original/677d1a2b-3dab-4140-9b6c-736bcc9f601a.jpg"
 
   126889: # Alien: Covenant (2017)
     url_poster: "https://img.mediux.io/assets/original/2f77ef1e-29a1-43b0-a043-d2c514150226.jpg"
+
+  312526: # Alien Outpost (2014)
+    url_poster: "https://img.mediux.io/assets/original/2339f076-11c6-4d49-a49a-8ee7e30fea4b.png"
 
   8078: # Alien Resurrection (1997)
     url_poster: "https://img.mediux.io/assets/original/d8fec794-a640-48e5-b5b2-09a33f567c7e.jpg"
@@ -149,6 +299,93 @@ metadata:
 
   440: # Aliens vs Predator: Requiem (2007)
     url_poster: "https://img.mediux.io/assets/original/ed0aca70-d57e-4dab-927e-bd78376f94a2.jpg"
+
+  11497: # All Dogs Go to Heaven (1989)
+    url_poster: "https://img.mediux.io/assets/original/befcbf85-dd91-4783-9872-3f5836207238.jpg"
+
+  19042: # All Dogs Go to Heaven 2 (1996)
+    url_poster: "https://img.mediux.io/assets/original/2abb3c1e-f020-4af2-9a27-2cd311343ac3.jpg"
+
+  361043: # All Hallows' Eve 2 (2015)
+    url_poster: "https://img.mediux.io/assets/original/f5cf33d1-1e35-48e2-b14f-f2e46ec03480.png"
+
+  231001: # All Hallows' Eve (2013)
+    url_poster: "https://img.mediux.io/assets/original/aa659904-1725-4535-b9cc-12b07136aee4.png"
+
+  1369988: # All Hallows' Eve: Inferno (2024)
+    url_poster: "https://img.mediux.io/assets/original/cb67914c-4b03-484b-99df-fbcee4c5ce41.png"
+
+  1118800: # All Hallows' Eve: Trickster (2023)
+    url_poster: "https://img.mediux.io/assets/original/2dea1652-16f0-4e27-a158-b7feaf460d53.png"
+
+  632322: # All My Life (2020)
+    url_poster: "https://img.mediux.io/assets/original/a1b23df5-5e65-4e83-99de-c1a974ae9c2e.png"
+
+  322517: # All Summers End (2017)
+    url_poster: "https://img.mediux.io/assets/original/2b6dafd0-40f8-4544-8288-10a25444361e.png"
+
+  342470: # All the Bright Places (2020)
+    url_poster: "https://img.mediux.io/assets/original/c62bf663-9642-4917-87db-59a89d1ac423.png"
+
+  1530875: # All the Devils Are Here (2025)
+    url_poster: "https://img.mediux.io/assets/original/52407c8d-6af6-45b9-9f22-aa17d576094b.jpg"
+
+  347123: # All the Way (2016)
+    url_poster: "https://img.mediux.io/assets/original/3c0ffbcd-78d7-4c8f-a9ec-63ae61830099.png"
+
+  436459: # Almost Friends (2017)
+    url_poster: "https://img.mediux.io/assets/original/853138a6-e4be-4b9a-aab4-e09b90be0702.png"
+
+  222936: # Aloha (2015)
+    url_poster: "https://img.mediux.io/assets/original/8c4d81e0-a61c-4141-a07f-a12e75d48b74.png"
+
+  399360: # Alpha (2018)
+    url_poster: "https://img.mediux.io/assets/original/949d6398-67d8-4228-8406-3e7dede1e8cf.png"
+
+  6477: # Alvin and the Chipmunks (2007)
+    url_poster: "https://img.mediux.io/assets/original/2c02176e-1dae-48a0-84db-1bbabfbe89f5.jpg"
+
+  55301: # Alvin and the Chipmunks: Chipwrecked (2011)
+    url_poster: "https://img.mediux.io/assets/original/e5bab3c1-8ce6-43dd-a400-e12dafa13853.jpg"
+
+  258509: # Alvin and the Chipmunks: The Road Chip (2015)
+    url_poster: "https://img.mediux.io/assets/original/799799f1-12a7-4da2-86a8-e2e5441ba7cd.jpg"
+
+  23398: # Alvin and the Chipmunks: The Squeakquel (2009)
+    url_poster: "https://img.mediux.io/assets/original/96d51037-06f6-422b-8a97-90f815ac57da.jpg"
+
+  1248753: # Amber Alert (2024)
+    url_poster: "https://img.mediux.io/assets/original/8a448edd-fb0a-4bce-a8f6-67c61beafa1a.png"
+
+  367551: # American Hero (2015)
+    url_poster: "https://img.mediux.io/assets/original/6144a423-9a97-4b7a-bfac-910cd12c9c02.png"
+
+  743601: # American Murder: The Family Next Door (2020)
+    url_poster: "https://img.mediux.io/assets/original/be2e73f2-e54d-482d-806e-3350851bc1b3.png"
+
+  51985: # An All Dogs Christmas Carol (1998)
+    url_poster: "https://img.mediux.io/assets/original/a3a8f2c5-cb81-4df3-9eac-294f05a0d5e8.jpg"
+
+  628917: # An American Pickle (2020)
+    url_poster: "https://img.mediux.io/assets/original/ec920dc3-9571-43fb-acf3-058a4051a929.png"
+
+  9360: # Anaconda (1997)
+    url_poster: "https://img.mediux.io/assets/original/355f8f62-5ab1-4129-ac07-2edb7967e95e.png"
+
+  1234731: # Anaconda (2025)
+    url_poster: "https://img.mediux.io/assets/original/95ec019a-2449-4068-8d7b-e6a458dafebc.png"
+
+  14863: # Anaconda 3: Offspring (2008)
+    url_poster: "https://img.mediux.io/assets/original/6eafc4e7-b7d1-4419-923d-fe45ac106b71.png"
+
+  11237: # Anacondas: The Hunt for the Blood Orchid (2004)
+    url_poster: "https://img.mediux.io/assets/original/df70e87e-3265-4ed3-bfff-aadfd6a1d40b.png"
+
+  19543: # Anacondas: Trail of Blood (2009)
+    url_poster: "https://img.mediux.io/assets/original/fd4c78b0-9ddd-48e9-8c4e-b1c0886c865c.png"
+
+  9444: # Anastasia (1997)
+    url_poster: "https://img.mediux.io/assets/original/a5c4722a-3995-40d0-819a-adb4cb5582a3.png"
 
   102899: # Ant-Man (2015)
     url_poster: "https://img.mediux.io/assets/original/cbedf694-b2c8-46c0-b9dc-13e29ae7926f.jpg"
@@ -213,6 +450,9 @@ metadata:
   565770: # Blue Beetle (2023)
     url_poster: "https://img.mediux.io/assets/original/0fa76d6f-684b-443e-a02a-a24a357b4c3a.jpg"
 
+  310: # Bruce Almighty (2003)
+    url_poster: "https://img.mediux.io/assets/original/3a388a8e-062c-46c3-af3a-cf5a5281ec21.jpg"
+
   822119: # Captain America: Brave New World (2025)
     url_poster: "https://img.mediux.io/assets/original/5979072c-b724-49fe-be83-c6a8c93f6c5d.jpg"
 
@@ -258,6 +498,39 @@ metadata:
   524434: # Eternals (2021)
     url_poster: "https://img.mediux.io/assets/original/60f04d3b-85a4-4ffa-b7dc-2101cf6fa919.jpg"
 
+  2698: # Evan Almighty (2007)
+    url_poster: "https://img.mediux.io/assets/original/b352c2df-0a38-49c5-a3d5-950d677a293d.jpg"
+
+  11284: # Freddy's Dead: The Final Nightmare (1991)
+    url_poster: "https://theposterdb.com/api/assets/210687"
+
+  6466: # Freddy vs. Jason (2003)
+    url_poster: "https://theposterdb.com/api/assets/524527"
+
+  4488: # Friday the 13th (1980)
+    url_poster: "https://theposterdb.com/api/assets/181452"
+
+  13207: # Friday the 13th (2009)
+    url_poster: "https://theposterdb.com/api/assets/181462"
+
+  9731: # Friday the 13th: A New Beginning (1985)
+    url_poster: "https://theposterdb.com/api/assets/181456"
+
+  9725: # Friday the 13th Part 2 (1981)
+    url_poster: "https://theposterdb.com/api/assets/181453"
+
+  9728: # Friday the 13th Part III (1982)
+    url_poster: "https://theposterdb.com/api/assets/181454"
+
+  10281: # Friday the 13th Part VII - The New Blood (1988)
+    url_poster: "https://theposterdb.com/api/assets/181458"
+
+  10283: # Friday the 13th Part VIII: Jason Takes Manhattan (1989)
+    url_poster: "https://theposterdb.com/api/assets/181459"
+
+  9730: # Friday the 13th: The Final Chapter (1984)
+    url_poster: "https://theposterdb.com/api/assets/181455"
+
   118340: # Guardians of the Galaxy (2014)
     url_poster: "https://img.mediux.io/assets/original/381d034d-63e4-4a2d-b70f-ed80a0cb6c4b.jpg"
 
@@ -275,6 +548,15 @@ metadata:
 
   68721: # Iron Man 3 (2013)
     url_poster: "https://img.mediux.io/assets/original/14424b8d-3b35-4d39-8abc-3bf607fe76fe.jpg"
+
+  10285: # Jason Goes to Hell: The Final Friday (1993)
+    url_poster: "https://theposterdb.com/api/assets/181460"
+
+  10225: # Jason Lives - Friday the 13th Part VI (1986)
+    url_poster: "https://theposterdb.com/api/assets/181457"
+
+  11470: # Jason X (2001)
+    url_poster: "https://theposterdb.com/api/assets/181461"
 
   475557: # Joker (2019)
     url_poster: "https://img.mediux.io/assets/original/f927088d-2dfb-4043-a29b-96feb873bfa4.jpg"
@@ -435,6 +717,9 @@ metadata:
   346910: # The Predator (2018)
     url_poster: "https://img.mediux.io/assets/original/237fe1fe-bd5f-4937-be29-c81a660a39b9.jpg"
 
+  15969: # The Return of Jafar (1994)
+    url_poster: "https://img.mediux.io/assets/original/81144a04-aff3-4e1e-a726-ebec2558004d.jpg"
+
   436969: # The Suicide Squad (2021)
     url_poster: "https://img.mediux.io/assets/original/e5d6e559-095e-43c1-a4c3-394a0d95fd11.jpg"
 
@@ -467,6 +752,9 @@ metadata:
 
   894205: # Werewolf by Night (2022)
     url_poster: "https://img.mediux.io/assets/original/dace550c-1857-468e-a3ac-c6c80b52511a.jpg"
+
+  11596: # Wes Craven's New Nightmare (1994)
+    url_poster: "https://theposterdb.com/api/assets/210688"
 
   464052: # Wonder Woman 1984 (2020)
     url_poster: "https://img.mediux.io/assets/original/9554ffd9-c8c2-4480-a3ab-1b51e8fcc7ba.jpg"
