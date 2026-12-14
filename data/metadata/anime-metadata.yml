@@ -1,5 +1,17 @@
 metadata:
 
+  467839: # A Misanthrope Teaches a Class for Demi-Humans (2026)
+    url_poster: "https://theposterdb.com/api/assets/681568"
+    seasons:
+      1:
+        url_poster: "https://theposterdb.com/api/assets/681569"
+
+  337623: # A Place Further than the Universe (2018)
+    url_poster: "https://theposterdb.com/api/assets/526588"
+    seasons:
+      1:
+        url_poster: "https://theposterdb.com/api/assets/526589"
+
   468324: # #I'm Looking for a Zombie (2026)
     url_poster: "https://theposterdb.com/api/assets/750030"
     seasons:

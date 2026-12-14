@@ -13,8 +13,10 @@ the main "Marvel Television" grid.
 
 Each poster card links to a TPDb title page, which carries the title's TMDb ID.
 Movies are keyed by that TMDb ID. Shows are keyed by TVDb or IMDb, because Kometa
-matches show metadata by those IDs; when TMDb does not expose a TVDb ID, an IMDb
-ID is resolved from TMDb or, as a fallback, from IMDb's title search.
+matches show metadata by those IDs. When TPDb or TMDb does not expose the ID
+Kometa needs, the Mediux public API is asked for the title's provider IDs (it
+mirrors TMDB's IDs and needs no key); failing that, an IMDb ID is resolved from
+IMDb's title search and TVMaze.
 
 Collection cards are not written as Kometa collection files. Collection artwork
 is skipped, matching the current Mediux helper; only movie and show metadata
@@ -26,6 +28,11 @@ Output follows mediux_to_kometa.py:
 
 in data/metadata/movies/ and data/metadata/shows/ (or anime-movies/ and anime/
 with --anime). Pass --dry-run to see the paths without writing anything.
+
+A title whose provider ID was resolved on an earlier run under another provider
+(for example an IMDb-keyed file from before Mediux supplied its TVDb ID) has that
+old generated file removed when the new file is written, so one title does not
+end up with two metadata files. Pass --dry-run to see which files would go.
 
 Usage:
     python scripts/tpdb_to_kometa.py https://theposterdb.com/set/11318
@@ -71,10 +78,28 @@ except ImportError:  # pragma: no cover - dependency error path
         "Install it with: pip install beautifulsoup4"
     )
 
-__version__ = "1.0.0"
+# Filename sanitising, YAML helpers and duplicate handling are shared with
+# mediux_to_kometa.py.
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from lib.kometa_metadata import (  # noqa: E402
+    Artifact,
+    NoArtworkError,
+    UserError,
+    comment,
+    default_metadata_dir,
+    info,
+    provider_alias_keys,
+    provider_filename,
+    quoted,
+    user_cache_dir,
+    write_metadata_artifacts,
+)
+
+__version__ = "1.1.0"
 
 SITE_BASE = "https://theposterdb.com"
 TMDB_BASE = "https://www.themoviedb.org"
+MEDIUX_BASE = "https://api.mediux.io"
 TVMAZE_BASE = "https://api.tvmaze.com"
 IMDB_SUGGEST = "https://v3.sg.media-imdb.com/suggestion/x"
 
@@ -98,16 +123,9 @@ MOVIE_QIDS = {"movie", "tvMovie", "short", "video"}
 
 ROW_CLASS = ["row", "d-flex", "flex-wrap", "m-0", "w-100", "mx-n1", "mt-n1"]
 
-RESERVED_FILENAMES = {
-    "CON", "PRN", "AUX", "NUL",
-    *(f"COM{n}" for n in range(1, 10)),
-    *(f"LPT{n}" for n in range(1, 10)),
-}
-
 RE_SET_ID_IN_URL = re.compile(r"/set/(\d+)")
 RE_POSTER_ID_IN_URL = re.compile(r"/(?:poster|posters)/(\d+)")
 RE_DIGITS = re.compile(r"\d+")
-RE_UNSAFE_FILENAME = re.compile(r'[<>:"/\\|?*\x00-\x1f]')
 RE_YEAR_SUFFIX = re.compile(r"\s*\((\d{4})\)\s*$")
 RE_SEASON_SUFFIX = re.compile(
     r"^(?P<base>.+?)\s+-\s+(?:Season\s+(?P<season>\d+)|(?P<specials>Specials))\s*$",
@@ -120,10 +138,6 @@ RE_SEASON_SUFFIX = re.compile(
 # ---------------------------------------------------------------------------
 
 
-class UserError(RuntimeError):
-    """A problem the user can fix (bad URL, unsupported page, no artwork)."""
-
-
 class TpdbError(RuntimeError):
     """A failed HTTP request."""
 
@@ -132,27 +146,13 @@ class TpdbError(RuntimeError):
         self.status = status
 
 
-class NoArtworkError(UserError):
-    """The set exists but holds no artwork this run would write."""
-
-
 # ---------------------------------------------------------------------------
 # Cache and HTTP client
 # ---------------------------------------------------------------------------
 
 
 def default_cache_dir() -> Path:
-    override = os.environ.get("TPDB_CACHE_DIR")
-    if override:
-        return Path(override).expanduser()
-    if os.name == "nt":
-        base = os.environ.get("LOCALAPPDATA") or os.environ.get("APPDATA")
-        if base:
-            return Path(base) / "tpdb-scrape-cache"
-    elif sys.platform == "darwin":
-        return Path.home() / "Library" / "Caches" / "tpdb-scrape-cache"
-    xdg = os.environ.get("XDG_CACHE_HOME")
-    return (Path(xdg) if xdg else Path.home() / ".cache") / "tpdb-scrape-cache"
+    return user_cache_dir("TPDB_CACHE_DIR", "tpdb-scrape-cache")
 
 
 class Cache:
@@ -166,12 +166,15 @@ class Cache:
         digest = hashlib.sha256(key.encode("utf-8")).hexdigest()[:32]
         return self.directory / f"{digest}.json"
 
-    def get(self, key: str, ttl: int) -> object | None:
+    def get_payload(self, key: str, ttl: int) -> dict | None:
+        """Return the whole cache entry, including its ETag, or None."""
         if not self.enabled:
             return None
         try:
             payload = json.loads(self._path(key).read_text("utf-8"))
         except (OSError, ValueError):
+            return None
+        if not isinstance(payload, dict):
             return None
         if payload.get("version") != 3 or payload.get("key") != key:
             return None
@@ -181,9 +184,13 @@ class Cache:
             return None
         if datetime.now(timezone.utc) - fetched_at > timedelta(seconds=ttl):
             return None
-        return payload.get("data")
+        return payload
 
-    def set(self, key: str, data: object) -> None:
+    def get(self, key: str, ttl: int) -> object | None:
+        payload = self.get_payload(key, ttl)
+        return payload.get("data") if payload is not None else None
+
+    def set(self, key: str, data: object, *, etag: str | None = None) -> None:
         if not self.enabled:
             return
         try:
@@ -194,6 +201,8 @@ class Cache:
                 "fetchedAt": datetime.now(timezone.utc).isoformat(),
                 "data": data,
             }
+            if etag:
+                payload["etag"] = etag
             path = self._path(key)
             temp = path.with_suffix(".tmp")
             temp.write_text(json.dumps(payload, ensure_ascii=False), "utf-8")
@@ -283,12 +292,18 @@ class HttpClient:
         url: str,
         *,
         params: dict[str, str] | None = None,
+        headers: dict[str, str] | None = None,
         allow_statuses: tuple[int, ...] = (),
     ) -> requests.Response:
         response: requests.Response | None = None
         for attempt in range(1, MAX_ATTEMPTS + 1):
             try:
-                response = self.session.get(url, params=params, timeout=self.timeout)
+                response = self.session.get(
+                    url,
+                    params=params,
+                    headers=headers,
+                    timeout=self.timeout,
+                )
             except requests.Timeout:
                 raise TpdbError(f"Request timed out after {self.timeout}s: {url}")
             except requests.RequestException as exc:
@@ -641,6 +656,8 @@ class ExternalIds:
     imdb_id: str | None
     tvdb_id: str | None
     source: str
+    tmdb_id: str | None = None
+    mediux_id: str | None = None
 
 
 def titles_plausibly_match(left: str, right: str) -> bool:
@@ -689,6 +706,88 @@ def lookup_tvmaze_tvdb(
     externals = payload.get("externals") or {}
     tvdb_id = externals.get("thetvdb")
     return str(tvdb_id) if tvdb_id else None
+
+
+def _mediux_ids(data: object) -> ExternalIds | None:
+    """Build ExternalIds from a Mediux title response."""
+    if not isinstance(data, dict):
+        return None
+    externals = data.get("externalIds")
+    if not isinstance(externals, dict):
+        return None
+    result = ExternalIds(
+        imdb_id=str(externals["imdb"]) if externals.get("imdb") else None,
+        tvdb_id=str(externals["tvdb"]) if externals.get("tvdb") else None,
+        source="mediux",
+        tmdb_id=str(externals["tmdb"]) if externals.get("tmdb") else None,
+        mediux_id=str(data["id"]) if data.get("id") else None,
+    )
+    return result if (result.imdb_id or result.tvdb_id or result.tmdb_id) else None
+
+
+def lookup_mediux_ids(
+    client: HttpClient,
+    cache: Cache,
+    *,
+    kind: str,
+    tmdb_id: str | None = None,
+    imdb_id: str | None = None,
+) -> ExternalIds | None:
+    """Resolve a title's provider IDs through the Mediux public API.
+
+    Mediux mirrors TMDB's IDs and exposes them in one JSON response, including
+    the TVDb ID that Kometa needs for shows. It only lists titles that have
+    published artwork, so a 404 means "not covered by Mediux", not "no such
+    title", and the caller should keep its other fallbacks.
+
+    Responses are revalidated with their ETag, so an unchanged title costs a
+    304 rather than a full body.
+    """
+    family = "shows" if kind == "show" else "movies"
+    lookups = [("tmdb", tmdb_id), ("imdb", imdb_id)]
+    for provider, key in lookups:
+        if not key:
+            continue
+        cache_key = f"mediux:v2:{family}:{provider}:{key}"
+        entry = cache.get_payload(cache_key, EXTERNAL_CACHE_TTL)
+        headers = {}
+        if entry is not None and entry.get("etag"):
+            headers["If-None-Match"] = str(entry["etag"])
+
+        response = client.get(
+            f"{MEDIUX_BASE}/{family}/{provider}/{quote(key)}",
+            headers=headers,
+            allow_statuses=(304, 400, 404, 410),
+        )
+        if response.status_code == 304:
+            ids = _mediux_ids(entry.get("data") if entry is not None else None)
+            if ids is not None:
+                return ids
+            continue
+        if response.status_code != 200:
+            continue
+        try:
+            payload = response.json()
+        except ValueError:
+            continue
+        data = payload.get("data") if isinstance(payload, dict) else None
+        ids = _mediux_ids(data)
+        if ids is not None:
+            cache.set(
+                cache_key,
+                {
+                    "id": ids.mediux_id,
+                    "externalIds": {
+                        "imdb": ids.imdb_id,
+                        "tvdb": ids.tvdb_id,
+                        "tmdb": ids.tmdb_id,
+                    },
+                },
+                etag=response.headers.get("ETag"),
+            )
+            return ids
+
+    return None
 
 
 def resolve_title(
@@ -833,18 +932,27 @@ def resolve_external_ids(
     title: str,
     year: int | None,
 ) -> ExternalIds | None:
-    key = f"external:{kind}:{tmdb_id or normalize_title(title)}:{year or ''}"
+    # v2: Mediux fallback; the version keeps pre-change cached results from
+    # hiding IDs it can now resolve.
+    key = f"external:v2:{kind}:{tmdb_id or normalize_title(title)}:{year or ''}"
     cached = cache.get(key, EXTERNAL_CACHE_TTL)
     if isinstance(cached, dict):
         return ExternalIds(
             imdb_id=cached.get("imdb_id"),
             tvdb_id=cached.get("tvdb_id"),
             source=cached.get("source") or "cache",
+            tmdb_id=cached.get("tmdb_id"),
+            mediux_id=cached.get("mediux_id"),
         )
 
     imdb_id = None
     tvdb_id = None
+    resolved_tmdb = tmdb_id
+    resolved_mediux = None
+    imdb_from_search = False
     source = "none"
+    mediux: ExternalIds | None = None
+    mediux_tmdb_checked = False
 
     if tmdb_id:
         tmdb_type = "tv" if kind == "show" else "movie"
@@ -865,10 +973,41 @@ def resolve_external_ids(
             if imdb_id or tvdb_id:
                 source = "tmdb"
 
+    # A TVDb ID is the gap that matters most for shows: ask Mediux with the
+    # TMDb ID on the card before spending an IMDb title search.
+    if kind == "show" and tmdb_id and not tvdb_id:
+        mediux_tmdb_checked = True
+        mediux = lookup_mediux_ids(client, cache, kind="show", tmdb_id=tmdb_id)
+        if mediux is not None:
+            imdb_id = imdb_id or mediux.imdb_id
+            tvdb_id = mediux.tvdb_id
+            resolved_tmdb = resolved_tmdb or mediux.tmdb_id
+            resolved_mediux = resolved_mediux or mediux.mediux_id
+            source = "mediux"
+
     if not imdb_id:
         imdb_id = search_imdb(client, title, year, kind)
         if imdb_id:
-            source = "imdb-search"
+            imdb_from_search = True
+            source = "imdb-search" if source == "none" else f"{source}+imdb-search"
+
+    # Mediux fills the remaining gaps: a TVDb ID for a show, or a TMDb ID for
+    # a movie that had none.
+    if (kind == "show" and not tvdb_id) or (kind == "movie" and not resolved_tmdb):
+        if mediux is None:
+            mediux = lookup_mediux_ids(
+                client,
+                cache,
+                kind=kind,
+                tmdb_id=None if mediux_tmdb_checked else tmdb_id,
+                imdb_id=imdb_id,
+            )
+        if mediux is not None:
+            imdb_id = imdb_id or mediux.imdb_id
+            tvdb_id = tvdb_id or mediux.tvdb_id
+            resolved_tmdb = resolved_tmdb or mediux.tmdb_id
+            resolved_mediux = resolved_mediux or mediux.mediux_id
+            source = "mediux+imdb-search" if imdb_from_search else "mediux"
 
     if kind == "show" and imdb_id and not tvdb_id:
         tvdb_id = lookup_tvmaze_tvdb(
@@ -876,22 +1015,30 @@ def resolve_external_ids(
             imdb_id,
             title=title,
             year=year,
-            verify=source == "imdb-search",
+            verify=imdb_from_search,
         )
         if tvdb_id:
-            source = "tvmaze"
+            source = "tvmaze+imdb-search" if imdb_from_search else "tvmaze"
 
-    result = ExternalIds(imdb_id=imdb_id, tvdb_id=tvdb_id, source=source)
-    if result.imdb_id or result.tvdb_id:
+    result = ExternalIds(
+        imdb_id=imdb_id,
+        tvdb_id=tvdb_id,
+        source=source,
+        tmdb_id=resolved_tmdb,
+        mediux_id=resolved_mediux,
+    )
+    if result.imdb_id or result.tvdb_id or result.tmdb_id:
         cache.set(
             key,
             {
                 "imdb_id": result.imdb_id,
                 "tvdb_id": result.tvdb_id,
+                "tmdb_id": result.tmdb_id,
+                "mediux_id": result.mediux_id,
                 "source": result.source,
             },
         )
-    return result if (result.imdb_id or result.tvdb_id) else None
+    return result if (result.imdb_id or result.tvdb_id or result.tmdb_id) else None
 
 
 # ---------------------------------------------------------------------------
@@ -909,30 +1056,11 @@ class Entry:
     seasons: tuple[tuple[int, str], ...] = ()
     source_url: str = ""
     warnings: tuple[str, ...] = ()
-
-
-def comment(value: object) -> str:
-    return re.sub(r"\s+", " ", str(value)).strip()
-
-
-def quoted(value: str) -> str:
-    return json.dumps(value, ensure_ascii=False)
-
-
-def sanitize_filename(name: str) -> str:
-    name = RE_UNSAFE_FILENAME.sub(" ", name)
-    name = re.sub(r"\s+", " ", name).strip(" .")
-    name = name[:150].rstrip(" .")
-    if not name:
-        name = "untitled"
-    if name.split(".", 1)[0].upper() in RESERVED_FILENAMES:
-        name = f"_{name}"
-    return name
+    aliases: frozenset[str] = frozenset()
 
 
 def suggested_filename(entry: Entry) -> str:
-    provider_key = f"{{{entry.provider}-{entry.key}}}"
-    return sanitize_filename(f"{entry.label} {provider_key}") + ".yml"
+    return provider_filename(entry.label, entry.provider, entry.key)
 
 
 def render_entry(entry: Entry) -> str:
@@ -982,13 +1110,25 @@ def build_entry(
             return None
         if external.tvdb_id:
             provider, key = "tvdb", external.tvdb_id
-        else:
+        elif external.imdb_id:
             provider, key = "imdb", external.imdb_id
-        if provider == "imdb" and external.source == "imdb-search":
+        else:
+            print(
+                f"[warning] no TVDb or IMDb ID found for {first.display_title}",
+                file=sys.stderr,
+            )
+            return None
+        if provider == "imdb" and "imdb-search" in external.source:
             warnings.append(
                 "IMDb ID was resolved by title search; verify it matches this show."
             )
 
+        aliases = provider_alias_keys(
+            tmdb_id=info.tmdb_id or external.tmdb_id,
+            tvdb_id=external.tvdb_id,
+            imdb_id=external.imdb_id,
+            mediux_id=external.mediux_id,
+        )
         cover = next((card for card in cards if card.season is None), None)
         seasons: dict[int, str] = {}
         for card in cards:
@@ -1006,11 +1146,14 @@ def build_entry(
             seasons=tuple(sorted(seasons.items())),
             source_url=first.source_url,
             warnings=tuple(warnings),
+            aliases=aliases,
         )
 
     if first.kind == "movie":
+        aliases: frozenset[str]
         if info.tmdb_id:
             provider, key = "tmdb", info.tmdb_id
+            aliases = provider_alias_keys(tmdb_id=info.tmdb_id)
         else:
             external = resolve_external_ids(
                 client,
@@ -1020,16 +1163,26 @@ def build_entry(
                 title=info.title or first.search_title,
                 year=info.year or first.year,
             )
-            if external is None or not external.imdb_id:
+            if external is None or not (external.tmdb_id or external.imdb_id):
                 print(
                     f"[warning] no TMDb or IMDb ID found for {first.display_title}",
                     file=sys.stderr,
                 )
                 return None
-            provider, key = "imdb", external.imdb_id
-            if external.source == "imdb-search":
+            if external.tmdb_id:
+                provider, key = "tmdb", external.tmdb_id
+            else:
+                provider, key = "imdb", external.imdb_id
+            aliases = provider_alias_keys(
+                tmdb_id=external.tmdb_id,
+                imdb_id=external.imdb_id,
+                mediux_id=external.mediux_id,
+            )
+            if "imdb-search" in external.source:
+                provider_name = "TMDb" if provider == "tmdb" else "IMDb"
                 warnings.append(
-                    "IMDb ID was resolved by title search; verify it matches this movie."
+                    f"{provider_name} ID was resolved by title search; "
+                    "verify it matches this movie."
                 )
 
         poster = next((card.poster_url for card in cards if card.poster_url), None)
@@ -1043,6 +1196,7 @@ def build_entry(
             poster=poster,
             source_url=first.source_url,
             warnings=tuple(warnings),
+            aliases=aliases,
         )
 
     return None
@@ -1089,52 +1243,6 @@ def build_entries(
 # ---------------------------------------------------------------------------
 
 
-@dataclass(frozen=True)
-class Artifact:
-    folder: str
-    filename: str
-    content: str
-
-
-def default_metadata_dir() -> Path:
-    return Path(__file__).resolve().parent.parent / "data" / "metadata"
-
-
-def unique_filename(folder: str, filename: str, used: set[tuple[str, str]]) -> str:
-    stem, suffix = os.path.splitext(filename)
-    candidate = filename
-    counter = 2
-    while (folder, candidate.casefold()) in used:
-        candidate = f"{stem} ({counter}){suffix}"
-        counter += 1
-    used.add((folder, candidate.casefold()))
-    return candidate
-
-
-def write_artifact(
-    artifact: Artifact,
-    metadata_dir: Path,
-    *,
-    dry_run: bool,
-    used: set[tuple[str, str]],
-) -> tuple[Path, str]:
-    filename = unique_filename(artifact.folder, artifact.filename, used)
-    path = metadata_dir / artifact.folder / filename
-    existed = path.exists()
-    if dry_run:
-        return path, "would write"
-    path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(artifact.content, encoding="utf-8")
-    return path, "updated" if existed else "wrote"
-
-
-def display_path(path: Path) -> str:
-    try:
-        return str(path.relative_to(Path.cwd()))
-    except ValueError:
-        return str(path)
-
-
 def build_artifacts(entries: list[Entry], *, anime: bool) -> list[Artifact]:
     movie_folder = "anime-movies" if anime else "movies"
     show_folder = "anime" if anime else "shows"
@@ -1146,6 +1254,7 @@ def build_artifacts(entries: list[Entry], *, anime: bool) -> list[Artifact]:
                 folder=folder,
                 filename=suggested_filename(entry),
                 content=render_entry(entry),
+                aliases=entry.aliases,
             )
         )
     return artifacts
@@ -1233,11 +1342,6 @@ def process_target(
     return page, entries, skipped, collections
 
 
-def info(message: str = "") -> None:
-    sys.stdout.flush()
-    print(message, file=sys.stderr)
-
-
 def describe(page: SetPage, entries: list[Entry]) -> None:
     info(f"TPDb set: {page.title}")
     if page.creator:
@@ -1295,14 +1399,12 @@ def main(argv: list[str] | None = None) -> int:
 
         describe(page, entries)
         artifacts = build_artifacts(entries, anime=args.anime)
-        for artifact in artifacts:
-            path, verb = write_artifact(
-                artifact,
-                args.metadata_dir,
-                dry_run=args.dry_run,
-                used=used,
-            )
-            info(f"  {verb}: {display_path(path)}")
+        write_metadata_artifacts(
+            artifacts,
+            metadata_dir=args.metadata_dir,
+            dry_run=args.dry_run,
+            used=used,
+        )
 
         if collections:
             titles = ", ".join(card.display_title for card in collections[:5])
