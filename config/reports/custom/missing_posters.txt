@@ -1,11 +1,11 @@
-Total YML files scanned: 1784
-Total unique YML poster entries: 1784
-Total missing series/movie posters: 732
-Total missing seasonal posters: 732
+Total YML files scanned: 1785
+Total unique YML poster entries: 1785
+Total missing series/movie posters: 731
+Total missing seasonal posters: 731
 Total excluded titles: 0
 ------------------------------------------------------------
 
-=== Anime (Missing Series/Movie Posters: 258) ===
+=== Anime (Missing Series/Movie Posters: 257) ===
 A Returner's Magic Should Be Special (2023)
 Agents of the Four Seasons Dance of Spring (2026)
 Akane-banashi (2026)
@@ -29,7 +29,6 @@ Black Butler (2008)
 Black Clover (2017)
 Black Summoner (2022)
 Black Torch (2026)
-Bleach (2004)
 Blood+ (2005)
 BOFURI: I Don't Want to Get Hurt, so I'll Max Out My Defense. (2020)
 Buddy Daddies (2023)
@@ -745,7 +744,7 @@ Your Friendly Neighborhood Spider-Man (2025)
 Your Friends & Neighbors (2025)
 Z Nation (2014)
 
-=== Anime (Missing Seasonal Posters: 258) ===
+=== Anime (Missing Seasonal Posters: 257) ===
 A Returner's Magic Should Be Special (2023) (Missing Seasons: 1, 2)
 Agents of the Four Seasons Dance of Spring (2026) (Missing Seasons: 1)
 Akane-banashi (2026) (Missing Seasons: 1)
@@ -769,7 +768,6 @@ Black Butler (2008) (Missing Seasons: 1, 2, 3, 4, 5)
 Black Clover (2017) (Missing Seasons: 1, 2)
 Black Summoner (2022) (Missing Seasons: 1)
 Black Torch (2026) (Missing Seasons: 1)
-Bleach (2004) (Missing Seasons: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17)
 Blood+ (2005) (Missing Seasons: 1, 2, 3, 4)
 BOFURI: I Don't Want to Get Hurt, so I'll Max Out My Defense. (2020) (Missing Seasons: 1, 2)
 Buddy Daddies (2023) (Missing Seasons: 1)
