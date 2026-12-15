@@ -17,3 +17,19 @@ metadata:
     seasons:
       1:
         url_poster: "https://theposterdb.com/api/assets/750031"
+
+  389200: # RESIDENT EVIL: Infinite Darkness (2021)
+    url_poster: "https://theposterdb.com/api/assets/387598"
+    seasons:
+      1:
+        url_poster: "https://theposterdb.com/api/assets/387599"
+
+  405920: # SPY x FAMILY (2022)
+    url_poster: "https://theposterdb.com/api/assets/407649"
+    seasons:
+      1:
+        url_poster: "https://theposterdb.com/api/assets/407650"
+      2:
+        url_poster: "https://theposterdb.com/api/assets/413365"
+      3:
+        url_poster: "https://theposterdb.com/api/assets/500113"
