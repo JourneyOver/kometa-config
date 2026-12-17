@@ -1,4 +1,4 @@
-Mediux API reports these as gone (42)
+Mediux API reports these as gone (32)
 
 Grouped by file, then line number
 =================================
@@ -13,16 +13,6 @@ metadata\shows\Black Mirror.yml  (8)
   line 22  be50f724-5342-43c5-b73e-231abac81ca7
   line 24  3a6963bb-93d3-487c-9b7b-3579af35caf9
 
-metadata\shows\Black Summer.yml  (3)
-  line 10  34a41670-39ab-4ed3-9283-0aa03c8b0481
-  line 12  dff1de62-f361-4aaf-91b3-0a1c631edc7c
-  line 14  cb2f826c-85d2-43bb-bdd5-3cd0014e3930
-
-metadata\shows\Dead End - Paranormal Park.yml  (3)
-  line 10  8d13a747-d8df-4107-841e-07ceb9258a48
-  line 12  cbc71ee4-15d3-4434-b126-30ed32e1b367
-  line 14  db842e72-8774-4106-b835-f5c885984abd
-
 metadata\shows\DreamWorks Dragons.yml  (8)
   line 10  2e4fcda1-0190-4c90-a59d-08bcfdcb0e7e
   line 12  e6632caf-5b64-4b14-a17b-b99cd9524eae
@@ -32,12 +22,6 @@ metadata\shows\DreamWorks Dragons.yml  (8)
   line 20  6ed1e3da-5407-41d1-9c2b-4f3199288730
   line 22  53560689-e659-498c-b66e-f8689e62528e
   line 24  0fcba61b-ef33-4eb2-96c3-cd0ef04c121f
-
-metadata\shows\Hemlock Grove.yml  (4)
-  line 10  75174883-ff5b-4be8-a0c8-a38d4a97c1a1
-  line 12  767f4ebf-f0f6-47b8-93ba-08fe4446cf01
-  line 14  15406c96-98eb-4d4d-9918-b1f29e86b740
-  line 16  23b5ef28-36ad-4e6d-8862-9a049d63fe00
 
 metadata\shows\Interview with the Vampire.yml  (3)
   line 10  a8bbd2e7-3948-4cea-b89d-3d0488de47b8

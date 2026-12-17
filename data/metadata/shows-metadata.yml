@@ -584,9 +584,9 @@ metadata:
     url_poster: "https://img.mediux.io/assets/original/61d412b7-646e-41f1-9171-0ba1417881c8.png"
     seasons:
       1:
-        url_poster: "https://api.mediux.pro/assets/dff1de62-f361-4aaf-91b3-0a1c631edc7c"
+        url_poster: "https://img.mediux.io/assets/original/319a8223-5a78-4369-a5d1-bc45661eafae.png"
       2:
-        url_poster: "https://api.mediux.pro/assets/cb2f826c-85d2-43bb-bdd5-3cd0014e3930"
+        url_poster: "https://img.mediux.io/assets/original/1813b50d-32f8-48a7-aa6d-19f57a888e07.png"
 
   424855: # Blade Runner 2099 (2026)
     url_poster: "https://img.mediux.io/assets/original/d64d9f49-9356-4f51-bd56-62943e649bac.png"
@@ -1098,9 +1098,9 @@ metadata:
     url_poster: "https://img.mediux.io/assets/original/838ca7f9-041f-4d5b-88eb-e2a059d24360.png"
     seasons:
       1:
-        url_poster: "https://api.mediux.pro/assets/cbc71ee4-15d3-4434-b126-30ed32e1b367"
+        url_poster: "https://img.mediux.io/assets/original/7427d646-675f-4498-baac-981bb107d283.png"
       2:
-        url_poster: "https://api.mediux.pro/assets/db842e72-8774-4106-b835-f5c885984abd"
+        url_poster: "https://img.mediux.io/assets/original/8c66b16b-8364-4025-a897-a8406d2535c9.png"
 
   72129: # Dead Like Me (2003)
     url_poster: "https://img.mediux.io/assets/original/00efec42-d2eb-42fd-8030-a0fe620e4213.jpg"
@@ -1868,11 +1868,11 @@ metadata:
     url_poster: "https://img.mediux.io/assets/original/3612596e-c009-4e32-b062-58e055b74803.png"
     seasons:
       1:
-        url_poster: "https://api.mediux.pro/assets/767f4ebf-f0f6-47b8-93ba-08fe4446cf01"
+        url_poster: "https://img.mediux.io/assets/original/b3580a17-1b93-4caf-8034-1efddf742da8.png"
       2:
-        url_poster: "https://api.mediux.pro/assets/15406c96-98eb-4d4d-9918-b1f29e86b740"
+        url_poster: "https://img.mediux.io/assets/original/c8fd0606-eb00-4104-bded-c7448983bdc4.png"
       3:
-        url_poster: "https://api.mediux.pro/assets/23b5ef28-36ad-4e6d-8862-9a049d63fe00"
+        url_poster: "https://img.mediux.io/assets/original/d1ba4aba-1185-4d9f-9762-775dab1d1905.png"
 
   419254: # Hijack (2023)
     url_poster: "https://img.mediux.io/assets/original/48679da7-4fd0-4545-a5be-5ae872d79246.jpg"
