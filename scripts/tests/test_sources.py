@@ -78,6 +78,16 @@ class MediuxTests(unittest.TestCase):
         self.assertIn("[error] boom", err.getvalue())
         self.assertEqual(len(list(out.rglob("*.yml"))), 1)
 
+    def test_repeated_target_replaces_same_file(self):
+        out = Path(tempfile.mkdtemp())
+        err = io.StringIO()
+        with mock.patch.object(mediux_cli, "MediuxClient", FakeMediux), \
+                contextlib.redirect_stderr(err):
+            self.assertEqual(mediux_cli.main(["1", "1", "--metadata-dir", str(out)]), 0)
+        (path,) = out.rglob("*.yml")
+        self.assertEqual(path.name, "Cool Show (2020) {tvdb-2}.yml")
+        self.assertNotIn("removed duplicate", err.getvalue())
+
 
 ROW = "row d-flex flex-wrap m-0 w-100 mx-n1 mt-n1"
 

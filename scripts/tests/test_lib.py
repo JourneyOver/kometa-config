@@ -16,7 +16,7 @@ from lib.errors import SourceError  # noqa: E402
 from lib.http import HttpClient, parse_retry_after  # noqa: E402
 from lib.ids import ProviderIds  # noqa: E402
 from lib.model import ArtOptions, SeasonArt, TitleEntry  # noqa: E402
-from lib.naming import sanitize_filename, unique_filename  # noqa: E402
+from lib.naming import sanitize_filename  # noqa: E402
 from lib.render import render_entry  # noqa: E402
 from lib.writer import artifact_for, write_metadata_file  # noqa: E402
 
@@ -45,11 +45,6 @@ class NamingTests(unittest.TestCase):
         self.assertEqual(sanitize_filename('A/B: C?'), "A B C")
         self.assertEqual(sanitize_filename("CON"), "_CON")
 
-    def test_unique(self):
-        used = set()
-        self.assertEqual(unique_filename("m", "A.yml", used), "A.yml")
-        self.assertEqual(unique_filename("m", "a.YML", used), "a (2).YML")
-
 
 class RenderTests(unittest.TestCase):
     def test_posters_only_ignores_extras(self):
@@ -67,7 +62,7 @@ class WriterTests(unittest.TestCase):
 
     def write(self, e, opts=ArtOptions(), dry=False):
         return write_metadata_file(artifact_for(e, opts, anime=False), metadata_dir=self.tmp,
-                                   dry_run=dry, used=set())
+                                   dry_run=dry)
 
     def test_replaces_generated_duplicate(self):
         old = self.write(entry("imdb", "tt9"))
@@ -76,6 +71,16 @@ class WriterTests(unittest.TestCase):
         self.assertFalse(old.path.exists())
         self.assertTrue(new.path.exists())
         self.assertEqual(list((self.tmp / "shows").glob("*.tmp")), [])
+
+    def test_repeated_write_replaces_same_file(self):
+        first = self.write(entry("tvdb", "1"))
+        second = self.write(entry("tvdb", "1"))
+        self.assertEqual(second.path, first.path)
+        self.assertEqual((second.verb, second.removed), ("updated", ()))
+        self.assertEqual(
+            [p.name for p in (self.tmp / "shows").glob("*.yml")],
+            ["Show (2020) {tvdb-1}.yml"],
+        )
 
     def test_dry_run_touches_nothing(self):
         old = self.write(entry("imdb", "tt9"))

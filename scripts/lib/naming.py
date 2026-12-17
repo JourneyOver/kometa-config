@@ -2,7 +2,6 @@
 
 from __future__ import annotations
 
-import os
 import re
 
 RESERVED_FILENAMES = {
@@ -28,15 +27,3 @@ def sanitize_filename(name: str) -> str:
 def provider_filename(label: str, provider: str, key: str) -> str:
     """The "<Title> (<Year>) {<provider>-<id>}.yml" filename for a title."""
     return sanitize_filename(f"{label} {{{provider}-{key}}}") + ".yml"
-
-
-def unique_filename(folder: str, filename: str, used: set[tuple[str, str]]) -> str:
-    """Avoid two targets in one run writing over each other."""
-    stem, suffix = os.path.splitext(filename)
-    candidate = filename
-    counter = 2
-    while (folder, candidate.casefold()) in used:
-        candidate = f"{stem} ({counter}){suffix}"
-        counter += 1
-    used.add((folder, candidate.casefold()))
-    return candidate

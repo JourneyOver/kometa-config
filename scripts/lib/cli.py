@@ -95,7 +95,6 @@ def run_targets(
         return 1
 
     failures = 0
-    used: set[tuple[str, str]] = set()
     for index, target in enumerate(targets, start=1):
         if len(targets) > 1:
             info(f"[{index}/{len(targets)}] {target.url}")
@@ -106,6 +105,6 @@ def run_targets(
             failures += 1
             continue
         write_metadata_artifacts(
-            artifacts, metadata_dir=args.metadata_dir, dry_run=args.dry_run, used=used
+            artifacts, metadata_dir=args.metadata_dir, dry_run=args.dry_run
         )
     return 1 if failures else 0

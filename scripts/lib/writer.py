@@ -22,7 +22,7 @@ from pathlib import Path
 
 from .console import info, warn
 from .model import ArtOptions, TitleEntry
-from .naming import provider_filename, unique_filename
+from .naming import provider_filename
 from .paths import display_path
 from .render import render_entry
 
@@ -154,11 +154,9 @@ def write_metadata_file(
     *,
     metadata_dir: Path,
     dry_run: bool,
-    used: set[tuple[str, str]],
 ) -> WriteResult:
     """Write one metadata file and remove generated duplicates for the same title."""
-    filename = unique_filename(artifact.folder, artifact.filename, used)
-    path = metadata_dir / artifact.folder / filename
+    path = metadata_dir / artifact.folder / artifact.filename
     existed = path.exists()
 
     safe, warnings = plan_duplicate_removal(path, artifact.aliases, artifact.content)
@@ -184,13 +182,14 @@ def write_metadata_artifacts(
     *,
     metadata_dir: Path,
     dry_run: bool,
-    used: set[tuple[str, str]],
 ) -> None:
-    """Write each artifact and report what happened and what was removed."""
+    """Write each artifact and report what happened and what was removed.
+
+    Repeated targets, or two sets producing the same title under the same
+    provider, write to the same canonical filename and replace the file.
+    """
     for artifact in artifacts:
-        result = write_metadata_file(
-            artifact, metadata_dir=metadata_dir, dry_run=dry_run, used=used
-        )
+        result = write_metadata_file(artifact, metadata_dir=metadata_dir, dry_run=dry_run)
         info(f"  {result.verb}: {display_path(result.path)}")
         action = "would remove" if dry_run else "removed"
         for removed in result.removed:
