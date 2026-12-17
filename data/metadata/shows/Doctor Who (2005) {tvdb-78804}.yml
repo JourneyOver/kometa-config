@@ -6,7 +6,6 @@ metadata:
 
   78804: # Doctor Who (2005)
     url_poster: "https://img.mediux.io/assets/original/fcfdc487-dd07-4993-a0c1-0a3015362e5b.jpg"
-    url_background: "https://img.mediux.io/assets/original/e2f7f4f5-87e8-446b-b2d4-2e89f24d5a13.jpg"
     seasons:
       0:
         url_poster: "https://img.mediux.io/assets/original/96231ee1-1b0d-4c46-b8af-d9d508e275b4.jpg"

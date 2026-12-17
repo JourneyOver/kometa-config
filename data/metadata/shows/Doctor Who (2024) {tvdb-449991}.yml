@@ -3,9 +3,8 @@
 
 metadata:
 
-  449991: # Doctor Who (2023)
+  449991: # Doctor Who (2024)
     url_poster: "https://img.mediux.io/assets/original/166bca6c-16ac-4d35-bb2c-7032cfd42e54.jpg"
-    url_background: "https://img.mediux.io/assets/original/ed007d8e-0eca-4939-b3c0-07bc14024284.jpg"
     seasons:
       0:
         url_poster: "https://img.mediux.io/assets/original/54f55e41-c8df-4485-af59-4fc9f3c266f9.jpg"
