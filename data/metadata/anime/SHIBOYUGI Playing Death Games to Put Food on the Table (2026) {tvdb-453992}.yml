@@ -6,7 +6,7 @@ metadata:
   453992: # SHIBOYUGI: Playing Death Games to Put Food on the Table (2026)
     url_poster: "https://theposterdb.com/api/assets/680254"
     seasons:
-      0:
-        url_poster: "https://theposterdb.com/api/assets/750377"
+#      0:
+#        url_poster: "https://theposterdb.com/api/assets/750377"
       1:
         url_poster: "https://theposterdb.com/api/assets/680255"

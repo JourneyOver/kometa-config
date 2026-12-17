@@ -1015,16 +1015,12 @@ metadata:
     seasons:
       1:
         url_poster: "https://theposterdb.com/api/assets/699626"
-      2:
-        url_poster: "https://theposterdb.com/api/assets/769763"
 
   449988: # Medaka Kuroiwa Is Impervious to My Charms (2025)
     url_poster: "https://theposterdb.com/api/assets/555097"
     seasons:
       1:
         url_poster: "https://theposterdb.com/api/assets/555098"
-      2:
-        url_poster: "https://theposterdb.com/api/assets/769748"
 
   433953: # Medalist (2025)
     url_poster: "https://theposterdb.com/api/assets/554606"
@@ -1385,8 +1381,6 @@ metadata:
   453992: # SHIBOYUGI: Playing Death Games to Put Food on the Table (2026)
     url_poster: "https://theposterdb.com/api/assets/680254"
     seasons:
-      0:
-        url_poster: "https://theposterdb.com/api/assets/750377"
       1:
         url_poster: "https://theposterdb.com/api/assets/680255"
 
@@ -1961,8 +1955,6 @@ metadata:
     seasons:
       1:
         url_poster: "https://theposterdb.com/api/assets/160770"
-      2:
-        url_poster: "https://theposterdb.com/api/assets/160771"
 
   457078: # You and I Are Polar Opposites (2026)
     url_poster: "https://theposterdb.com/api/assets/681867"

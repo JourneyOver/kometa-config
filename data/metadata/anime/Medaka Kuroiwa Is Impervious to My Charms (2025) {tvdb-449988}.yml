@@ -8,5 +8,5 @@ metadata:
     seasons:
       1:
         url_poster: "https://theposterdb.com/api/assets/555098"
-      2:
-        url_poster: "https://theposterdb.com/api/assets/769748"
+#      2:
+#        url_poster: "https://theposterdb.com/api/assets/769748"
