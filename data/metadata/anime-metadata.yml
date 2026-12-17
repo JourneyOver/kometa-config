@@ -1410,6 +1410,26 @@ metadata:
       1:
         url_poster: "https://theposterdb.com/api/assets/719169"
 
+  465925: # SNOWBALL EARTH (2026)
+    url_poster: "https://theposterdb.com/api/assets/700028"
+    seasons:
+      1:
+        url_poster: "https://theposterdb.com/api/assets/700029"
+
+  389597: # Solo Leveling (2024)
+    url_poster: "https://theposterdb.com/api/assets/340049"
+    seasons:
+      1:
+        url_poster: "https://theposterdb.com/api/assets/340050"
+      2:
+        url_poster: "https://theposterdb.com/api/assets/525079"
+
+  407704: # Sparks of Tomorrow (2026)
+    url_poster: "https://theposterdb.com/api/assets/725318"
+    seasons:
+      1:
+        url_poster: "https://theposterdb.com/api/assets/725319"
+
   405920: # SPY x FAMILY (2022)
     url_poster: "https://theposterdb.com/api/assets/407649"
     seasons:
@@ -1420,8 +1440,572 @@ metadata:
       3:
         url_poster: "https://theposterdb.com/api/assets/500113"
 
+  393190: # Star Wars: Visions (2021)
+    url_poster: "https://img.mediux.io/assets/original/af819074-c6fc-4834-8d84-53728aa53459.jpg"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/0a9ed410-2084-4e81-bc04-88e42566a8ad.jpg"
+      2:
+        url_poster: "https://img.mediux.io/assets/original/518edd6e-d623-45f4-acb5-428b8222f48b.jpg"
+      3:
+        url_poster: "https://img.mediux.io/assets/original/66465746-cca7-459b-ad28-7ef9112535f8.jpg"
+
+  462774: # Star Wars: Visions Presents - The Ninth Jedi (2026)
+    url_poster: "https://img.mediux.io/assets/original/251b714a-546e-4fc5-b08b-75e22b84fe3e.jpg"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/fcd7a7ba-9a7c-40d3-81a9-96ad8219756c.jpg"
+
+  386933: # Suppose a Kid from the Last Dungeon Boonies Moved to a Starter Town? (2021)
+    url_poster: "https://img.mediux.io/assets/original/345d9e51-4df7-4f19-9672-3d323def949d.png"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/b7301def-2e1d-47ff-a943-33a42aafd016.png"
+
+  259640: # Sword Art Online (2012)
+    url_poster: "https://theposterdb.com/api/assets/484993"
+    seasons:
+      0:
+        url_poster: "https://theposterdb.com/api/assets/484994"
+      1:
+        url_poster: "https://theposterdb.com/api/assets/484995"
+      2:
+        url_poster: "https://theposterdb.com/api/assets/484996"
+      3:
+        url_poster: "https://theposterdb.com/api/assets/484997"
+      4:
+        url_poster: "https://theposterdb.com/api/assets/484998"
+
+  335815: # Sword Art Online Alternative: Gun Gale Online (2018)
+    url_poster: "https://theposterdb.com/api/assets/484999"
+    seasons:
+      1:
+        url_poster: "https://theposterdb.com/api/assets/485001"
+      2:
+        url_poster: "https://theposterdb.com/api/assets/485002"
+
+  429825: # Tales of Wedding Rings (2024)
+    url_poster: "https://theposterdb.com/api/assets/433898"
+    seasons:
+      1:
+        url_poster: "https://theposterdb.com/api/assets/433899"
+      2:
+        url_poster: "https://theposterdb.com/api/assets/642718"
+
+  451101: # Tamon's B-Side (2026)
+    url_poster: "https://theposterdb.com/api/assets/677901"
+    seasons:
+      1:
+        url_poster: "https://theposterdb.com/api/assets/677902"
+
+  475617: # TANK CHAIR (2026)
+    url_poster: "https://img.mediux.io/assets/original/6dbfa7ca-7f90-4e71-b7be-868574079222.png"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/10ecb7e4-a393-4843-b9b7-e42a49ab9c8d.png"
+
+  442145: # Terminator Zero (2024)
+    url_poster: "https://img.mediux.io/assets/original/68e140f7-9dfc-42f3-9952-002a7c4a90b6.jpg"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/99cce0f1-9502-4d42-b935-b7f581f83d98.jpg"
+
   468785: # TETSURYO! Meet with Tetsudou Musume (2026)
     url_poster: "https://theposterdb.com/api/assets/752062"
     seasons:
       1:
         url_poster: "https://theposterdb.com/api/assets/752063"
+
+  352408: # That Time I Got Reincarnated as a Slime (2018)
+    url_poster: "https://theposterdb.com/api/assets/352477"
+    seasons:
+      0:
+        url_poster: "https://theposterdb.com/api/assets/352478"
+      1:
+        url_poster: "https://theposterdb.com/api/assets/352479"
+      2:
+        url_poster: "https://theposterdb.com/api/assets/352480"
+      3:
+        url_poster: "https://theposterdb.com/api/assets/352482"
+      4:
+        url_poster: "https://theposterdb.com/api/assets/699384"
+
+  432050: # The 100 Girlfriends Who Really, Really, Really, Really, REALLY Love You (2023)
+    url_poster: "https://theposterdb.com/api/assets/418862"
+    seasons:
+      1:
+        url_poster: "https://theposterdb.com/api/assets/418863"
+      2:
+        url_poster: "https://theposterdb.com/api/assets/545747"
+      3:
+        url_poster: "https://theposterdb.com/api/assets/721752"
+
+  414221: # The Angel Next Door Spoils Me Rotten (2023)
+    url_poster: "https://theposterdb.com/api/assets/307083"
+    seasons:
+      1:
+        url_poster: "https://theposterdb.com/api/assets/307084"
+      2:
+        url_poster: "https://theposterdb.com/api/assets/481122"
+
+  431162: # The Apothecary Diaries (2023)
+    url_poster: "https://theposterdb.com/api/assets/388822"
+    seasons:
+      1:
+        url_poster: "https://theposterdb.com/api/assets/388823"
+      2:
+        url_poster: "https://theposterdb.com/api/assets/474395"
+      3:
+        url_poster: "https://theposterdb.com/api/assets/748326"
+
+  461708: # The Banished Court Magician Aims to Become the Strongest (2025)
+    url_poster: "https://theposterdb.com/api/assets/648595"
+    seasons:
+      1:
+        url_poster: "https://theposterdb.com/api/assets/648596"
+
+  455684: # The Beginning After the End (2025)
+    url_poster: "https://theposterdb.com/api/assets/583122"
+    seasons:
+      1:
+        url_poster: "https://theposterdb.com/api/assets/583123"
+      2:
+        url_poster: "https://theposterdb.com/api/assets/698825"
+
+  466524: # The Classroom of a Black Cat and a Witch (2026)
+    url_poster: "https://theposterdb.com/api/assets/704964"
+    seasons:
+      1:
+        url_poster: "https://theposterdb.com/api/assets/704965"
+
+  453353: # The Daily Life of a Middle-Aged Online Shopper in Another World (2025)
+    url_poster: "https://theposterdb.com/api/assets/560436"
+    seasons:
+      1:
+        url_poster: "https://theposterdb.com/api/assets/560437"
+
+  376751: # The Daily Life of the Immortal King (2020)
+    url_poster: "https://theposterdb.com/api/assets/332212"
+    seasons:
+      1:
+        url_poster: "https://theposterdb.com/api/assets/332213"
+      2:
+        url_poster: "https://theposterdb.com/api/assets/332214"
+      3:
+        url_poster: "https://theposterdb.com/api/assets/332215"
+      4:
+        url_poster: "https://theposterdb.com/api/assets/627823"
+      5:
+        url_poster: "https://theposterdb.com/api/assets/673083"
+
+  422981: # The Dangers in My Heart (2023)
+    url_poster: "https://theposterdb.com/api/assets/329781"
+    seasons:
+      1:
+        url_poster: "https://theposterdb.com/api/assets/329782"
+      2:
+        url_poster: "https://theposterdb.com/api/assets/414463"
+
+  446238: # The Dark History of the Reincarnated Villainess (2025)
+    url_poster: "https://theposterdb.com/api/assets/645078"
+    seasons:
+      1:
+        url_poster: "https://theposterdb.com/api/assets/645079"
+
+  450282: # The Darwin Incident (2026)
+    url_poster: "https://theposterdb.com/api/assets/678133"
+    seasons:
+      1:
+        url_poster: "https://theposterdb.com/api/assets/678135"
+
+  397197: # The Detective Is Already Dead (2021)
+    url_poster: "https://theposterdb.com/api/assets/420267"
+    seasons:
+      1:
+        url_poster: "https://theposterdb.com/api/assets/420268"
+      2:
+        url_poster: "https://theposterdb.com/api/assets/420269"
+
+  267441: # The Devil Is a Part-Timer! (2013)
+    url_poster: "https://theposterdb.com/api/assets/730292"
+    seasons:
+      1:
+        url_poster: "https://theposterdb.com/api/assets/730294"
+      2:
+        url_poster: "https://theposterdb.com/api/assets/730295"
+
+  470659: # The Drops of God (2026)
+    url_poster: "https://theposterdb.com/api/assets/700936"
+    seasons:
+      1:
+        url_poster: "https://theposterdb.com/api/assets/700937"
+
+  432455: # The Elusive Samurai (2024)
+    url_poster: "https://theposterdb.com/api/assets/505225"
+    seasons:
+      1:
+        url_poster: "https://theposterdb.com/api/assets/505226"
+      2:
+        url_poster: "https://theposterdb.com/api/assets/729754"
+
+  453028: # The Exiled Heavy Knight Knows How to Game the System (2026)
+    url_poster: "https://theposterdb.com/api/assets/726716"
+    seasons:
+      1:
+        url_poster: "https://theposterdb.com/api/assets/726717"
+
+  475631: # The Forsaken Saintess and Her Foodie Road Trip in Another World (2026)
+    url_poster: "https://theposterdb.com/api/assets/727677"
+    seasons:
+      1:
+        url_poster: "https://theposterdb.com/api/assets/727678"
+
+  450475: # THE GHOST IN THE SHELL (2026)
+    url_poster: "https://theposterdb.com/api/assets/728023"
+    seasons:
+      1:
+        url_poster: "https://theposterdb.com/api/assets/728024"
+
+  401911: # The Great Jahy Will Not Be Defeated! (2021)
+    url_poster: "https://theposterdb.com/api/assets/251965"
+    seasons:
+      1:
+        url_poster: "https://theposterdb.com/api/assets/251966"
+
+  388006: # The Hidden Dungeon Only I Can Enter (2021)
+    url_poster: "https://theposterdb.com/api/assets/240512"
+    seasons:
+      1:
+        url_poster: "https://theposterdb.com/api/assets/240513"
+
+  419502: # The Iceblade Sorcerer Shall Rule the World (2023)
+    url_poster: "https://theposterdb.com/api/assets/306302"
+    seasons:
+      1:
+        url_poster: "https://theposterdb.com/api/assets/306303"
+      2:
+        url_poster: "https://theposterdb.com/api/assets/745708"
+
+  462400: # The Klutzy Class Monitor and the Girl with the Short Skirt (2026)
+    url_poster: "https://theposterdb.com/api/assets/703413"
+    seasons:
+      1:
+        url_poster: "https://theposterdb.com/api/assets/703414"
+
+  473642: # The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life (2026)
+    url_poster: "https://theposterdb.com/api/assets/748293"
+    seasons:
+      1:
+        url_poster: "https://theposterdb.com/api/assets/748294"
+
+  426528: # The Most Heretical Last Boss Queen: From Villainess to Savior (2023)
+    url_poster: "https://theposterdb.com/api/assets/362084"
+    seasons:
+      1:
+        url_poster: "https://theposterdb.com/api/assets/362085"
+      2:
+        url_poster: "https://theposterdb.com/api/assets/646473"
+
+  459627: # The Ramparts of Ice (2026)
+    url_poster: "https://theposterdb.com/api/assets/699917"
+    seasons:
+      1:
+        url_poster: "https://theposterdb.com/api/assets/699918"
+      2:
+        url_poster: "https://theposterdb.com/api/assets/746916"
+
+  385374: # The Slime Diaries (2021)
+    url_poster: "https://theposterdb.com/api/assets/604520"
+    seasons:
+      1:
+        url_poster: "https://theposterdb.com/api/assets/604521"
+
+  450428: # The Summer Hikaru Died (2025)
+    url_poster: "https://theposterdb.com/api/assets/601594"
+    seasons:
+      1:
+        url_poster: "https://theposterdb.com/api/assets/601595"
+
+  284719: # The Testament of Sister New Devil (2015)
+    url_poster: "https://theposterdb.com/api/assets/714906"
+    seasons:
+      0:
+        url_poster: "https://theposterdb.com/api/assets/714907"
+      1:
+        url_poster: "https://theposterdb.com/api/assets/714908"
+      2:
+        url_poster: "https://theposterdb.com/api/assets/714909"
+
+  419112: # The Unwanted Undead Adventurer (2024)
+    url_poster: "https://theposterdb.com/api/assets/450335"
+    seasons:
+      1:
+        url_poster: "https://theposterdb.com/api/assets/450336"
+
+  429263: # The Vexations of a Shut-In Vampire Princess (2023)
+    url_poster: "https://theposterdb.com/api/assets/413409"
+    seasons:
+      1:
+        url_poster: "https://theposterdb.com/api/assets/413410"
+
+  465498: # The Villainess Is Adored by the Prince of the Neighbor Kingdom (2026)
+    url_poster: "https://theposterdb.com/api/assets/682191"
+    seasons:
+      1:
+        url_poster: "https://theposterdb.com/api/assets/682192"
+
+  455164: # The Warrior Princess and the Barbaric King (2026)
+    url_poster: "https://theposterdb.com/api/assets/701811"
+    seasons:
+      1:
+        url_poster: "https://theposterdb.com/api/assets/701812"
+
+  456435: # The Water Magician (2025)
+    url_poster: "https://theposterdb.com/api/assets/626014"
+    seasons:
+      1:
+        url_poster: "https://theposterdb.com/api/assets/626015"
+
+  423601: # The Witch and the Beast (2024)
+    url_poster: "https://theposterdb.com/api/assets/434284"
+    seasons:
+      1:
+        url_poster: "https://theposterdb.com/api/assets/434285"
+
+  473018: # The World Is Dancing (2026)
+    url_poster: "https://theposterdb.com/api/assets/726296"
+    seasons:
+      1:
+        url_poster: "https://theposterdb.com/api/assets/726297"
+
+  477424: # The World's Strongest Witch (2026)
+    url_poster: "https://theposterdb.com/api/assets/754695"
+    seasons:
+      1:
+        url_poster: "https://theposterdb.com/api/assets/754696"
+
+  461544: # Though I Am an Inept Villainess (2026)
+    url_poster: "https://theposterdb.com/api/assets/728897"
+    seasons:
+      1:
+        url_poster: "https://theposterdb.com/api/assets/728898"
+
+  375271: # To Your Eternity (2021)
+    url_poster: "https://theposterdb.com/api/assets/645536"
+    seasons:
+      1:
+        url_poster: "https://theposterdb.com/api/assets/645538"
+      2:
+        url_poster: "https://theposterdb.com/api/assets/645539"
+      3:
+        url_poster: "https://theposterdb.com/api/assets/645540"
+
+  368364: # Toilet-Bound Hanako-kun (2020)
+    url_poster: "https://theposterdb.com/api/assets/425164"
+    seasons:
+      1:
+        url_poster: "https://theposterdb.com/api/assets/425165"
+      2:
+        url_poster: "https://theposterdb.com/api/assets/450293"
+
+  393478: # Tokyo Revengers (2021)
+    url_poster: "https://theposterdb.com/api/assets/425367"
+    seasons:
+      1:
+        url_poster: "https://theposterdb.com/api/assets/425369"
+      2:
+        url_poster: "https://theposterdb.com/api/assets/425370"
+      3:
+        url_poster: "https://theposterdb.com/api/assets/425371"
+      4:
+        url_poster: "https://theposterdb.com/api/assets/748328"
+
+  452039: # Tomb Raider King (2026)
+    url_poster: "https://theposterdb.com/api/assets/728098"
+    seasons:
+      1:
+        url_poster: "https://theposterdb.com/api/assets/728099"
+
+  83277: # Toradora! (2008)
+    url_poster: "https://theposterdb.com/api/assets/544526"
+    seasons:
+      1:
+        url_poster: "https://theposterdb.com/api/assets/544528"
+
+  449843: # Tougen Anki (2025)
+    url_poster: "https://theposterdb.com/api/assets/601960"
+    seasons:
+      1:
+        url_poster: "https://theposterdb.com/api/assets/601961"
+      2:
+        url_poster: "https://theposterdb.com/api/assets/746917"
+
+  412826: # Trapped in a Dating Sim: The World of Otome Games Is Tough for Mobs (2022)
+    url_poster: "https://theposterdb.com/api/assets/710502"
+    seasons:
+      1:
+        url_poster: "https://theposterdb.com/api/assets/710503"
+      2:
+        url_poster: "https://theposterdb.com/api/assets/710504"
+
+  325197: # Tsukigakirei (2017)
+    url_poster: "https://theposterdb.com/api/assets/479928"
+    seasons:
+      1:
+        url_poster: "https://theposterdb.com/api/assets/479930"
+
+  461472: # Tune In to the Midnight Heart (2026)
+    url_poster: "https://theposterdb.com/api/assets/680243"
+    seasons:
+      1:
+        url_poster: "https://theposterdb.com/api/assets/680244"
+
+  414096: # Urusei Yatsura (2022)
+    url_poster: "https://theposterdb.com/api/assets/275401"
+    seasons:
+      1:
+        url_poster: "https://theposterdb.com/api/assets/275402"
+
+  381406: # Uzaki-chan Wants to Hang Out! (2020)
+    url_poster: "https://theposterdb.com/api/assets/273659"
+    seasons:
+      1:
+        url_poster: "https://theposterdb.com/api/assets/273660"
+      2:
+        url_poster: "https://theposterdb.com/api/assets/273661"
+
+  330139: # Violet Evergarden (2018)
+    url_poster: "https://img.mediux.io/assets/original/c78b6a29-0d7d-4f51-81bf-15ac5ee8c2f8.png"
+    seasons:
+      0:
+        url_poster: "https://img.mediux.io/assets/original/76900a76-276c-4a6f-88f2-a635d1a1ba93.png"
+      1:
+        url_poster: "https://img.mediux.io/assets/original/cd677ebb-030a-41d1-a282-3f4ccc58c69c.png"
+
+  429950: # VTuber Legend: How I Went Viral After Forgetting to Turn Off My Stream (2024)
+    url_poster: "https://theposterdb.com/api/assets/502666"
+    seasons:
+      1:
+        url_poster: "https://theposterdb.com/api/assets/502667"
+
+  453600: # Wandance (2025)
+    url_poster: "https://theposterdb.com/api/assets/650353"
+    seasons:
+      1:
+        url_poster: "https://theposterdb.com/api/assets/650354"
+
+  439785: # Watari-kun's ****** Is About to Collapse (2025)
+    url_poster: "https://theposterdb.com/api/assets/617882"
+    seasons:
+      1:
+        url_poster: "https://theposterdb.com/api/assets/617883"
+
+  369144: # Welcome to Demon School! Iruma-kun (2019)
+    url_poster: "https://theposterdb.com/api/assets/607438"
+    seasons:
+      1:
+        url_poster: "https://theposterdb.com/api/assets/607440"
+      2:
+        url_poster: "https://theposterdb.com/api/assets/607441"
+      3:
+        url_poster: "https://theposterdb.com/api/assets/607442"
+      4:
+        url_poster: "https://theposterdb.com/api/assets/607443"
+
+  465468: # Welsh & Shedar (2026)
+    url_poster: "https://theposterdb.com/api/assets/763566"
+    seasons:
+      1:
+        url_poster: "https://theposterdb.com/api/assets/763567"
+
+  445829: # Wistoria: Wand and Sword (2024)
+    url_poster: "https://theposterdb.com/api/assets/474505"
+    seasons:
+      1:
+        url_poster: "https://theposterdb.com/api/assets/474506"
+      2:
+        url_poster: "https://theposterdb.com/api/assets/699205"
+
+  418666: # Witch Hat Atelier (2026)
+    url_poster: "https://theposterdb.com/api/assets/699519"
+    seasons:
+      1:
+        url_poster: "https://theposterdb.com/api/assets/699520"
+
+  453127: # Witch Watch (2025)
+    url_poster: "https://theposterdb.com/api/assets/580915"
+    seasons:
+      1:
+        url_poster: "https://theposterdb.com/api/assets/580916"
+
+  458960: # With You, Our Love Will Make It Through (2025)
+    url_poster: "https://theposterdb.com/api/assets/646190"
+    seasons:
+      1:
+        url_poster: "https://theposterdb.com/api/assets/646191"
+
+  325208: # WorldEnd: What are you doing at the end of the world? Are you busy? Will you save us? (2017)
+    url_poster: "https://theposterdb.com/api/assets/341170"
+    seasons:
+      1:
+        url_poster: "https://theposterdb.com/api/assets/341171"
+
+  82834: # Xam'd: Lost Memories (2008)
+    url_poster: "https://img.mediux.io/assets/original/0f4c0b61-b556-41b4-984d-c5c7b98375de.png"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/f7daf72e-227c-4249-9d02-5755c2cd8707.png"
+
+  384485: # Yashahime: Princess Half-Demon (2020)
+    url_poster: "https://theposterdb.com/api/assets/160769"
+    seasons:
+      1:
+        url_poster: "https://theposterdb.com/api/assets/160770"
+      2:
+        url_poster: "https://theposterdb.com/api/assets/160771"
+
+  457078: # You and I Are Polar Opposites (2026)
+    url_poster: "https://theposterdb.com/api/assets/681867"
+    seasons:
+      1:
+        url_poster: "https://theposterdb.com/api/assets/681868"
+      2:
+        url_poster: "https://theposterdb.com/api/assets/721757"
+
+  462226: # You Can't Be in a Rom-Com with Your Childhood Friends! (2026)
+    url_poster: "https://theposterdb.com/api/assets/679970"
+    seasons:
+      1:
+        url_poster: "https://theposterdb.com/api/assets/679971"
+
+  279830: # Your Lie in April (2014)
+    url_poster: "https://theposterdb.com/api/assets/266236"
+    seasons:
+      1:
+        url_poster: "https://theposterdb.com/api/assets/266238"
+
+  457471: # Yowayowa Sensei (2026)
+    url_poster: "https://theposterdb.com/api/assets/700435"
+    seasons:
+      1:
+        url_poster: "https://theposterdb.com/api/assets/700436"
+
+  447955: # ZENSHU (2025)
+    url_poster: "https://theposterdb.com/api/assets/554474"
+    seasons:
+      1:
+        url_poster: "https://theposterdb.com/api/assets/554475"
+
+  429310: # Zom 100: Bucket List of the Dead (2023)
+    url_poster: "https://theposterdb.com/api/assets/380200"
+    seasons:
+      1:
+        url_poster: "https://theposterdb.com/api/assets/380201"
+
+  351953: # ZOMBIE LAND SAGA (2018)
+    url_poster: "https://theposterdb.com/api/assets/604453"
+    seasons:
+      1:
+        url_poster: "https://theposterdb.com/api/assets/604455"
+      2:
+        url_poster: "https://theposterdb.com/api/assets/604456"
