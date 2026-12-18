@@ -1,27 +1,7 @@
-Mediux API reports these as gone (60)
+Mediux API reports these as gone (32)
 
 Grouped by file, then line number
 =================================
-
-metadata\anime\Bleach.yml  (18)
-  line 10  e7278f16-e2f1-4c51-b0d3-3ccaa8c3916c
-  line 12  8ef20aa1-5645-47c3-a717-9a5dc05ba55b
-  line 14  28a3deae-b7a7-49ae-920e-cb7c55378972
-  line 16  c1fd0265-a178-4977-8433-ffb11521b542
-  line 18  27bb8af4-d06f-480c-a667-559f1b6b4372
-  line 20  f2766bc2-12ee-4d81-93ca-6e6445f7df5f
-  line 22  7262270a-7f69-4c07-b756-f57eef72c578
-  line 24  49305309-828b-4e42-a283-a1ea83441152
-  line 26  c04c4653-fc37-4567-9fb6-a61e670e1a21
-  line 28  914a2336-d077-4001-ba75-4a79eafb8924
-  line 30  405cc11f-8200-44b6-94b7-b5d1e067ec17
-  line 32  29406ce0-eaf5-422d-8a53-bf4e968473a1
-  line 34  49b3e5ca-f685-4e52-8b13-55491ff8ab53
-  line 36  de9ca5f8-c6d4-40b6-a15a-0f76d944efa6
-  line 38  872f529f-4eca-40bd-b514-433f6717b43d
-  line 40  2796d84a-c0bc-4bee-bcf1-69069b1ad906
-  line 42  2c42d8b5-23ff-40ad-8175-82267e75da90
-  line 44  e12b874e-4aa8-4ad7-b28b-195c39596980
 
 metadata\shows\Black Mirror.yml  (8)
   line 10  ba6b99a8-fc83-4206-94d6-ed90b4f4e3a8
@@ -33,16 +13,6 @@ metadata\shows\Black Mirror.yml  (8)
   line 22  be50f724-5342-43c5-b73e-231abac81ca7
   line 24  3a6963bb-93d3-487c-9b7b-3579af35caf9
 
-metadata\shows\Black Summer.yml  (3)
-  line 10  34a41670-39ab-4ed3-9283-0aa03c8b0481
-  line 12  dff1de62-f361-4aaf-91b3-0a1c631edc7c
-  line 14  cb2f826c-85d2-43bb-bdd5-3cd0014e3930
-
-metadata\shows\Dead End - Paranormal Park.yml  (3)
-  line 10  8d13a747-d8df-4107-841e-07ceb9258a48
-  line 12  cbc71ee4-15d3-4434-b126-30ed32e1b367
-  line 14  db842e72-8774-4106-b835-f5c885984abd
-
 metadata\shows\DreamWorks Dragons.yml  (8)
   line 10  2e4fcda1-0190-4c90-a59d-08bcfdcb0e7e
   line 12  e6632caf-5b64-4b14-a17b-b99cd9524eae
@@ -52,12 +22,6 @@ metadata\shows\DreamWorks Dragons.yml  (8)
   line 20  6ed1e3da-5407-41d1-9c2b-4f3199288730
   line 22  53560689-e659-498c-b66e-f8689e62528e
   line 24  0fcba61b-ef33-4eb2-96c3-cd0ef04c121f
-
-metadata\shows\Hemlock Grove.yml  (4)
-  line 10  75174883-ff5b-4be8-a0c8-a38d4a97c1a1
-  line 12  767f4ebf-f0f6-47b8-93ba-08fe4446cf01
-  line 14  15406c96-98eb-4d4d-9918-b1f29e86b740
-  line 16  23b5ef28-36ad-4e6d-8862-9a049d63fe00
 
 metadata\shows\Interview with the Vampire.yml  (3)
   line 10  a8bbd2e7-3948-4cea-b89d-3d0488de47b8

@@ -1,0 +1,12 @@
+# Posters from:
+# https://mediux.io/sets/3044
+
+metadata:
+
+  331980: # Marvel's The Punisher (2017)
+    url_poster: "https://img.mediux.io/assets/original/a2379f42-f01f-4339-8774-9db50b41fe1f.png"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/240b67d5-9376-4052-a22b-6b502c0580f0.png"
+      2:
+        url_poster: "https://img.mediux.io/assets/original/341496d2-99e6-48a0-bc67-6d412c43fb1e.png"

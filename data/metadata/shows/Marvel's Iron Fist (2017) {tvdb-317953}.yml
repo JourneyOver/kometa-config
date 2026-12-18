@@ -1,0 +1,12 @@
+# Posters from:
+# https://mediux.io/sets/3039
+
+metadata:
+
+  317953: # Marvel's Iron Fist (2017)
+    url_poster: "https://img.mediux.io/assets/original/bbcf65c7-8ab2-47da-b210-b1ae84e85cfc.png"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/81df39dc-b539-4086-bcab-edf2eb78203a.png"
+      2:
+        url_poster: "https://img.mediux.io/assets/original/69c5c857-92f2-484b-9bd6-01284bda0612.png"
