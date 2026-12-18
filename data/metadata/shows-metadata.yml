@@ -3443,11 +3443,403 @@ metadata:
       6:
         url_poster: "https://api.mediux.pro/assets/70c163c9-b555-419c-b957-e6217e05a891"
 
+  377837: # SurrealEstate (2021)
+    url_poster: "https://img.mediux.io/assets/original/9dfad645-64fd-46e8-997e-1c64a6ed4766.jpg"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/7cf5a7e2-582e-4c1b-b678-104fc1ec06e4.jpg"
+      2:
+        url_poster: "https://img.mediux.io/assets/original/776f3a2e-b003-4c8d-9b76-3cdd2a33b1fa.jpg"
+      3:
+        url_poster: "https://img.mediux.io/assets/original/364cc93b-88d1-46f4-88f0-d09840c5ca03.jpg"
+
+  361735: # Swamp Thing (2019)
+    url_poster: "https://img.mediux.io/assets/original/18b94a6c-8741-4a14-bd36-4e1303b30bda.jpg"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/5532d8df-fb60-438b-959f-6196cc900663.jpg"
+
+  355837: # Sweet Tooth (2021)
+    url_poster: "https://img.mediux.io/assets/original/f06d8d41-64e4-4a70-b544-170539cc42b1.png"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/4beb8be3-925d-47cd-a6cd-bdaa029f61a0.png"
+      2:
+        url_poster: "https://img.mediux.io/assets/original/fdf7fb8a-ab61-438b-90b8-73641c2db48f.png"
+      3:
+        url_poster: "https://img.mediux.io/assets/original/4607b0c3-6eff-4709-9b9e-3dd7c457c0b8.png"
+
+  421654: # Sweetpea (2024)
+    url_poster: "https://img.mediux.io/assets/original/45c33776-dc50-4ade-97cd-d2e1f3059844.png"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/fbf194c3-c4eb-4f8a-a2d8-75fdf2751b62.png"
+      2:
+        url_poster: "https://img.mediux.io/assets/original/3f87fc52-916a-4ac6-803c-8e88154fb1f3.png"
+
   433933: # Talamasca: The Secret Order (2025)
     url_poster: "https://img.mediux.io/assets/original/a4c5d0fa-0ee5-4287-99d8-b0de81262d7b.jpg"
     seasons:
       1:
         url_poster: "https://img.mediux.io/assets/original/01eb991e-c3c1-4fe0-8f86-0637363fee23.jpg"
+
+  411314: # Tales of the Walking Dead (2022)
+    url_poster: "https://img.mediux.io/assets/original/55ba6bfe-ac47-4b5a-87d9-008ed2a33cf6.jpg"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/cb74340e-eaf2-4b8d-ae0a-3e89e531c8f5.jpg"
+
+  451873: # Task (2025)
+    url_poster: "https://img.mediux.io/assets/original/f2cdc1c3-4ba0-4d49-b5c7-a7bbc2f16a5d.jpg"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/0c05cb9d-1151-4887-a2eb-bb19b11dd908.jpg"
+
+  446180: # Teacup (2024)
+    url_poster: "https://img.mediux.io/assets/original/aa59cca2-ca07-43f2-97ff-234c16ac0f20.png"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/55d48518-367f-4a34-8de7-d441be1ccdef.png"
+
+  404604: # ted (2024)
+    url_poster: "https://img.mediux.io/assets/original/95b39d6e-a729-4f6e-8a8e-12a4c845715f.jpg"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/e6794d34-a120-41aa-984a-cc2c3df21a77.jpg"
+      2:
+        url_poster: "https://img.mediux.io/assets/original/715943eb-f389-4579-97a6-2163157b8812.jpg"
+
+  175001: # Teen Wolf (2011)
+    url_poster: "https://img.mediux.io/assets/original/36d73e3f-2db1-43cd-8a23-0b9b90e3e66b.png"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/f3014a53-1b4b-43cb-a195-4d85fd57fcd6.png"
+      2:
+        url_poster: "https://img.mediux.io/assets/original/6c1467e4-b4c2-4670-a9c3-ebdbaefd0dd7.png"
+      3:
+        url_poster: "https://img.mediux.io/assets/original/76fac934-d45e-4f35-a283-eef6ac06c413.png"
+      4:
+        url_poster: "https://img.mediux.io/assets/original/d63d7d98-55de-43a3-9eb6-e3260da067b4.png"
+      5:
+        url_poster: "https://img.mediux.io/assets/original/825a88e3-2a4e-4029-a940-4949d1a8b4b3.png"
+      6:
+        url_poster: "https://img.mediux.io/assets/original/b7894f97-defc-4998-8477-1bf272fea5a9.png"
+
+  268592: # The 100 (2014)
+    url_poster: "https://img.mediux.io/assets/original/2ef704a8-5fc8-402c-95f0-b5ea872715c7.png"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/df2db4dc-f8ca-4a70-a819-c95cc4949788.png"
+      2:
+        url_poster: "https://img.mediux.io/assets/original/40a1d5de-203d-4930-b9c0-9cfdbece8781.png"
+      3:
+        url_poster: "https://img.mediux.io/assets/original/9b167370-279f-42b5-b023-6633603503d7.png"
+      4:
+        url_poster: "https://img.mediux.io/assets/original/4405c5ed-61c8-467d-aebe-ed1e03154804.png"
+      5:
+        url_poster: "https://img.mediux.io/assets/original/388e82ff-7ef3-4db1-a2aa-0c53e22fa875.png"
+      6:
+        url_poster: "https://img.mediux.io/assets/original/ecc501c3-6cd0-4d9b-a59b-f48a668646a9.png"
+      7:
+        url_poster: "https://img.mediux.io/assets/original/1d27e7f9-2389-4822-a858-223470b32de1.png"
+
+  393197: # The Acolyte (2024)
+    url_poster: "https://img.mediux.io/assets/original/76f1e8ee-77ed-4e64-b479-5fcdc2903561.jpg"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/06364456-12fb-44d5-8eff-b5453a0b65c6.jpg"
+
+  430769: # The Agency (2024)
+    url_poster: "https://img.mediux.io/assets/original/06a5c3f4-6614-44f6-a4c0-c1b11e035782.png"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/62a0cdd9-052a-4a92-a665-a82ffe1e7b5b.png"
+      2:
+        url_poster: "https://img.mediux.io/assets/original/9a5b7528-7f8a-4726-870c-54584c363f1f.png"
+
+  440853: # The Amazing Digital Circus (2023)
+    url_poster: "https://img.mediux.io/assets/original/97f401e9-5e05-461b-9e4c-f79b511e4fdd.png"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/eebfe0fa-3314-4482-8179-5d90f9cca7bf.png"
+
+  415089: # The Ark (2023)
+    url_poster: "https://img.mediux.io/assets/original/e6434e9d-93f5-4798-8140-6d9ddee85a25.png"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/82100a55-4520-435a-8360-7855f544a716.png"
+      2:
+        url_poster: "https://img.mediux.io/assets/original/a72356be-896b-4a7e-8636-ac82bb71cba1.png"
+      3:
+        url_poster: "https://img.mediux.io/assets/original/99d1ab15-edbc-42c2-a3de-b68cb9728299.png"
+
+  403294: # The Bear (2022)
+    url_poster: "https://img.mediux.io/assets/original/ca4328bc-5275-4f5d-82e9-750affe0cc45.jpg"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/125aca9a-44ab-47bc-a11c-1bfca400e5f9.jpg"
+      2:
+        url_poster: "https://img.mediux.io/assets/original/b9b58a30-109e-4a53-af00-040facee5c55.jpg"
+      3:
+        url_poster: "https://img.mediux.io/assets/original/ca28891e-06db-4851-ac55-534c8b0881c3.jpg"
+      4:
+        url_poster: "https://img.mediux.io/assets/original/f9e081ba-b25c-4c20-8f23-39e3325f7d73.jpg"
+      5:
+        url_poster: "https://img.mediux.io/assets/original/230057c0-1da8-434f-83d8-212a6456aeef.jpg"
+
+  448245: # The Beast in Me (2025)
+    url_poster: "https://img.mediux.io/assets/original/4660105a-9d7a-475f-8821-9f0208937848.jpg"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/7c657c9e-9e97-468d-9aaa-3f9ea5b58793.jpg"
+
+  80379: # The Big Bang Theory (2007)
+    url_poster: "https://img.mediux.io/assets/original/183e4409-1dbd-4b22-afb7-f7111687e90c.jpg"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/7050d4f1-4f72-405c-b9d0-d2ac7a0cd480.jpg"
+      2:
+        url_poster: "https://img.mediux.io/assets/original/d449e508-2e68-4e53-98c8-d88e4ce6f7e0.jpg"
+      3:
+        url_poster: "https://img.mediux.io/assets/original/f98d15cf-aa6d-4479-b1ca-7222b6723cd2.jpg"
+      4:
+        url_poster: "https://img.mediux.io/assets/original/68cffc26-c381-40a2-957a-3949ee800d4a.jpg"
+      5:
+        url_poster: "https://img.mediux.io/assets/original/f21cb4da-2e97-4a98-b8ae-8c75545ff634.jpg"
+      6:
+        url_poster: "https://img.mediux.io/assets/original/55e231d9-5e11-44b4-9a2f-bcb7ae5122a8.jpg"
+      7:
+        url_poster: "https://img.mediux.io/assets/original/c76acd93-2637-4a57-b73b-5ea0a56b566a.jpg"
+      8:
+        url_poster: "https://img.mediux.io/assets/original/ed7e6d07-789a-48fa-86df-575a349afd2a.jpg"
+      9:
+        url_poster: "https://img.mediux.io/assets/original/c8cd3ad9-370c-4730-8903-ae274ad2cd1b.jpg"
+      10:
+        url_poster: "https://img.mediux.io/assets/original/f1d21188-e41a-4cfe-a3bb-580765ff14a4.jpg"
+      11:
+        url_poster: "https://img.mediux.io/assets/original/ae492b7a-971e-48f6-b9e5-0ecf844f6eef.jpg"
+      12:
+        url_poster: "https://img.mediux.io/assets/original/a34ea7ce-e651-437e-a8b9-3946235054e4.jpg"
+
+  463695: # The Body (2026)
+    url_poster: "https://img.mediux.io/assets/original/17bbb8e8-b5f5-4270-af48-2a6ce4b6a85b.png"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/9e1b0d86-9d54-4eec-817a-0bafe833857b.png"
+
+  436695: # The Bondsman (2025)
+    url_poster: "https://img.mediux.io/assets/original/fe17f9f3-f492-4506-8e62-34e15d764afe.jpg"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/7076615d-c0db-40ac-b7ec-c89c8a036f02.jpg"
+
+  393589: # The Book of Boba Fett (2021)
+    url_poster: "https://img.mediux.io/assets/original/4998ad0d-ad9a-420a-8426-ca0a72f07f76.jpg"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/448a4ebc-867c-41ab-9779-42ce8d227d5d.jpg"
+
+  74413: # The Boondocks (2005)
+    url_poster: "https://theposterdb.com/api/assets/181130"
+    seasons:
+      1:
+        url_poster: "https://theposterdb.com/api/assets/181131"
+      2:
+        url_poster: "https://theposterdb.com/api/assets/181132"
+      3:
+        url_poster: "https://theposterdb.com/api/assets/181133"
+      4:
+        url_poster: "https://theposterdb.com/api/assets/181134"
+
+  433989: # The Boroughs (2026)
+    url_poster: "https://img.mediux.io/assets/original/ff3dd760-cfb1-4270-be5b-edb28b331ad9.jpg"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/8d54d478-386a-4a5e-aba7-dfe263830a7f.jpg"
+
+  355567: # The Boys (2019)
+    url_poster: "https://img.mediux.io/assets/original/d829cb52-15f7-4475-86ff-c71e34c80a38.jpg"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/2a97591c-87b9-4405-9f20-16bb0779a8a8.jpg"
+      2:
+        url_poster: "https://img.mediux.io/assets/original/de59b5ef-5444-4487-ad3e-18fec7098022.jpg"
+      3:
+        url_poster: "https://img.mediux.io/assets/original/f29a7d75-6e4f-4005-9034-d7adfa493fb8.jpg"
+      4:
+        url_poster: "https://img.mediux.io/assets/original/94718de1-aa9d-4ffb-9222-42e57faf9e2b.jpg"
+      5:
+        url_poster: "https://img.mediux.io/assets/original/ac4da11b-9658-4d4f-b7fa-305d78c211c9.png"
+
+  454158: # The 'Burbs (2026)
+    url_poster: "https://img.mediux.io/assets/original/0fae67fb-bc39-4f32-9e0d-0acf189bb8a6.jpg"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/b274964f-ce27-4f79-bcf7-61ccdaf0abe7.jpg"
+
+  93991: # The Cleveland Show (2009)
+    url_poster: "https://img.mediux.io/assets/original/41a73051-80ff-49c6-ae83-99861c6e33bc.png"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/0cda63cd-8c4f-4da3-b741-7006d30ce5b0.png"
+      2:
+        url_poster: "https://img.mediux.io/assets/original/f55ee114-d7bb-4709-a679-62d81fa1b556.png"
+      3:
+        url_poster: "https://img.mediux.io/assets/original/2d0631ad-75ac-4374-b33e-bc7031f352ef.png"
+      4:
+        url_poster: "https://img.mediux.io/assets/original/039586ae-e9f4-49f0-8129-b85312efaa25.png"
+
+  453657: # The Copenhagen Test (2025)
+    url_poster: "https://img.mediux.io/assets/original/8c692552-82d7-4608-8e34-67d3d57bc5d0.jpg"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/4ad3d92c-4d5f-41f6-b0eb-e3bd09c3aae8.jpg"
+
+  328631: # The Crossing (2018)
+    url_poster: "https://img.mediux.io/assets/original/920367da-0e40-4dc6-add4-848c5136ed4c.png"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/62c61023-5f44-45b3-b74d-49a75a4b777e.png"
+
+  468694: # The Doomies (2026)
+    url_poster: "https://img.mediux.io/assets/original/44dae37f-57ef-4e34-aef6-3f1803b7ec23.png"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/593719ec-5cba-407b-aed2-7e531f58dd6a.png"
+
+  455105: # The Edge of Sleep (2024)
+    url_poster: "https://img.mediux.io/assets/original/ac6aa105-e4a4-4683-84da-1860596fbe2c.png"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/abfcfaa6-fee5-4109-b03e-e5b443721068.png"
+
+  280619: # The Expanse (2015)
+    url_poster: "https://img.mediux.io/assets/original/2d842616-9b3c-4cb8-92c6-f3dedc54e948.jpg"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/721477df-b869-458d-8e05-b5df946de3a0.jpg"
+      2:
+        url_poster: "https://img.mediux.io/assets/original/0a90f0c3-9351-480a-84d6-88c31ff508f3.jpg"
+      3:
+        url_poster: "https://img.mediux.io/assets/original/bfdf2285-e461-48dc-b75f-d3a7d90c8c75.jpg"
+      4:
+        url_poster: "https://img.mediux.io/assets/original/8a727680-87fb-4497-97b4-02749c12e1a0.jpg"
+      5:
+        url_poster: "https://img.mediux.io/assets/original/21c2f368-44f1-4b16-aca5-c7771181db9e.jpg"
+      6:
+        url_poster: "https://img.mediux.io/assets/original/3eb486f5-38a6-4e91-be61-bc135c09f180.jpg"
+
+  251539: # The Fades (2011)
+    url_poster: "https://img.mediux.io/assets/original/4454ce9b-e855-4607-a1a5-da76f21a1760.png"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/d424554d-d152-42b4-9b9e-2229adde6d80.png"
+
+  362496: # The Falcon and the Winter Soldier (2021)
+    url_poster: "https://img.mediux.io/assets/original/73404640-a6a1-416b-8f3a-d1c6cd918c18.jpg"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/3e171adb-ed47-489d-b3bb-d08f865d8cd1.jpg"
+
+  279121: # The Flash (2014)
+    url_poster: "https://img.mediux.io/assets/original/b5e9669a-6463-42e2-9158-affefc2e3122.jpg"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/296020ff-27c8-4112-a1cd-59ebd2d21ee0.jpg"
+      2:
+        url_poster: "https://img.mediux.io/assets/original/8563afa1-2258-436f-8da8-8c07f83494cc.jpg"
+      3:
+        url_poster: "https://img.mediux.io/assets/original/63cd0e65-a72b-4f86-8984-2d42ab1c7039.jpg"
+      4:
+        url_poster: "https://img.mediux.io/assets/original/80b1c417-849b-432a-89a2-3ec468f9ad9b.jpg"
+      5:
+        url_poster: "https://img.mediux.io/assets/original/13d7b52f-82be-45c7-81e9-53bb2491c32a.jpg"
+      6:
+        url_poster: "https://img.mediux.io/assets/original/01f3f06e-9183-4d11-8146-492c897c8046.jpg"
+      7:
+        url_poster: "https://img.mediux.io/assets/original/b794e48b-a311-4ce1-935e-1a20c4142cfe.jpg"
+      8:
+        url_poster: "https://img.mediux.io/assets/original/b65421f3-677e-4219-9712-c9d0c2529215.jpg"
+      9:
+        url_poster: "https://img.mediux.io/assets/original/37b3267f-e315-41eb-ab83-9516ccb69338.jpg"
+
+  444528: # The Four Seasons (2025)
+    url_poster: "https://img.mediux.io/assets/original/9d2620cf-7b6e-44e1-8fa5-15f397eb71f1.png"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/ad19df5c-61d6-43e8-a7c4-07e993b8ee47.png"
+      2:
+        url_poster: "https://img.mediux.io/assets/original/287f9715-ee1e-4376-9262-0e416c880e3f.png"
+
+  328634: # The Good Doctor (2017)
+    url_poster: "https://img.mediux.io/assets/original/fd15b685-a5c8-4713-b7e0-c1a2e85e2d15.jpg"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/1046f1a0-d8d6-4989-8e0f-4b4d1bb59b05.jpg"
+      2:
+        url_poster: "https://img.mediux.io/assets/original/63ebbb43-4959-42a7-b743-072fc449f551.jpg"
+      3:
+        url_poster: "https://img.mediux.io/assets/original/395a8c8c-e877-4482-bc4b-2bf1863a7a7c.jpg"
+      4:
+        url_poster: "https://img.mediux.io/assets/original/85efb1eb-8dac-4b2e-8902-42b925c38b8f.jpg"
+      5:
+        url_poster: "https://img.mediux.io/assets/original/79712f66-99aa-4397-83f1-21784fe02f5e.jpg"
+      6:
+        url_poster: "https://img.mediux.io/assets/original/32f4a91c-e207-416c-84c1-d1b96b89c272.jpg"
+      7:
+        url_poster: "https://img.mediux.io/assets/original/c5e952b9-bca6-4817-824e-d2759e634b12.jpg"
+
+  311711: # The Good Place (2016)
+    url_poster: "https://img.mediux.io/assets/original/e25d2b23-431e-4b27-a1a8-daf3bd7ca7ab.jpg"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/fdba5c06-28e8-49bd-b048-eeb460a544f4.jpg"
+      2:
+        url_poster: "https://img.mediux.io/assets/original/194b4110-40fb-46b2-a5b6-8da170faa93a.jpg"
+      3:
+        url_poster: "https://img.mediux.io/assets/original/6e4b0aa1-4d93-4da3-8b19-f51313cb249c.jpg"
+      4:
+        url_poster: "https://img.mediux.io/assets/original/53e42b9d-99d8-4c2b-81b3-3c7d65ef44d8.jpg"
+
+  353887: # The Great North (2021)
+    url_poster: "https://img.mediux.io/assets/original/17823289-81b8-40ca-877c-941dcaa26f1e.jpg"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/3764d16a-5124-4a05-81c0-3936b6894172.jpg"
+      2:
+        url_poster: "https://img.mediux.io/assets/original/1d23ad57-728d-4c0b-8cc7-0ecbc3a68967.jpg"
+      3:
+        url_poster: "https://img.mediux.io/assets/original/a3d39506-6677-4281-bb39-d9c239ff3368.jpg"
+      4:
+        url_poster: "https://img.mediux.io/assets/original/2c5d575c-9891-4ecd-9369-c9c30139a689.jpg"
+      5:
+        url_poster: "https://img.mediux.io/assets/original/5a11f31f-04f2-4878-95d6-3a1aaf081248.jpg"
+
+  321239: # The Handmaid's Tale (2017)
+    url_poster: "https://img.mediux.io/assets/original/36cf597f-a846-4e87-b5a0-eb23098476f5.png"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/9e41cbe4-c9b2-4950-a581-b252bd266e3b.png"
+      2:
+        url_poster: "https://img.mediux.io/assets/original/04a49d87-3b87-4557-ac2d-16a33fde9ab5.png"
+      3:
+        url_poster: "https://img.mediux.io/assets/original/f5f107db-0305-44f9-b3a1-fac76291bc9d.png"
+      4:
+        url_poster: "https://img.mediux.io/assets/original/9342a42f-3b7b-417b-8780-dee35487b387.png"
+      5:
+        url_poster: "https://img.mediux.io/assets/original/acb41e9b-56d5-493a-bb6b-452573beab19.png"
+      6:
+        url_poster: "https://img.mediux.io/assets/original/b1354481-fe9a-4d2e-b79c-3e97b85418f5.png"
+
+  391628: # The Hardy Boys (2021)
+    url_poster: "https://img.mediux.io/assets/original/eb5f3de1-a218-453d-bc7b-805d8387b0f0.png"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/2b45320a-e25f-46eb-a35e-48d1b66e4d74.png"
+      2:
+        url_poster: "https://img.mediux.io/assets/original/b61e79f0-f7e5-41fc-92b0-a82395b87672.png"
+      3:
+        url_poster: "https://img.mediux.io/assets/original/d2cbeb9c-99b3-4f73-a61a-4e6f57d46a88.png"
 
   tt6763664: # The Haunting (2018)
     url_poster: "https://img.mediux.io/assets/original/70501fe8-1278-4d16-93d5-599c214e2e09.jpg"
@@ -3456,6 +3848,74 @@ metadata:
         url_poster: "https://api.mediux.pro/assets/7bd47b85-67b7-47bb-83ec-1f010c41db0d"
       2:
         url_poster: "https://api.mediux.pro/assets/0a87bb72-3635-4bb3-85be-14005433c1dc"
+
+  359477: # The Hot Zone (2019)
+    url_poster: "https://img.mediux.io/assets/original/5c22bc9a-aa32-4c41-a267-0bcbd18df2b6.png"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/d406ba4a-1146-4ef2-87f4-b8b889b33d76.png"
+      2:
+        url_poster: "https://img.mediux.io/assets/original/9fbc3dba-7016-44c7-b11d-aabace2722a4.png"
+
+  446821: # The Hunting Party (2025)
+    url_poster: "https://img.mediux.io/assets/original/8323be47-cd40-41f7-ba96-08689c23e7d2.jpg"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/2f25487e-8790-4a14-872a-4492b2202728.jpg"
+      2:
+        url_poster: "https://img.mediux.io/assets/original/9924a215-0c0a-46c5-bf62-c5bd13a0897b.jpg"
+
+  342883: # The Innocents (2018)
+    url_poster: "https://img.mediux.io/assets/original/3e9bf1a0-efee-41a8-b144-96165e45a594.png"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/0e7cbfc7-0c16-494a-8e84-e428e38ef86b.png"
+
+  451177: # The Institute (2025)
+    url_poster: "https://img.mediux.io/assets/original/b831e1da-143f-40ea-a576-c9b0d6fafee6.png"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/77e4391e-4d61-4502-b96d-be9bd3e2cac3.png"
+      2:
+        url_poster: "https://img.mediux.io/assets/original/889993e8-0498-447f-b354-bb57dacf0ac7.png"
+
+  431488: # The Last Frontier (2025)
+    url_poster: "https://img.mediux.io/assets/original/e19ee567-ead1-4362-8d60-b124fc56ef1e.jpg"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/1f6bbe11-c7bf-4017-87b7-1ddaf14fbadd.jpg"
+
+  392256: # The Last of Us (2023)
+    url_poster: "https://img.mediux.io/assets/original/0db1a878-d9e8-410d-a047-e5c505f96cc6.jpg"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/ea4344fa-6cf7-432d-8352-70e7bc5d14e9.jpg"
+      2:
+        url_poster: "https://img.mediux.io/assets/original/a48f82cd-0a3d-4e62-affa-8bb9fa3bc9f5.jpg"
+
+  269533: # The Last Ship (2014)
+    url_poster: "https://img.mediux.io/assets/original/8df3ca98-991e-4649-ab7c-86fca9cb8512.jpg"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/59e09c47-2131-4f3c-8684-724f209aa7bc.jpg"
+      2:
+        url_poster: "https://img.mediux.io/assets/original/1a4e5ecc-35f9-4a7a-b47e-d01a28856186.jpg"
+      3:
+        url_poster: "https://img.mediux.io/assets/original/dbb4aea1-4326-4d5b-aa12-cecfc0e376d1.jpg"
+      4:
+        url_poster: "https://img.mediux.io/assets/original/af3c2947-91de-417f-9daa-84deac8ef5ee.jpg"
+      5:
+        url_poster: "https://img.mediux.io/assets/original/0d1186ee-5aa0-4fa1-bb95-dc9f9ac45eb6.jpg"
+
+  269689: # The Leftovers (2014)
+    url_poster: "https://img.mediux.io/assets/original/8afd961c-6676-4aab-bb2c-0c8a6531d39b.png"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/495ee7bb-3773-4270-b101-d82c13f0fee5.png"
+      2:
+        url_poster: "https://img.mediux.io/assets/original/c17d64b0-0872-4386-88bd-719e53b17fab.png"
+      3:
+        url_poster: "https://img.mediux.io/assets/original/b2e95abd-5b21-464e-bbbe-c303f922402b.png"
 
   251085: # The Legend of Korra (2012)
     url_poster: "https://img.mediux.io/assets/original/b4acad25-29d1-4fff-b198-5110f180e182.png"
@@ -3468,6 +3928,210 @@ metadata:
         url_poster: "https://img.mediux.io/assets/original/56836b4d-a6fa-414c-9384-44e363184dc8.png"
       4:
         url_poster: "https://img.mediux.io/assets/original/5ea1c3d3-8e5f-43e2-9c1d-0ab3675669c7.png"
+
+  368316: # The Legend of Vox Machina (2022)
+    url_poster: "https://img.mediux.io/assets/original/dfe650b2-cfb7-41b0-8d3a-a2e86b922724.jpg"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/7281932a-b2d5-4bba-8a25-f31c0685293a.jpg"
+      2:
+        url_poster: "https://img.mediux.io/assets/original/845ac5ac-3622-44f9-ab23-706710d5bd1f.jpg"
+      3:
+        url_poster: "https://img.mediux.io/assets/original/ee8700c9-2c4d-4a6a-a95e-8d4a3b7b4203.jpg"
+      4:
+        url_poster: "https://img.mediux.io/assets/original/4aa86ed2-9363-40dc-92af-42c80b7b10d6.jpg"
+
+  281709: # The Librarians (2014)
+    url_poster: "https://img.mediux.io/assets/original/df0df043-50ec-49ef-b552-51759318e8f4.png"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/29796b3f-8ae9-49ff-b868-6fc9781d950d.png"
+      2:
+        url_poster: "https://img.mediux.io/assets/original/56b8c796-96d3-4d65-95ed-289c9fb6cc44.png"
+      3:
+        url_poster: "https://img.mediux.io/assets/original/6cb8dd70-240e-4b52-aa39-278a92588113.png"
+      4:
+        url_poster: "https://img.mediux.io/assets/original/c8ad5e35-bfa6-4a55-814f-a00faff7f38c.png"
+
+  435078: # The Librarians: The Next Chapter (2025)
+    url_poster: "https://img.mediux.io/assets/original/9c7a7423-2129-48c3-9086-b2a0f63a0785.png"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/be2717e0-91df-40ec-9c23-7d8e29543ea1.png"
+      2:
+        url_poster: "https://img.mediux.io/assets/original/c8334c4f-aef9-4179-b4a3-2b0a7404ff27.png"
+
+  367506: # The Lord of the Rings: The Rings of Power (2022)
+    url_poster: "https://img.mediux.io/assets/original/bfd5f247-a5f8-444a-bd11-91408c3e7b16.png"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/ffa2ea79-d373-4c9a-91b9-bf75001ac0a7.png"
+      2:
+        url_poster: "https://img.mediux.io/assets/original/68624198-1423-44c9-8b01-b75d1a30407e.png"
+      3:
+        url_poster: "https://img.mediux.io/assets/original/124abcba-a458-4e10-a017-db6b2cbaf75c.png"
+
+  295829: # The Man in the High Castle (2015)
+    url_poster: "https://img.mediux.io/assets/original/3b90e5cf-cab8-4dc5-85a9-9f37439cd787.png"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/b4341f47-36ee-4435-bcf3-cd53ca3179c8.png"
+      2:
+        url_poster: "https://img.mediux.io/assets/original/be012331-7a28-4c55-8d99-92e953ac8421.png"
+      3:
+        url_poster: "https://img.mediux.io/assets/original/a9d7e8b1-9252-48f2-8376-343928008aaf.png"
+      4:
+        url_poster: "https://img.mediux.io/assets/original/2218d423-9c5f-460c-a807-9349d70ecb3b.png"
+
+  414721: # The Man Who Fell to Earth (2022)
+    url_poster: "https://img.mediux.io/assets/original/3b8ae2d4-8fe7-420c-8035-5c8ade2646b9.png"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/0065d79c-4f10-415c-bc7f-9f7721e2925b.png"
+
+  361753: # The Mandalorian (2019)
+    url_poster: "https://img.mediux.io/assets/original/a8ad4f53-5b9d-4acb-91e4-af7dbc11c2a1.jpg"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/928b2198-0f78-4320-8cf2-368b805ee315.jpg"
+      2:
+        url_poster: "https://img.mediux.io/assets/original/9933c8ac-0359-40ba-b11c-b5d77c9f9e71.jpg"
+      3:
+        url_poster: "https://img.mediux.io/assets/original/76c6cdc7-f236-4428-a3e6-31cc44d5f590.jpg"
+
+  430243: # The Mighty Nein (2025)
+    url_poster: "https://img.mediux.io/assets/original/812f1bf8-a0a3-495e-a043-353f4fbd1a3f.png"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/a692b57f-ed55-4393-b8be-43c47ade954f.png"
+
+  326887: # The Mist (2017)
+    url_poster: "https://img.mediux.io/assets/original/1e7e848b-2505-40ed-8d10-025a92476962.png"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/f414c89e-2707-429a-afa6-3d558e36cdc1.png"
+
+  407281: # The Night Agent (2023)
+    url_poster: "https://img.mediux.io/assets/original/7127a785-8eb5-4249-9b8c-ffe690540bc6.jpg"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/dd4fa0db-2538-4895-985a-01a02e6dc2d4.jpg"
+      2:
+        url_poster: "https://img.mediux.io/assets/original/3b729003-02d3-470f-b347-1ade17323281.jpg"
+      3:
+        url_poster: "https://img.mediux.io/assets/original/76d93950-dd1c-4e6e-8a3b-c25747dfce70.jpg"
+
+  266883: # The Originals (2013)
+    url_poster: "https://img.mediux.io/assets/original/f8c429e5-e7c9-4175-b7ba-73bac4132ea6.png"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/6e89e446-1945-49a7-9111-25acdec67e97.png"
+      2:
+        url_poster: "https://img.mediux.io/assets/original/7ab8a9cc-2328-4eb5-b2bd-2e9ecb0a864c.png"
+      3:
+        url_poster: "https://img.mediux.io/assets/original/a56e9b3c-45a3-457b-9cd7-3d4ff45989f7.png"
+      4:
+        url_poster: "https://img.mediux.io/assets/original/7a5c8e29-b8b8-4032-9a6f-614abc3a4e3a.png"
+      5:
+        url_poster: "https://img.mediux.io/assets/original/0fdc6a53-8fb7-4fe0-941b-aa1dae318e20.png"
+
+  328487: # The Orville (2017)
+    url_poster: "https://img.mediux.io/assets/original/7f25e0fb-60de-4c7e-8a76-a07923f547e4.jpg"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/be269c9a-aa36-41c7-b5a5-9f75b51210f2.jpg"
+      2:
+        url_poster: "https://img.mediux.io/assets/original/3377156b-0495-44da-968f-d3cd384243b5.jpg"
+      3:
+        url_poster: "https://img.mediux.io/assets/original/e2865975-ed82-4cd0-bccb-01b7a157fa82.jpg"
+
+  349578: # The Owl House (2020)
+    url_poster: "https://img.mediux.io/assets/original/3ecb43e6-86f6-4be1-98bb-13c990c46ee8.png"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/5a6af420-e3aa-4013-ae04-64f4e62b8e5a.png"
+      2:
+        url_poster: "https://img.mediux.io/assets/original/c3041928-256e-43a1-b3df-eddbabb69f44.png"
+      3:
+        url_poster: "https://img.mediux.io/assets/original/7147a84e-74cc-455e-aa40-c7494b706102.png"
+
+  463624: # The Pendragon Cycle: Rise of the Merlin (2026)
+    url_poster: "https://img.mediux.io/assets/original/fe2c1d98-4aab-402f-a28f-8b65f2b648be.png"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/0dd03769-a40f-48d8-bb8d-f76443dbb205.png"
+
+  417648: # The Penguin (2024)
+    url_poster: "https://img.mediux.io/assets/original/ce3bbe7b-2d9d-4150-97cc-588488100de7.jpg"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/4a37abb1-1db3-4191-a86c-e65fc23f928b.jpg"
+
+  448176: # The Pitt (2025)
+    url_poster: "https://img.mediux.io/assets/original/7003a342-c1f0-477c-a35d-76a7c9ab9e98.jpg"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/64ca809e-57d1-4bad-a6aa-e0abf9de861d.jpg"
+      2:
+        url_poster: "https://img.mediux.io/assets/original/113545c5-70f4-40dd-b37d-5691f9e9c756.jpg"
+
+  425260: # The Recruit (2022)
+    url_poster: "https://img.mediux.io/assets/original/76ecc6fa-9ba7-4126-b563-0a55fab4fbbe.png"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/a733be40-83b8-41a7-8e9b-a75e38396a3a.png"
+      2:
+        url_poster: "https://img.mediux.io/assets/original/c2a0145d-cf07-4200-b89c-71a95dc1cd93.png"
+
+  328569: # The Resident (2018)
+    url_poster: "https://img.mediux.io/assets/original/0c10a154-85d9-4dcd-b792-24635917c272.jpg"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/98f00745-4a76-43df-b74b-1945b0868a0e.jpg"
+      2:
+        url_poster: "https://img.mediux.io/assets/original/0493da3c-c63e-41fa-85d9-098b4ddfc0bf.jpg"
+      3:
+        url_poster: "https://img.mediux.io/assets/original/a6d71a4f-4b16-4da8-874a-ee27e14d45f2.jpg"
+      4:
+        url_poster: "https://img.mediux.io/assets/original/3433158b-efa1-49bc-9ea1-2af4f3f92d73.jpg"
+      5:
+        url_poster: "https://img.mediux.io/assets/original/79766a88-3fba-4826-9381-73692716fda3.jpg"
+      6:
+        url_poster: "https://img.mediux.io/assets/original/40d3b7e8-945a-4033-8231-9b8e3c294bcd.jpg"
+
+  350665: # The Rookie (2018)
+    url_poster: "https://img.mediux.io/assets/original/89ba8558-959e-41a1-acd4-7dcada95dfc8.jpg"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/996f6458-f143-47eb-8fbc-ee9e7f27f25d.jpg"
+      2:
+        url_poster: "https://img.mediux.io/assets/original/ddd9b489-0271-4382-8388-29d5b3509479.jpg"
+      3:
+        url_poster: "https://img.mediux.io/assets/original/a0388652-ac91-485c-937b-7134a0785a75.jpg"
+      4:
+        url_poster: "https://img.mediux.io/assets/original/1564434a-6176-486f-8398-064e9be88353.jpg"
+      5:
+        url_poster: "https://img.mediux.io/assets/original/74033502-e8aa-43e8-88a1-8a3717681b39.jpg"
+      6:
+        url_poster: "https://img.mediux.io/assets/original/d82cf256-f5c1-43e9-b14a-d395f91309ca.jpg"
+      7:
+        url_poster: "https://img.mediux.io/assets/original/83b335ab-3eb5-4464-b8b8-a71287170a7b.jpg"
+      8:
+        url_poster: "https://img.mediux.io/assets/original/e9438a02-48ae-41b5-bf80-c0025fc15e88.jpg"
+
+  366211: # The Sandman (2022)
+    url_poster: "https://img.mediux.io/assets/original/9d5ce0c0-f182-4fd5-a66d-9e06b615f247.jpg"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/84dd52d8-fe53-4174-bba7-790a809e61cc.jpg"
+      2:
+        url_poster: "https://img.mediux.io/assets/original/fb88c646-7a37-45ad-b432-d2b9b75b96aa.jpg"
+
+  450799: # The Shards (2026)
+    url_poster: "https://img.mediux.io/assets/original/823454cc-c601-4895-aee9-efe6ab89be36.png"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/bfef8fe4-2d73-4270-b66d-c02c9cf3efcd.png"
 
   71663: # The Simpsons (1989)
     url_poster: "https://img.mediux.io/assets/original/c80f31ac-6c65-4285-83c7-1f5cf4e9ff2a.jpg"
@@ -3550,3 +4214,679 @@ metadata:
         url_poster: "https://img.mediux.io/assets/original/8167c9d3-0848-4bca-ae07-e80e93d70e50.jpg"
       38:
         url_poster: "https://img.mediux.io/assets/original/8125d199-b29b-4a5e-9d58-2472856f4433.jpg"
+
+  467339: # The Sisters Grimm (2025)
+    url_poster: "https://img.mediux.io/assets/original/b47c3d19-8e88-4ba4-940f-316132191dfb.png"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/97b0e2a2-58fa-4b19-8766-a24b4868b596.png"
+      2:
+        url_poster: "https://img.mediux.io/assets/original/ad006a3d-5e15-4363-9171-ba6a17b7d62f.png"
+
+  276564: # The Strain (2014)
+    url_poster: "https://img.mediux.io/assets/original/1140dc0d-07f5-4be1-ac6d-eebe645f4074.png"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/ceaf913b-9cf7-40e6-a1f7-8250f0591924.png"
+      2:
+        url_poster: "https://img.mediux.io/assets/original/b10b0a5e-9411-4071-b6d8-a818c549dcf2.png"
+      3:
+        url_poster: "https://img.mediux.io/assets/original/46e692fb-5871-43dd-8899-da61a63603a4.png"
+      4:
+        url_poster: "https://img.mediux.io/assets/original/61457ffe-43b3-44fd-a01f-9d4fa1c182dd.png"
+
+  399917: # The Terminal List (2022)
+    url_poster: "https://img.mediux.io/assets/original/c4620aad-527c-4d5e-913f-073023b27e4c.png"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/8fb58cfd-872a-4738-bcb3-8a9454457cdc.png"
+      2:
+        url_poster: "https://img.mediux.io/assets/original/c4b210e1-ae37-48a8-8237-95556b94eea8.png"
+
+  464185: # The Terminal List: Dark Wolf (2025)
+    url_poster: "https://img.mediux.io/assets/original/d4b25dd0-a02c-4ac8-9b61-3716e2cecf6f.jpg"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/78ea89f9-1198-4775-9b4a-aa03dd4f5b67.jpg"
+
+  322191: # The Terror (2018)
+    url_poster: "https://img.mediux.io/assets/original/b39c1ec7-aaa7-4f9d-b32d-a97e8f4a6c60.jpg"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/95852a7e-ef58-47b7-92b3-c2dc5afc3b28.jpg"
+      2:
+        url_poster: "https://img.mediux.io/assets/original/845641b5-e6ff-4dc3-a665-ea4b0df15662.jpg"
+      3:
+        url_poster: "https://img.mediux.io/assets/original/fbc19393-19e1-4512-b776-aeb1904c9030.jpg"
+
+  397536: # The Time Traveler's Wife (2022)
+    url_poster: "https://img.mediux.io/assets/original/31be9091-6670-40e5-af3e-2f154dfc1fdc.png"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/24f9bebf-7cc8-40c7-bdd0-61a537dbc4c6.png"
+
+  268591: # The Tomorrow People (2013)
+    url_poster: "https://img.mediux.io/assets/original/7072bf17-df8f-4ebe-8ae6-74e91d9a52d7.png"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/50f9a0fc-b71e-4bb4-b655-4a432ee7f9a4.png"
+
+  358915: # The Twilight Zone (2019)
+    url_poster: "https://img.mediux.io/assets/original/ca235522-cb0b-41f2-9174-37d7a63e5bca.jpg"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/5cfaedab-ffec-4fac-a7a9-e28e94ab05c8.jpg"
+      2:
+        url_poster: "https://img.mediux.io/assets/original/295681ca-2e6d-487b-bbf6-844fa8948522.jpg"
+
+  353764: # The Umbrella Academy (2019)
+    url_poster: "https://img.mediux.io/assets/original/a23db2b7-85b5-476e-8270-0b8c85225a25.jpg"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/c554e5ac-53ca-465d-8077-7e110ef33ab7.jpg"
+      2:
+        url_poster: "https://img.mediux.io/assets/original/e93c1215-922e-4355-83d7-4341acf19be5.jpg"
+      3:
+        url_poster: "https://img.mediux.io/assets/original/5e934678-7eaf-494c-aae3-820e02acfed9.jpg"
+      4:
+        url_poster: "https://img.mediux.io/assets/original/97851c0e-6365-4c3a-a415-8cf946003032.jpg"
+
+  95491: # The Vampire Diaries (2009)
+    url_poster: "https://img.mediux.io/assets/original/d9537c29-3d97-4e27-9534-b8e795cd4425.png"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/63fafee1-425d-4543-af8b-fa6a90fdac1f.png"
+      2:
+        url_poster: "https://img.mediux.io/assets/original/17c93f26-c9bf-4836-a311-aef473d54101.png"
+      3:
+        url_poster: "https://img.mediux.io/assets/original/b70a2491-9e20-4097-922a-f82b01da5ee2.png"
+      4:
+        url_poster: "https://img.mediux.io/assets/original/ad7d2bc6-ab2d-4821-aa28-cce32a634869.png"
+      5:
+        url_poster: "https://img.mediux.io/assets/original/0c733e49-53ba-4270-80d1-e2f1d622fb96.png"
+      6:
+        url_poster: "https://img.mediux.io/assets/original/552871ce-2190-4489-b1ee-e18cdb833660.png"
+      7:
+        url_poster: "https://img.mediux.io/assets/original/e677f000-6ae4-48d9-8958-3360c47b2f27.png"
+      8:
+        url_poster: "https://img.mediux.io/assets/original/67bea444-d84f-4d3b-b56a-44359f924878.png"
+
+  72306: # The Venture Bros. (2004)
+    url_poster: "https://img.mediux.io/assets/original/461c3d64-66ad-4ce6-8641-e43f2617e744.png"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/e38bb950-e1ae-4a13-9985-52ef60e9787a.png"
+      2:
+        url_poster: "https://img.mediux.io/assets/original/11e6a825-75a1-4d27-a52e-f3531f146e26.png"
+      3:
+        url_poster: "https://img.mediux.io/assets/original/26692f43-af15-4249-b31b-bcb8fa699499.png"
+      4:
+        url_poster: "https://img.mediux.io/assets/original/f4f53a9a-2b3d-4a58-9136-eccac7440d93.png"
+      5:
+        url_poster: "https://img.mediux.io/assets/original/6a219ae9-6953-417c-ac3b-ba9e4995cb61.png"
+      6:
+        url_poster: "https://img.mediux.io/assets/original/d18c498d-6231-4c19-87c2-e959a155a66b.png"
+      7:
+        url_poster: "https://img.mediux.io/assets/original/31618beb-936e-476f-8e64-ee9c320ebefd.png"
+
+  153021: # The Walking Dead (2010)
+    url_poster: "https://img.mediux.io/assets/original/f2ff841c-3c1e-444d-9116-1c8f100658fc.jpg"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/6eae809c-f193-4456-b976-08afab994bb0.jpg"
+      2:
+        url_poster: "https://img.mediux.io/assets/original/5ea82989-1365-497c-8f64-480d102d762e.jpg"
+      3:
+        url_poster: "https://img.mediux.io/assets/original/b08d382a-df5a-4a9d-8af4-85f4953618cd.jpg"
+      4:
+        url_poster: "https://img.mediux.io/assets/original/c4c8c0a4-6118-4872-80a6-70c28e066f7a.jpg"
+      5:
+        url_poster: "https://img.mediux.io/assets/original/872a5e9f-cd32-4577-b234-bd6f7610fa1f.jpg"
+      6:
+        url_poster: "https://img.mediux.io/assets/original/f041366d-ff07-498f-af0c-ec7ec401d67e.jpg"
+      7:
+        url_poster: "https://img.mediux.io/assets/original/ac8cc0c1-823d-49f1-8977-3b2b069034b1.jpg"
+      8:
+        url_poster: "https://img.mediux.io/assets/original/391a721b-b90d-46df-a34c-42a0f4f8992b.jpg"
+      9:
+        url_poster: "https://img.mediux.io/assets/original/5dcfcd4b-4f2d-442e-8f99-a8b98be17303.jpg"
+      10:
+        url_poster: "https://img.mediux.io/assets/original/f3acb69b-ab54-4ecc-a132-c889ee52e4f7.jpg"
+      11:
+        url_poster: "https://img.mediux.io/assets/original/68c7f1fa-583f-4b82-94f0-7b667968dff4.jpg"
+
+  427464: # The Walking Dead: Daryl Dixon (2023)
+    url_poster: "https://img.mediux.io/assets/original/6fe246df-4315-43b2-b893-934d3adff318.jpg"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/dd1c033e-9c8a-4dde-9234-64e7c0fa047e.jpg"
+      2:
+        url_poster: "https://img.mediux.io/assets/original/1fb14a49-79b4-403c-84ea-9ac95e7602c1.jpg"
+      3:
+        url_poster: "https://img.mediux.io/assets/original/b88c0be2-357a-447f-8621-7080ac771e82.jpg"
+
+  417549: # The Walking Dead: Dead City (2023)
+    url_poster: "https://img.mediux.io/assets/original/0bc3f3c7-050d-4960-b8ee-beab1a781b13.jpg"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/debf7786-d561-43d4-8a82-65e0ddd9e3e5.jpg"
+      2:
+        url_poster: "https://img.mediux.io/assets/original/35f857bb-6d16-401c-8782-1fa1c2bff15c.jpg"
+      3:
+        url_poster: "https://img.mediux.io/assets/original/7ac5be32-5a78-421c-a1d1-fb920c4ccc98.jpg"
+
+  427202: # The Walking Dead: The Ones Who Live (2024)
+    url_poster: "https://img.mediux.io/assets/original/1f175433-2dfc-4926-9506-e6d051f52018.jpg"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/a39074ca-d67b-42cd-8929-26098dbc0a57.jpg"
+
+  372787: # The Walking Dead: World Beyond (2020)
+    url_poster: "https://img.mediux.io/assets/original/c62c6fec-5b16-4bfb-a256-d0c65f896f77.jpg"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/d365b7b1-cad0-4979-9b45-f3005a37ec26.jpg"
+      2:
+        url_poster: "https://img.mediux.io/assets/original/07dea2ff-52b3-41da-a9c4-6dc30e6dc0f9.jpg"
+
+  444613: # The War Between the Land and the Sea (2025)
+    url_poster: "https://theposterdb.com/api/assets/662506"
+    seasons:
+      1:
+        url_poster: "https://theposterdb.com/api/assets/662509"
+
+  348204: # The War of the Worlds (2019)
+    url_poster: "https://img.mediux.io/assets/original/1475faa7-fcea-4ef1-867b-bd1ddc862e5e.png"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/95218acf-d342-4ce6-ae24-eaed10056586.png"
+
+  461627: # The Westies (2026)
+    url_poster: "https://img.mediux.io/assets/original/af240d53-04ed-4e6b-9c09-ebc3f9aaf683.jpg"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/9b9fefcf-d817-4e76-a1ec-5fb9f236e75e.jpg"
+
+  355730: # The Wheel of Time (2021)
+    url_poster: "https://img.mediux.io/assets/original/ea358d15-0b39-442d-8fda-d2b8c94f1303.jpg"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/a02b84f6-3905-440f-8db7-41e8688a8885.jpg"
+      2:
+        url_poster: "https://img.mediux.io/assets/original/808dea33-a9d9-4e4c-8d16-142f03e5bd3a.jpg"
+      3:
+        url_poster: "https://img.mediux.io/assets/original/70860f5f-9eef-4852-acf1-cc08e423a22a.jpg"
+
+  420059: # The Winchesters (2022)
+    url_poster: "https://img.mediux.io/assets/original/071be9da-4c18-46be-a87e-5bc2ae21e099.png"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/0919d54e-e5a1-4f4a-89fe-8576a3c08d12.png"
+
+  362696: # The Witcher (2019)
+    url_poster: "https://img.mediux.io/assets/original/b4e300b2-75e9-45f8-8dc6-0603473c3eaf.jpg"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/ca35332d-9549-4824-a127-e4502e129f5a.jpg"
+      2:
+        url_poster: "https://img.mediux.io/assets/original/99511b6e-4251-435e-bf6c-d2f1ac7c093f.jpg"
+      3:
+        url_poster: "https://img.mediux.io/assets/original/c580c00e-11f0-4c4d-a6c6-1f4bcfa76779.jpg"
+      4:
+        url_poster: "https://img.mediux.io/assets/original/ccd592f8-e1dd-49f5-987e-5291380d4389.jpg"
+
+  311714: # This Is Us (2016)
+    url_poster: "https://img.mediux.io/assets/original/5f98ce95-2998-4b24-af0b-873a15ed1470.png"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/b77fca9c-1df7-4a37-8079-4033c4a0ed4a.png"
+      2:
+        url_poster: "https://img.mediux.io/assets/original/616c7201-2d57-430f-abeb-0a2896f992dd.png"
+      3:
+        url_poster: "https://img.mediux.io/assets/original/8bdb6e53-7bf1-4705-9885-a2f92427858b.png"
+      4:
+        url_poster: "https://img.mediux.io/assets/original/925a57e8-5b83-4518-8f5a-3df4b322c248.png"
+      5:
+        url_poster: "https://img.mediux.io/assets/original/e3916132-18db-4097-b2c8-6fce016b3faa.png"
+      6:
+        url_poster: "https://img.mediux.io/assets/original/0767c5b0-da02-4d81-9bc4-0cc5d1509ad7.png"
+
+  311898: # Time After Time (2017)
+    url_poster: "https://img.mediux.io/assets/original/74476150-dcf8-49bd-914e-6ee33a888b31.png"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/c53c75bd-f724-48eb-9a2e-f99aca3a9195.png"
+
+  425453: # Time Bandits (2024)
+    url_poster: "https://img.mediux.io/assets/original/9fc2c4ef-40da-4e2c-98c0-1f2c3734255c.png"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/564a8642-3c0a-4b6f-9eb2-80c9e6509a81.png"
+
+  311713: # Timeless (2016)
+    url_poster: "https://img.mediux.io/assets/original/dfe397b3-4d76-4ec0-a8fc-c70c4d3bec2d.jpg"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/ce7c94db-968e-46c3-9179-f4176cf84e9c.jpg"
+      2:
+        url_poster: "https://img.mediux.io/assets/original/f51cde37-5ddc-4d6c-8412-1d3f54faee22.jpg"
+
+  460220: # Tip Toe (2026)
+    url_poster: "https://img.mediux.io/assets/original/dc763e14-add0-42e6-ad3d-71b423867236.png"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/39dc7a46-1324-4dda-89ab-b47054d6bf07.png"
+
+  341663: # Titans (2018)
+    url_poster: "https://img.mediux.io/assets/original/9dc5a5d1-08c5-4c6e-b681-f4ae38e756c5.jpg"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/c13dbded-b05f-4828-b2c6-434c42b78461.jpg"
+      2:
+        url_poster: "https://img.mediux.io/assets/original/002288cf-1035-47ee-9222-16ea4b5d27ae.jpg"
+      3:
+        url_poster: "https://img.mediux.io/assets/original/c500c9f6-a217-47a0-bc3c-da804c15367e.jpg"
+      4:
+        url_poster: "https://img.mediux.io/assets/original/743638b7-9cbc-4614-a544-ca17f84b49ce.jpg"
+
+  336261: # Tom Clancy's Jack Ryan (2018)
+    url_poster: "https://img.mediux.io/assets/original/74323ff8-257a-42aa-9ce8-56c7aa851c9a.jpg"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/1fa7dc21-1718-4d3a-9ad8-a470fca1e58d.jpg"
+      2:
+        url_poster: "https://img.mediux.io/assets/original/b07d47ee-fcb0-41c7-a383-0e6e7a035d10.jpg"
+      3:
+        url_poster: "https://img.mediux.io/assets/original/30f8093c-4191-4d18-be73-fdc88611b55d.jpg"
+      4:
+        url_poster: "https://img.mediux.io/assets/original/87b0baaa-4cce-4d72-89a9-f014511fae9a.jpg"
+
+  79511: # Torchwood (2006)
+    url_poster: "https://img.mediux.io/assets/original/debc15f7-a3d3-4cb6-b8a7-50dd774bb3d2.jpg"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/fc03d8ee-ff3d-4382-92c1-724a77ec9557.jpg"
+      2:
+        url_poster: "https://img.mediux.io/assets/original/8d8bfdb4-6c5c-4b38-a16a-6876e698e6d2.jpg"
+      3:
+        url_poster: "https://img.mediux.io/assets/original/15c1cf7a-39a5-4c4e-a437-bfb61ea732a0.jpg"
+      4:
+        url_poster: "https://img.mediux.io/assets/original/1e12a36f-c648-4655-844f-a93f41b2d0d8.jpg"
+
+  428433: # Tracker (2024)
+    url_poster: "https://img.mediux.io/assets/original/e98bb468-1569-4be5-8b3b-82bcf85bacbc.png"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/47876db0-8572-4908-beb2-4e19020fb038.png"
+      2:
+        url_poster: "https://img.mediux.io/assets/original/3f0c43b1-b67f-440d-a405-4f11f8c8bce4.png"
+      3:
+        url_poster: "https://img.mediux.io/assets/original/8140124f-84c7-4935-98a9-135c74d7ed4f.png"
+      4:
+        url_poster: "https://img.mediux.io/assets/original/e1a3f16b-9442-4112-a8c5-12586e8e1a4b.png"
+
+  474916: # Treasure Island (2026)
+    url_poster: "https://img.mediux.io/assets/original/37cae7ee-f696-4e08-8e46-f2e0745b5cc5.jpg"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/2e7da0bd-7616-441d-acf6-3f8bb560492e.jpg"
+
+  365116: # Trickster (2020)
+    url_poster: "https://img.mediux.io/assets/original/4f3b1c0e-bcde-4a58-9cb8-f236012f739a.png"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/73eff177-ff64-45d1-98ec-7ca871cf2901.png"
+
+  82283: # True Blood (2008)
+    url_poster: "https://img.mediux.io/assets/original/faec1197-d2be-4cb4-ba96-3ed73208da71.png"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/892b4825-8d7d-4381-9fba-ce718bf5ffce.png"
+      2:
+        url_poster: "https://img.mediux.io/assets/original/da6ee014-bda6-43e6-9143-d743a31f9e07.png"
+      3:
+        url_poster: "https://img.mediux.io/assets/original/bbbb4e9c-50ad-439a-9f56-22b1d1d76481.png"
+      4:
+        url_poster: "https://img.mediux.io/assets/original/78a7c082-4982-46f2-ac91-3464b957d221.png"
+      5:
+        url_poster: "https://img.mediux.io/assets/original/2ef7b5b4-f88f-4702-9b0d-4c69d1ecae30.png"
+      6:
+        url_poster: "https://img.mediux.io/assets/original/9b0a4502-86dd-4aaa-b00f-17f254f8f978.png"
+      7:
+        url_poster: "https://img.mediux.io/assets/original/9c8f1e79-864a-4f2f-a394-faab24511b53.png"
+
+  270633: # True Detective (2014)
+    url_poster: "https://img.mediux.io/assets/original/07d43bed-06c6-4f8b-bc62-61e4421ec25d.jpg"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/a99b0775-826e-4827-af8a-dbdbe6808508.jpg"
+      2:
+        url_poster: "https://img.mediux.io/assets/original/b2d91063-8bcc-4719-abf9-a8fbfc4a9b07.jpg"
+      3:
+        url_poster: "https://img.mediux.io/assets/original/e1057e63-1f01-49af-bef2-cc2b7ebc2ec3.jpg"
+      4:
+        url_poster: "https://img.mediux.io/assets/original/017c2d74-7caf-4684-8064-ce76598c04f9.jpg"
+
+  366532: # Twisted Metal (2023)
+    url_poster: "https://img.mediux.io/assets/original/b5d49954-79d8-4411-95c3-db400199b45c.jpg"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/9f41a379-5b08-47b3-9889-6f8a4b4fa6a7.jpg"
+      2:
+        url_poster: "https://img.mediux.io/assets/original/a9aea0d1-e41f-4e79-9192-7166621dfda8.jpg"
+
+  337660: # Two Sentence Horror Stories (2019)
+    url_poster: "https://img.mediux.io/assets/original/ee27110e-02bc-4582-8f46-3be12d157c35.png"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/96431f72-0e69-431c-bcac-588e4d618757.png"
+      2:
+        url_poster: "https://img.mediux.io/assets/original/e302ba60-b8c2-4496-b549-b69d4d82b36a.png"
+      3:
+        url_poster: "https://img.mediux.io/assets/original/cf289b05-c196-465f-bbee-538ccf77c479.png"
+
+  264492: # Under the Dome (2013)
+    url_poster: "https://img.mediux.io/assets/original/821b3084-2f0b-4ff3-bd1c-6d7de383900c.jpg"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/fa4bc067-7fb0-4b68-bb00-462b5cb31cc6.jpg"
+      2:
+        url_poster: "https://img.mediux.io/assets/original/9adab707-0ad0-44dc-99e6-313795191427.jpg"
+      3:
+        url_poster: "https://img.mediux.io/assets/original/ad062c73-7ac5-4034-b307-f93d2399abf5.jpg"
+
+  447456: # UNTAMED (2025)
+    url_poster: "https://img.mediux.io/assets/original/68fc3d4e-18e7-4b33-bbde-8fa8772f188d.jpg"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/3564a2d6-4ee8-4d0c-8f0a-156d7ac1c03f.jpg"
+
+  368211: # Upload (2020)
+    url_poster: "https://img.mediux.io/assets/original/6d569f56-c224-4626-bb25-7953b6f24243.jpg"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/c8d65228-ee46-4017-b918-e4e36896e92a.jpg"
+      2:
+        url_poster: "https://img.mediux.io/assets/original/50f849c9-edea-43ef-8e82-9e69f13da471.jpg"
+      3:
+        url_poster: "https://img.mediux.io/assets/original/ab9328f0-f9d9-4630-b7e2-40cef050c797.jpg"
+      4:
+        url_poster: "https://img.mediux.io/assets/original/30536030-b0c0-40c3-a60f-e6ae745379b8.jpg"
+
+  371610: # V Wars (2019)
+    url_poster: "https://img.mediux.io/assets/original/f4e0c990-70be-408f-b3ed-fc998f540075.png"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/d9d82f2a-cc41-43fb-b323-cb3417d542d4.png"
+
+  308772: # Van Helsing (2016)
+    url_poster: "https://img.mediux.io/assets/original/5cdcd4c7-e663-4452-9a3b-25f957caf301.png"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/5d9b60c7-8e92-47e0-a064-6ca300bdfd2e.png"
+      2:
+        url_poster: "https://img.mediux.io/assets/original/45fedf30-fb38-499e-ae7d-61c07dd1c0a9.png"
+      3:
+        url_poster: "https://img.mediux.io/assets/original/1b2e1784-9540-4e13-b03d-9c303797f70f.png"
+      4:
+        url_poster: "https://img.mediux.io/assets/original/3d009e59-0ccf-43a5-90cb-b015431c7242.png"
+      5:
+        url_poster: "https://img.mediux.io/assets/original/42481b69-8d42-4b6e-a75f-626b9ca24d55.png"
+
+  426606: # VisionQuest (2026)
+    url_poster: "https://img.mediux.io/assets/original/195f652f-ef4d-43b5-9c56-61d3279ae0a3.jpg"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/3b8b6557-160a-41e0-a16c-eb436d15720c.jpg"
+
+  298305: # Vixen (2015)
+    url_poster: "https://img.mediux.io/assets/original/58606750-e99d-4780-9e7d-7b71dd83e52b.png"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/ffb6bdf1-3783-49c8-bb52-2f571fe3e68b.png"
+      2:
+        url_poster: "https://img.mediux.io/assets/original/8d0c2602-c25d-461c-a651-711d109c26a0.png"
+
+  371768: # Walker (2021)
+    url_poster: "https://img.mediux.io/assets/original/a9dc8290-9144-4530-bbf6-140353e3a8e6.png"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/676cecd0-22dd-4304-aa1e-c3da22ea402e.png"
+      2:
+        url_poster: "https://img.mediux.io/assets/original/f1ae10a6-9e5b-4fe6-b121-366a3287bff7.png"
+      3:
+        url_poster: "https://img.mediux.io/assets/original/839b4a64-ce9d-410e-8a42-b72e37715287.png"
+      4:
+        url_poster: "https://img.mediux.io/assets/original/a6e76503-21c8-4b28-a1b4-82d5e7789106.png"
+
+  420060: # Walker Independence (2022)
+    url_poster: "https://img.mediux.io/assets/original/3c3a3c08-5943-4a78-aad1-ad977df98a9c.png"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/b7e4fba2-856f-43ae-91a5-48cb267e090e.png"
+
+  362392: # WandaVision (2021)
+    url_poster: "https://img.mediux.io/assets/original/20f525ea-5747-405e-9a41-37b246508e1f.jpg"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/1f255074-b08a-450e-b707-984041965005.jpg"
+
+  84676: # Warehouse 13 (2009)
+    url_poster: "https://img.mediux.io/assets/original/ca8fd57d-4c37-4ff6-95e2-1c2364110bdc.png"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/e87b6f52-3fd6-4dba-8447-4b1c5972d8bd.png"
+      2:
+        url_poster: "https://img.mediux.io/assets/original/48f4bc1d-3815-4ea7-901a-567901e36948.png"
+      3:
+        url_poster: "https://img.mediux.io/assets/original/79bd53df-10c7-4f22-8445-fcc3b2e2551d.png"
+      4:
+        url_poster: "https://img.mediux.io/assets/original/22bc05ec-60bc-42c1-bc17-67daf3b35276.png"
+      5:
+        url_poster: "https://img.mediux.io/assets/original/15aceb27-8824-45d5-bcfd-76796403a9a9.png"
+
+  410925: # Washington Black (2025)
+    url_poster: "https://img.mediux.io/assets/original/f2fea3c2-0863-40c6-a536-c268f2c72446.png"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/d435c82a-3f95-4d54-8ce3-889028eee7d5.png"
+
+  444195: # Watson (2025)
+    url_poster: "https://img.mediux.io/assets/original/eda5014e-2a72-4cd7-b581-2d5afc80b00a.png"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/c0e13204-cece-420e-840b-ae6aa7f2fddc.png"
+      2:
+        url_poster: "https://img.mediux.io/assets/original/b11c0234-e5f5-4443-9cfa-fb3f3a9dce8b.png"
+
+  433309: # Wayward (2025)
+    url_poster: "https://img.mediux.io/assets/original/18dfe699-9548-48a8-a57d-3918c3104caa.jpg"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/de20450a-20b9-43eb-ad41-8ff515711117.jpg"
+
+  269750: # Wayward Pines (2015)
+    url_poster: "https://img.mediux.io/assets/original/b7b14012-6dce-4b76-9c54-69227a34d336.png"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/b0d8aed4-d2df-4512-921e-a96e0a1bb9df.png"
+      2:
+        url_poster: "https://img.mediux.io/assets/original/9dd682fa-3856-4793-91f4-e2a05dea0fad.png"
+
+  397060: # Wednesday (2022)
+    url_poster: "https://img.mediux.io/assets/original/491bf261-d3c9-4b62-b9d7-5c73b8959c9e.jpg"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/772397a3-cfb5-4233-9294-72d1d8ffb013.jpg"
+      2:
+        url_poster: "https://img.mediux.io/assets/original/2d602e4e-1be3-467f-8b41-bc087667fca3.jpg"
+
+  296762: # Westworld (2016)
+    url_poster: "https://img.mediux.io/assets/original/d7a15498-0290-46d5-86e6-97f58d4265c0.png"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/8040d7a2-c8d1-4651-8dc3-e8809901c6de.png"
+      2:
+        url_poster: "https://img.mediux.io/assets/original/eeb932e2-8fb1-40fa-b46c-4d12021fc581.png"
+      3:
+        url_poster: "https://img.mediux.io/assets/original/892b6507-bfcd-4c07-b55b-3d8ce28c9a29.png"
+      4:
+        url_poster: "https://img.mediux.io/assets/original/fe97181e-7c85-4c95-8e0a-f5ca05274d98.png"
+
+  367147: # What If...? (2021)
+    url_poster: "https://img.mediux.io/assets/original/359f8d3a-a91b-4f13-ab55-30f8737ea5ab.jpg"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/a27451b9-7922-4c85-bccb-77121ed21c18.jpg"
+      2:
+        url_poster: "https://img.mediux.io/assets/original/ea735ff0-4716-4714-8b85-7351da03e16b.jpg"
+      3:
+        url_poster: "https://img.mediux.io/assets/original/3709ac52-6f6d-4b09-b9dc-0577957404b5.jpg"
+
+  454109: # Widow's Bay (2026)
+    url_poster: "https://img.mediux.io/assets/original/12577b30-b69d-439a-966d-894afb0d3f55.jpg"
+    seasons:
+      0:
+        url_poster: "https://img.mediux.io/assets/original/be357026-24e8-4c4c-b6df-4cc3332f6286.jpg"
+      1:
+        url_poster: "https://img.mediux.io/assets/original/2b4efaf3-dc4c-4fe8-8605-414ba81e6b54.jpg"
+
+  419879: # Will Trent (2023)
+    url_poster: "https://img.mediux.io/assets/original/9fdfefb8-1f2b-4f4f-acf1-8db782f0f967.png"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/a6bbe3ff-41fb-4471-9883-7b8e50f3ab7c.png"
+      2:
+        url_poster: "https://img.mediux.io/assets/original/8fedaa74-5c9b-4b64-a374-1c5ad31fa4f5.png"
+      3:
+        url_poster: "https://img.mediux.io/assets/original/6bc8fab2-7fa8-4406-9aa2-2da217eee7ed.png"
+      4:
+        url_poster: "https://img.mediux.io/assets/original/c620b0de-acd9-4da8-8f64-3fcd2fd5ceb7.png"
+
+  410488: # Wolf Pack (2023)
+    url_poster: "https://img.mediux.io/assets/original/440c986f-e500-43a8-91b7-1bde75beab35.png"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/244ac7c3-2616-4930-8b02-37968f82ce4a.png"
+
+  428629: # Wonder Man (2026)
+    url_poster: "https://img.mediux.io/assets/original/7b71be65-10bf-4eb8-9d40-8d2376f9a483.jpg"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/a9ff285f-1f41-4394-a636-17ffb53043f0.jpg"
+
+  310555: # Wrecked (2016)
+    url_poster: "https://img.mediux.io/assets/original/599704c0-4cff-471c-a56c-83204120567d.jpg"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/41fd90a1-cc22-4cfb-b47f-5cd54bd79b50.jpg"
+      2:
+        url_poster: "https://img.mediux.io/assets/original/bc48ae75-b576-4160-907b-644994cbb4de.jpg"
+      3:
+        url_poster: "https://img.mediux.io/assets/original/8aa20a76-290a-4c58-bb39-41cf754a5fea.jpg"
+
+  412432: # X-Men '97 (2024)
+    url_poster: "https://img.mediux.io/assets/original/a96b2052-47cc-412b-b7c3-0114f2094ea6.png"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/88215c66-a2e4-429a-8d93-5d43be7fc212.png"
+      2:
+        url_poster: "https://img.mediux.io/assets/original/8c9044ff-0c9b-4b98-8fd2-d02e14b95113.png"
+
+  464467: # YAGA (2026)
+    url_poster: "https://img.mediux.io/assets/original/3cb87c61-825f-45ad-8d38-837ff767bd6c.png"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/55a07e65-caf4-4114-81d5-0d7148a73cc5.png"
+
+  399731: # Yellowjackets (2021)
+    url_poster: "https://img.mediux.io/assets/original/0387a82a-0661-42d8-9fe4-14b20baec7e7.png"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/fa71aaf0-a917-4d40-ac8c-62d4ad01835d.png"
+      2:
+        url_poster: "https://img.mediux.io/assets/original/849ac14a-7cdd-48f4-b0f2-e25ae96b424f.png"
+      3:
+        url_poster: "https://img.mediux.io/assets/original/bce92268-6457-43ff-9d3a-f17055090f1a.png"
+      4:
+        url_poster: "https://img.mediux.io/assets/original/d756b6d9-7e58-46c0-9f1b-1aec49fdda8d.png"
+
+  341164: # Yellowstone (2018)
+    url_poster: "https://img.mediux.io/assets/original/ab3056d9-8672-4005-a7e0-61f3002a197e.png"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/143002f2-3249-4a09-9382-0c25a61ba4e6.png"
+      2:
+        url_poster: "https://img.mediux.io/assets/original/a208afbb-44a7-4b4f-a84c-d38775c7522e.png"
+      3:
+        url_poster: "https://img.mediux.io/assets/original/3249df76-d4fd-4afb-82b2-25987baaf8c0.png"
+      4:
+        url_poster: "https://img.mediux.io/assets/original/7e2e0529-e10e-460c-ac85-c26bb0475b54.png"
+      5:
+        url_poster: "https://img.mediux.io/assets/original/0a16bf2f-e068-4fe7-a8a9-18cb7ce13a1e.png"
+
+  336924: # You (2018)
+    url_poster: "https://img.mediux.io/assets/original/356e6868-082d-4f57-8030-fc4fbc9aabf2.jpg"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/db9494ee-62a1-419b-bdd6-6677d34e4a73.jpg"
+      2:
+        url_poster: "https://img.mediux.io/assets/original/429afdd1-e5ec-4796-bb92-2ede2c72b367.jpg"
+      3:
+        url_poster: "https://img.mediux.io/assets/original/82b8a68b-198b-4f5e-801a-4b2c6fed6dd4.jpg"
+      4:
+        url_poster: "https://img.mediux.io/assets/original/a59ccd4d-7d85-4dc5-980f-91b792509257.jpg"
+      5:
+        url_poster: "https://img.mediux.io/assets/original/dd571481-57aa-45b7-be50-41d294ee02f5.jpg"
+
+  328724: # Young Sheldon (2017)
+    url_poster: "https://img.mediux.io/assets/original/0d5a2e4f-a45b-4eae-be1c-1b1083720628.jpg"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/58cdfed9-6ee8-4de3-a0db-4f48f5ab18a4.jpg"
+      2:
+        url_poster: "https://img.mediux.io/assets/original/a9e85da2-dc78-4ad9-8c5a-f77b27dd32cc.jpg"
+      3:
+        url_poster: "https://img.mediux.io/assets/original/34103918-2d86-4310-a689-17348c37d9c5.jpg"
+      4:
+        url_poster: "https://img.mediux.io/assets/original/74d58da0-ccc4-4297-9b5c-58cbc7de0641.jpg"
+      5:
+        url_poster: "https://img.mediux.io/assets/original/2928ab95-018f-4549-a33c-33d75a457ef1.jpg"
+      6:
+        url_poster: "https://img.mediux.io/assets/original/46e73545-bb5e-4356-9948-0db12b340102.jpg"
+      7:
+        url_poster: "https://img.mediux.io/assets/original/baac8afa-1195-40de-a372-bcb0bba7044e.jpg"
+
+  450633: # Young Sherlock (2026)
+    url_poster: "https://img.mediux.io/assets/original/98e39771-8e85-4c9d-9307-09d3449cf280.jpg"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/cb410985-b1c8-4cc6-b9fe-a93b4911eb27.jpg"
+
+  412427: # Your Friendly Neighborhood Spider-Man (2025)
+    url_poster: "https://img.mediux.io/assets/original/074c536c-74f4-4948-925b-3ef32f835352.jpg"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/eea5b1c5-6ed3-4f5b-8979-272998fdc725.jpg"
+
+  443433: # Your Friends & Neighbors (2025)
+    url_poster: "https://img.mediux.io/assets/original/a6cca253-be51-4517-9069-9c9a27cd5ecd.png"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/daf9f90a-678d-4e87-8fcf-929ee6f63d6d.png"
+      2:
+        url_poster: "https://img.mediux.io/assets/original/c6097023-231a-4bd5-987a-7f5f250fbe32.png"
+
+  280494: # Z Nation (2014)
+    url_poster: "https://img.mediux.io/assets/original/ebb77a97-382b-489f-b4ec-cebce6bb7000.jpg"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/b9dbef28-9418-4ae5-973a-bac476194616.jpg"
+      2:
+        url_poster: "https://img.mediux.io/assets/original/6711a464-127e-445f-8e41-3d1e079fd24f.jpg"
+      3:
+        url_poster: "https://img.mediux.io/assets/original/c50e8969-4ef0-4794-9f20-938f57fe4e27.jpg"
+      4:
+        url_poster: "https://img.mediux.io/assets/original/03c4699d-29de-447d-ac5e-c6026d515343.jpg"
+      5:
+        url_poster: "https://img.mediux.io/assets/original/4ae08e29-adcc-410d-98ab-a871e3ca1c10.jpg"

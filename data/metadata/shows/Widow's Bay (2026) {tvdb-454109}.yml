@@ -6,5 +6,7 @@ metadata:
   454109: # Widow's Bay (2026)
     url_poster: "https://img.mediux.io/assets/original/12577b30-b69d-439a-966d-894afb0d3f55.jpg"
     seasons:
+      0:
+        url_poster: "https://img.mediux.io/assets/original/be357026-24e8-4c4c-b6df-4cc3332f6286.jpg"
       1:
         url_poster: "https://img.mediux.io/assets/original/2b4efaf3-dc4c-4fe8-8605-414ba81e6b54.jpg"
