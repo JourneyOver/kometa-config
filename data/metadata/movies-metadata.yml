@@ -3797,6 +3797,7 @@ metadata:
 
   11974: # The 'Burbs (1989)
     url_poster: "https://img.mediux.io/assets/original/8b2dd478-7745-4350-a799-28a6f7f1b644.png"
+    sort_title: "Burbs"
 
   22970: # The Cabin in the Woods (2012)
     url_poster: "https://img.mediux.io/assets/original/694e6587-00a7-4ca2-8324-249b44f74615.png"
