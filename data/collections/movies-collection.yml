@@ -9,6 +9,13 @@ collections:
     url_background: "https://img.mediux.io/assets/original/078cc7d7-e4be-4d4d-9704-18fbd8b5e502.png"
     summary: "In the wake of inexplicable catastrophes, everyday lives are thrust into a realm of uncertainty and hidden terror. Mysterious forces blur the line between the known and the unknown, creating heart-pounding encounters filled with claustrophobic suspense and otherworldly wonder. Every moment teeters on the brink of chaos, challenging our understanding of reality."
 
+  "The Addams Family":
+    template: { name: Collection, collection: 11716, order: release }
+    url_poster: "https://img.mediux.io/assets/original/e7c68bb9-ec1d-4986-9baf-068c33e937dc.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/eMRvLKoKuFcsnVtrmgQlqdKUnAr.jpg"
+    sort_title: "Addams Family"
+    summary: "In a mansion where the electric chair is a morning ritual and every dinner feels like a séance, the Addams clan measures love in the darkest of ways. When a stranger claiming to be long-lost Uncle Fester walks through the door, the family's trust is tested by a con that preys on their desperate hope of reunion. Meanwhile, Wednesday and Pugsley wage a merciless campaign against a new baby, and a smiling nanny with a trail of dead husbands sets her sights on the family fortune. Beneath the cobwebs and gleeful menace, Gomez and Morticia's fierce devotion reveals that the strangest households are often the ones held together by the strongest love."
+
   "Unbreakable":
     template: { name: Collection, list_file: config/lists/unbreakable.txt, order: release }
     url_poster: "https://img.mediux.io/assets/original/a44e9742-8a18-447e-9609-d43962064d68.png"
