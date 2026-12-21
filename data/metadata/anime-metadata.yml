@@ -954,6 +954,12 @@ metadata:
       1:
         url_poster: "https://theposterdb.com/api/assets/525464"
 
+  464419: # Lord of Mysteries (2025)
+    url_poster: "https://theposterdb.com/api/assets/619039"
+    seasons:
+      1:
+        url_poster: "https://theposterdb.com/api/assets/619040"
+
   261862: # Love, Chunibyo & Other Delusions! (2012)
     url_poster: "https://theposterdb.com/api/assets/512988"
     seasons:
@@ -1015,6 +1021,14 @@ metadata:
     seasons:
       1:
         url_poster: "https://theposterdb.com/api/assets/699626"
+
+  421737: # MASHLE: MAGIC AND MUSCLES (2023)
+    url_poster: "https://theposterdb.com/api/assets/345333"
+    seasons:
+      1:
+        url_poster: "https://theposterdb.com/api/assets/345334"
+      2:
+        url_poster: "https://theposterdb.com/api/assets/432404"
 
   449988: # Medaka Kuroiwa Is Impervious to My Charms (2025)
     url_poster: "https://theposterdb.com/api/assets/555097"
@@ -1771,6 +1785,12 @@ metadata:
     seasons:
       1:
         url_poster: "https://theposterdb.com/api/assets/726297"
+
+  398193: # The World's Finest Assassin Gets Reincarnated in Another World as an Aristocrat (2021)
+    url_poster: "https://theposterdb.com/api/assets/606889"
+    seasons:
+      1:
+        url_poster: "https://theposterdb.com/api/assets/606890"
 
   477424: # The World's Strongest Witch (2026)
     url_poster: "https://theposterdb.com/api/assets/754695"

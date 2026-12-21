@@ -1,0 +1,14 @@
+# Posters from:
+# https://theposterdb.com/set/345393
+
+metadata:
+
+  464419: # Lord of Mysteries (2025)
+    url_poster: "https://theposterdb.com/api/assets/619039"
+    seasons:
+#      0:
+#        url_poster: "https://theposterdb.com/api/assets/633609"
+      1:
+        url_poster: "https://theposterdb.com/api/assets/619040"
+#      2:
+#        url_poster: "https://theposterdb.com/api/assets/774830"
