@@ -437,10 +437,12 @@ metadata:
         url_poster: "https://theposterdb.com/api/assets/764226"
 
   411393: # Disney Twisted-Wonderland: The Animation (2025)
-    url_poster: "https://theposterdb.com/api/assets/676657"
+    url_poster: "https://theposterdb.com/api/assets/656761"
     seasons:
       1:
-        url_poster: "https://theposterdb.com/api/assets/676658"
+        url_poster: "https://theposterdb.com/api/assets/656762"
+      2:
+        url_poster: "https://theposterdb.com/api/assets/776771"
 
   401935: # Don't Hurt Me, My Healer! (2022)
     url_poster: "https://theposterdb.com/api/assets/596471"
@@ -1975,6 +1977,12 @@ metadata:
     seasons:
       1:
         url_poster: "https://img.mediux.io/assets/original/f7daf72e-227c-4249-9d02-5755c2cd8707.png"
+
+  449857: # YAIBA: Samurai Legend (2025)
+    url_poster: "https://theposterdb.com/api/assets/582748"
+    seasons:
+      1:
+        url_poster: "https://theposterdb.com/api/assets/582749"
 
   384485: # Yashahime: Princess Half-Demon (2020)
     url_poster: "https://theposterdb.com/api/assets/160769"
