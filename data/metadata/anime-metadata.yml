@@ -154,6 +154,12 @@ metadata:
       1:
         url_poster: "https://theposterdb.com/api/assets/415579"
 
+  272697: # Beyond the Boundary (2013)
+    url_poster: "https://theposterdb.com/api/assets/276466"
+    seasons:
+      1:
+        url_poster: "https://theposterdb.com/api/assets/276468"
+
   83996: # Black Butler (2008)
     url_poster: "https://theposterdb.com/api/assets/322783"
     seasons:
