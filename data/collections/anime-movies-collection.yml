@@ -1,0 +1,58 @@
+external_templates:
+  - file: data/_templates.yml
+
+collections:
+
+  "Bleach":
+    template: { name: Collection, collection: 23497, order: release }
+    url_poster: "https://img.mediux.io/assets/original/f56705c0-a253-4278-86c7-830d3674d4fe.png"
+    url_background: "https://image.tmdb.org/t/p/original/thrutuVvlp1GZkrOFBaPyoNcwYo.jpg"
+    summary: "Ichigo Kurosaki and his allies are drawn into battles that reach beyond the human world, facing powerful enemies born from betrayal, vengeance, and the supernatural. As threats emerge from forgotten memories, icy rebellions, twisted illusions, and the depths of Hell itself, their strength and bonds are pushed to the edge in the fight to protect both the living and the spirit realms."
+
+  "Fullmetal Alchemist":
+    template: { name: Collection, collection: 140612, order: release }
+    url_poster: "https://theposterdb.com/api/assets/655135"
+    url_background: "https://image.tmdb.org/t/p/original/tfDXESZa80X9GgG9lHej7Ea1fOR.jpg"
+    summary: "Alchemy bridges two worlds, binding brotherhood across dimensions and borders. From the shadow of a rising fascist regime in 1920s Germany to a rebellion stoked by a mysterious star in a foreign land, Edward and Alphonse Elric confront the dark consequences of tampering with forbidden knowledge. Through sacrifice, loss, and an unbreakable bond, the pursuit of truth reveals that the greatest power lies not in transmuting matter, but in protecting the ones you love."
+
+  "Heaven's Lost Property":
+    template: { name: Collection, collection: 388790, order: release }
+    url_poster: "https://theposterdb.com/api/assets/266307"
+    url_background: "https://image.tmdb.org/t/p/original/yJWQCcFXT5JoOYeXxVYhsf8hFQ3.jpg"
+    summary: "Above the clouds, a celestial realm holds secrets that bind artificial hearts to human souls. When a mysterious angeloid with the power to manipulate time descends from Synapse, the fragile peace between worlds begins to crack. Through laughter, tears, and battles that blur the line between machine and miracle, an impossible bond between a boy and his angel is pushed to its breaking point, where the ultimate question is not what you are made of, but who you choose to be."
+
+  "Made in Abyss":
+    template: { name: Collection, collection: 688209, order: release }
+    url_poster: "https://theposterdb.com/api/assets/237538"
+    url_background: "https://image.tmdb.org/t/p/original/q55s0jn3cM5nAJE7EeHAiobU3tU.jpg"
+    summary: "In a world where a vast chasm holds ancient relics and unimaginable creatures, a young girl and her mysterious companion descend into its depths in search of truth and connection. Their journey uncovers both breathtaking wonders and harrowing dangers, testing their courage, friendship, and resolve against the Abyss itself."
+
+  "Rascal Does Not Dream":
+    template: { name: Collection, collection: 1073290, order: release }
+    url_poster: "https://theposterdb.com/api/assets/580890"
+    url_background: "https://image.tmdb.org/t/p/original/sXquFU7JD3spyfhipHd6lbGEogj.jpg"
+    summary: "In a world where strange phenomena mirror the hidden struggles of adolescence, Sakuta Azusagawa encounters girls whose lives are inexplicably altered by mysterious ailments. As he helps them confront their fears, secrets, and desires, he discovers that empathy, courage, and understanding can bridge the gap between the ordinary and the extraordinary. Each encounter weaves together moments of humor, emotion, and heartwarming connection."
+
+  "Re:ZERO -Starting Life in Another World-":
+    template: { name: Collection, collection: 689287, order: release }
+    url_poster: "https://theposterdb.com/api/assets/415218"
+    url_background: "https://image.tmdb.org/t/p/original/dRn9EOhDWNDJuxSz0WXgxfHbLyn.jpg"
+    summary: "Beneath the chaos of battles and curses, quieter bonds form in the spaces between. A carefree village outing masks a deeper truth about love and sacrifice, while a tale of frozen tears reveals the heartbreaking origin of a fateful promise. Across snow-covered memories and frost-bitten pasts, these stories explore what it means to protect the ones who matter, and the weight of treasures held close in the heart long after winter."
+
+  "Resident Evil":
+    template: { name: Collection, collection: 133352, order: release }
+    url_poster: "https://theposterdb.com/api/assets/387591"
+    url_background: "https://image.tmdb.org/t/p/original/uj2duAkn6zUmRSbjyEr7XUeIWsJ.jpg"
+    summary: "Explore the dark and thrilling world of the Resident Evil (Animated) collection, where survival horror meets cutting-edge animation. Follow fan-favorite characters like Leon S. Kennedy, Claire Redfield, and Chris Redfield as they confront the horrors of the T-virus, sinister conspiracies, and relentless bio-organic threats. With its stunning visuals, intense action, and deep ties to the Resident Evil universe, this collection delivers gripping storytelling and heart-pounding suspense, perfect for fans of the franchise and newcomers alike."
+
+  "Sword Art Online":
+    template: { name: Collection, collection: 893713, movies: 413594, order: release }
+    url_poster: "https://theposterdb.com/api/assets/485003"
+    url_background: "https://image.tmdb.org/t/p/original/zOGhx3jiDIdZHJdfELirg3TI9rF.jpg"
+    summary: "In virtual worlds where life and death collide, Kirito, Asuna, and their friends face challenges that test their skills, courage, and bonds. From high-stakes battles to mysterious new realms, they navigate dangers both digital and real, uncovering secrets and confronting powerful adversaries. Through every adventure, friendship, love, and determination guide them as they strive to protect each other and the worlds they hold dear."
+
+  "Violet Evergarden":
+    template: { name: Collection, collection: 1431054, order: release }
+    url_poster: "https://theposterdb.com/api/assets/606142"
+    url_background: "https://image.tmdb.org/t/p/original/9Htaft3Aax28UH1c1ui62kqakhQ.jpg"
+    summary: "Violet Evergarden journeys through a world of letters and emotions as she seeks to understand the meaning of love and the memories left behind. From helping others convey their deepest feelings to confronting her own past, she discovers the power of connection, healing, and the lasting impact of heartfelt words. Across her travels, courage and compassion guide her as she learns to embrace life beyond the battlefield."

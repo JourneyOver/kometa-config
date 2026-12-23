@@ -1,0 +1,55 @@
+external_templates:
+  - file: data/_templates.yml
+
+collections:
+
+  "Arrowverse":
+    template: { name: Collection, list_tvdb: https://thetvdb.com/lists/arrowverse, order: release }
+    url_poster: "https://theposterdb.com/api/assets/133035"
+    url_background: "https://cdn.myportfolio.com/82eae4f0-7840-46b1-a8a2-d723a66224aa/7bd6e133-1592-46e5-9dc7-19ef764efe6d.jpg?h=5a76ba82e185396c18a2b62d1bd4dc4a"
+    summary: "Heroes rise and legacies are forged as vigilantes, metahumans, and legendary warriors unite to protect their cities and the world beyond. From the shadows of Star City to the time-bending battles across the multiverse, each fight tests the limits of courage, sacrifice, and destiny. With unstoppable threats looming and bonds that transcend worlds, these champions prove that true heroism is never just about power—it's about the will to stand against the darkness."
+
+  "Dexter Universe":
+    template: { name: Collection, list_tvdb: https://thetvdb.com/lists/dexter, order: release }
+    url_poster: "https://img.mediux.io/assets/original/b6a5367e-d3b3-4416-94a5-7eba010b28dc.png"
+    url_background: "https://images4.alphacoders.com/638/thumb-1920-638529.jpg"
+    summary: "A monster wears a human mask, bound by a code that turns bloodlust into a twisted form of justice. From the sun-scorched streets of Miami to the frozen quiet of a small town, the hunt follows Dexter Morgan across every stage of his life, from the birth of his dark passenger to the legacy he leaves behind. As fathers and sons inherit the same curse, the line between predator and protector blurs, revealing that some shadows can never be outrun."
+
+  "Doctor Who Universe":
+    template: { name: Collection, list_tvdb: https://thetvdb.com/lists/doctor-who, order: release }
+    url_poster: "https://img.mediux.io/assets/original/cfff7b23-ff2e-49b1-b44c-ef4491d41471.jpg"
+    url_background: "https://images.theposterdb.com/prod/public/images/meta/collections/optimized/244638/banner.jpg"
+    summary: "Across time and space, an ancient traveler known as the Doctor defends the universe from cosmic threats, injustice, and the forces of darkness. With loyal companions by their side, each adventure brings encounters with wonder, danger, and the mysteries of existence itself. From alien invasions to hidden secrets of the past and future, the battle for hope never ends in a universe where anything is possible."
+
+  "Marvel Cinematic Universe":
+    template: { name: Collection, list_tvdb: https://thetvdb.com/lists/marvel-cinematic-universe, order: release }
+    url_poster: "https://img.mediux.io/assets/original/bb0b70ae-cb09-4658-bbf3-219e2a018f4b.png"
+    url_background: "https://images.hdqwalls.com/download/marvel-cinematic-universe-jm-2560x1440.jpg"
+    summary: "From the shadows of covert operations to the farthest reaches of the multiverse, heroes rise to face impossible odds. Super soldiers, spies, street-level vigilantes, and cosmic beings each play their part in a vast, ever-expanding battle for justice. With alliances forged and destinies rewritten, every mission, every sacrifice, and every secret shapes a universe where the fight for hope is never truly over."
+
+  "The Boys Universe":
+    template: { name: Collection, list_tvdb: https://thetvdb.com/lists/the-boys, order: release }
+    url_poster: "https://img.mediux.io/assets/original/1ae10d1b-7ec0-41de-a752-6960b60a0d30.jpg"
+    url_background: "https://img.mediux.io/assets/original/646862b3-e3cc-4601-a92f-14896d0be73f.jpg"
+    sort_title: "Boys Universe"
+    summary: "Beneath the glossy image of corporate superheroes lies a brutal world of corruption, power, and unchecked destruction. As a few determined vigilantes take on the might of superpowered elites, the fight for truth becomes a battle of grit, deception, and moral reckoning. From twisted origins to bloody showdowns, the line between hero and villain shatters in a world where power is the ultimate weapon."
+
+  "The Walking Dead Universe":
+    template: { name: Collection, list_tvdb: https://thetvdb.com/lists/the-walking-dead, order: release }
+    url_poster: "https://img.mediux.io/assets/original/3efd3db0-f10b-47ca-869a-568daacd9f16.jpg"
+    url_background: "https://images.theposterdb.com/prod/public/images/meta/collections/optimized/737825/banner.webp"
+    sort_title: "Walking Dead Universe"
+    summary: "In a world where the dead outnumber the living, survival is a constant struggle marked by heartbreak, relentless danger, and unexpected alliances. Diverse communities—from suburban enclaves to untamed territories—confront the collapse of society and the harsh realities of a post-apocalyptic life. This interconnected universe explores the depths of human resilience and the enduring hope that persists even in the darkest times."
+
+  "The World of Ice and Fire":
+    template: { name: Collection, list_tvdb: https://thetvdb.com/lists/game-of-thrones, order: release }
+    url_poster: "https://img.mediux.io/assets/original/acb4b347-b78c-4242-97dd-545d1813fe49.jpg"
+    url_background: "https://wallpaper-mania.com/wp-content/uploads/2018/09/High_resolution_wallpaper_background_ID_77702110654.jpg"
+    sort_title: "World of Ice and Fire"
+    summary: "In a land where loyalty is fleeting and power is won through fire and blood, noble houses wage war for the Iron Throne while ancient threats stir beyond the horizon. From the rise and fall of legendary dynasties to the brutal cost of ambition, every alliance, betrayal, and battle shapes the fate of a realm where dragons soar, winters last lifetimes, and no ruler reigns forever."
+
+  "Yellowstone Universe":
+    template: { name: Collection, list_tvdb: https://thetvdb.com/lists/yellowstone, order: release }
+    url_poster: "https://img.mediux.io/assets/original/e2cfab59-3e8d-4a63-856d-1a310df69111.png"
+    url_background: "https://image.tmdb.org/t/p/original/hFFAYkK8XkvIlQss9GYxo8TOhFi.jpg"
+    summary: "Blood and soil bind a dynasty across generations, where every acre of land is paid for in sacrifice. From the wagon trains carving a new life across an untamed frontier to the modern battles over legacy and power, the fight to protect a birthright echoes through decades. Lawmen, outlaws, ranchers, and reckoners all play their part in a sprawling story of ambition, loss, and the unyielding will to leave something behind that lasts longer than memory."
