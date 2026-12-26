@@ -1798,6 +1798,12 @@ metadata:
       5:
         url_poster: "https://img.mediux.io/assets/original/9a5d3454-164c-4ba5-964c-120b6e0ebb8e.png"
 
+  433637: # Harry Potter (2026)
+    url_poster: "https://img.mediux.io/assets/original/575eec02-f25e-46a1-97e6-8fbf75e0237e.png"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/c0f23b27-a13a-4aa9-a8b5-5996e54bb035.png"
+
   440843: # Has Fallen (2024)
     url_poster: "https://img.mediux.io/assets/original/02561d8c-7ee1-4775-b091-08ca10e255ac.png"
     seasons:
