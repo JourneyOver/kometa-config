@@ -11,7 +11,9 @@ Audits the poster metadata and collection YAML files for consistency issues:
 
 Both ``data/metadata`` and ``data/collections`` are scanned recursively and a
 plain-text report is written to
-``config/reports/custom/poster_audit_report.txt``.
+``config/reports/custom/poster_audit_report.txt``. Merged files written by
+``scripts/merge_data.py`` (``*-metadata.yml`` / ``*-collection.yml``) are
+ignored.
 
 Usage:
     python scripts/audit_script.py
@@ -38,6 +40,8 @@ REPORT_PATH = REPORTS_DIR / "poster_audit_report.txt"
 HEADER_MARKERS = ("# Posters from:", "# Poster from:")
 POSTERDB_DOMAIN = "theposterdb.com"
 ANIME_PREFIXES = ("anime/", "anime-movies/")
+METADATA_MERGE_SUFFIX = "-metadata.yml"
+COLLECTIONS_MERGE_SUFFIX = "-collection.yml"
 HEADER_LINES = 5
 REPORT_DIVIDER = "=" * 60
 
@@ -88,13 +92,20 @@ def audit_file(path: Path, root: Path) -> list[str]:
     return categories
 
 
-def scan_scope(root: Path, scope_prefix: str) -> AuditResult:
-    """Scan *root* recursively and bucket every flagged ``.yml`` file."""
+def scan_scope(root: Path, scope_prefix: str, merge_suffix: str) -> AuditResult:
+    """Scan *root* recursively and bucket every flagged ``.yml`` file.
+
+    Files whose name ends with *merge_suffix* are merged output from
+    ``scripts/merge_data.py`` and are skipped.
+    """
     result = AuditResult()
     if not root.exists():
         return result
 
-    yml_files = sorted(root.rglob("*.yml"), key=lambda p: str(p).lower())
+    yml_files = sorted(
+        (p for p in root.rglob("*.yml") if not p.name.lower().endswith(merge_suffix)),
+        key=lambda p: str(p).lower(),
+    )
     result.total = len(yml_files)
 
     for path in yml_files:
@@ -153,8 +164,8 @@ def build_report(metadata: AuditResult, collections: AuditResult) -> str:
 def main() -> None:
     REPORTS_DIR.mkdir(parents=True, exist_ok=True)
 
-    metadata = scan_scope(METADATA_ROOT, "metadata")
-    collections = scan_scope(COLLECTIONS_ROOT, "collections")
+    metadata = scan_scope(METADATA_ROOT, "metadata", METADATA_MERGE_SUFFIX)
+    collections = scan_scope(COLLECTIONS_ROOT, "collections", COLLECTIONS_MERGE_SUFFIX)
 
     REPORT_PATH.write_text(build_report(metadata, collections), encoding="utf-8")
 
