@@ -1,0 +1,1323 @@
+external_templates:
+  - file: data/_templates.yml
+
+collections:
+
+  "100% Wolf":
+    template: { name: Collection, collection: 1311628, order: release }
+    url_poster: "https://img.mediux.io/assets/original/05a1ccd3-4719-415b-ad9a-38d665a20bdc.png"
+    url_background: "https://image.tmdb.org/t/p/original/nEEW3hwDI82CmPeXy8Dn2WpvHzG.jpg"
+    summary: "Freddy Lupin, a young werewolf heir, faces a hilarious twist of fate when he transforms into a poodle instead of a werewolf. As he navigates his new life and proves his worth, Freddy learns valuable lessons about courage, friendship, and self-acceptance."
+
+  "101 Dalmatians":
+    template: { name: Collection, collection: 124916, order: release }
+    url_poster: "https://img.mediux.io/assets/original/2753ff85-58a3-4361-92b2-d2822c975718.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/i4X6HnxTksnE30sIZkO9AyU5H48.jpg"
+    summary: "A woman's obsession with fashion turns into a mad hunt for the ultimate accessory, setting off a chain of chaos across London. From a daring puppy rescue to a Parisian chase filled with clever canines and close calls, the battle between greed and loyalty plays out with wit, mischief, and an army of spotted defenders. No matter how many schemes she hatches, the heart of a Dalmatian always finds a way to outsmart the most devious of villains."
+
+  "101 Dalmatians (Animation)":
+    template: { name: Collection, collection: 100693, order: release }
+    url_poster: "https://img.mediux.io/assets/original/ea908411-036c-41c9-b043-c26bf43bff72.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/80EQd8FUDM1bFr3IgobHN1BdJTG.jpg"
+    sort_title: "101 Dalmatians"
+    summary: "A spotted army proves that courage comes in all sizes when a stylish villain threatens the most precious things of all. From a daring rescue through the snowy English countryside to a young pup's discovery that being one of many doesn't mean being forgotten, every bark carries the spirit of family, loyalty, and the mischievous cleverness that always triumphs over greed."
+
+  "28 ... Later":
+    template: { name: Collection, collection: 1565, order: release }
+    url_poster: "https://img.mediux.io/assets/original/7716bc46-19a1-4433-9324-4163e94debb6.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/1YfCd3TrVfApeAQJPrsakw8CBax.jpg"
+    summary: "In the aftermath of a mysterious viral outbreak, society unravels as the infected force humanity into a desperate fight for survival. Amid the collapse of order, every encounter challenges the survivors' will to endure, revealing just how thin the line is between civilization and chaos."
+
+  "300":
+    template: { name: Collection, collection: 125570, order: release }
+    url_poster: "https://img.mediux.io/assets/original/3ea9e894-386c-4522-bd42-f9e58eab8f40.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/nHK3mjIAMLoGbEpxbKboUpSrt5d.jpg"
+    summary: "A clash of titans, where honor, bloodshed, and betrayal shape the destiny of ancient warriors. As the Persian Empire threatens to engulf Greece, a fierce Spartan king leads his men into battle, defying overwhelming odds for the freedom of his people. Through brutal conflict and unwavering determination, legends are forged, offering a gripping tale of courage, sacrifice, and the unrelenting will to fight for what is right."
+
+  "47 Meters Down":
+    template: { name: Collection, collection: 635922, order: release }
+    url_poster: "https://img.mediux.io/assets/original/31f6c8fa-d812-4831-9bd4-be6934a301de.png"
+    url_background: "https://image.tmdb.org/t/p/original/6prLHzEHOMaMEr9OMpV93TPrwJN.jpg"
+    summary: "A claustrophobic fight for survival unfolds beneath the ocean surface, where isolation, failing equipment, and unseen predators turn every breath into a risk. As characters descend into darker and more dangerous waters, panic and courage collide in a relentless struggle against time. Fear, resilience, and the instinct to survive define these deadly encounters in the deep."
+
+  "A Nightmare on Elm Street":
+    template: { name: Collection, collection: 8581, movies: "6466, 23437", order: release }
+    url_poster: "https://theposterdb.com/api/assets/210681"
+    url_background: "https://image.tmdb.org/t/p/original/fg0HtE2tm61vJPrusIaSfQK03vd.jpg"
+    sort_title: "Nightmare on Elm Street"
+    summary: "In the quiet town of Springwood, the nightmares become horrifyingly real as the vengeful spirit of Freddy Krueger haunts the dreams of unsuspecting teenagers. With his razor-sharp glove and sadistic wit, Freddy turns their sleep into a deadly battleground where the rules of reality no longer apply. As his victims struggle to stay awake and escape his clutches, they uncover the dark secrets that bind them to his sinister past. Each entry in this terrifying saga explores new depths of fear, as Freddy returns again and again to claim his victims in the realm of nightmares."
+
+  "A Quiet Place":
+    template: { name: Collection, list_file: config/lists/a-quiet-place.txt, order: custom }
+    url_poster: "https://img.mediux.io/assets/original/9b2d1b46-a868-4762-a644-281ae9f6ae20.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/r0uGgKhyYuQgPMe0SZQD7n8aj1g.jpg"
+    sort_title: "Quiet Place"
+    summary: "In a world where silence is the key to survival, humanity is stalked by relentless creatures that hunt by sound. From the terrifying first moments of invasion to the desperate fight for a future, every whispered breath and cautious step carries the weight of life and death. As families struggle to endure, resilience, sacrifice, and the unbreakable bonds of love become their greatest weapons in the face of an unrelenting nightmare."
+
+  "After":
+    template: { name: Collection, collection: 702624, order: release }
+    url_poster: "https://img.mediux.io/assets/original/c6cc4365-95e3-4b8b-a0d6-cc66ef12f4c7.png"
+    url_background: "https://image.tmdb.org/t/p/original/zZTy8G3sEVZNv0yGssgc7DvPUQJ.jpg"
+    summary: "A chance meeting on a college campus sparks an all-consuming connection that tests the limits of love and forgiveness. Between Tessa's quiet ambition and Hardin's wounded past, passion and pain blur as secrets surface and trust shatters. Through heartbreak, distance, and second chances, both must decide what they are willing to fight for and who they want to become when love demands everything."
+
+  "Aladdin":
+    template: { name: Collection, collection: 86027, order: release }
+    url_poster: "https://img.mediux.io/assets/original/6fd29cc7-98e4-45f8-b0ab-1d3fb21ebfe7.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/e8i62bGy9KEfxyAkAuYhCiu3Bi3.jpg"
+    summary: "From the bustling streets of Agrabah to legendary hidden realms, a clever thief and his magical allies embark on daring adventures filled with danger, wonder, and heart. As Aladdin faces powerful foes and uncovers secrets of his past, friendships are tested and true treasure is found not in gold, but in love, loyalty, and courage."
+
+  "Alice in Wonderland":
+    template: { name: Collection, collection: 261307, order: release }
+    url_poster: "https://img.mediux.io/assets/original/ba75cbf4-f940-4cd5-8029-1c1dd4805c9d.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/fzGOQGhDukbx12UdPbaXOlZPX67.jpg"
+    summary: "In a realm where time twists, creatures talk, and nothing is quite as it seems, Alice journeys through fantastical worlds that challenge her courage and imagination. As she faces whimsical allies and formidable foes, she discovers her strength and shapes the destiny of a land teetering between chaos and harmony."
+
+  "Alien/Predator Universe":
+    template: { name: Collection, list_file: config/lists/alien-predator.txt, order: custom }
+    url_poster: "https://theposterdb.com/api/assets/737819"
+    url_background: "https://1.bp.blogspot.com/-lI5NFvjyQJE/XnS8SldJjPI/AAAAAAAAEVQ/MgRwM9wDhs0Gi7mFcP3QZMfUM_EcRlDfACLcBGAsYHQ/s1600/ZZ77E290F6.jpg"
+    summary: "Relentless xenomorphs. Unstoppable Predators. Human heroes pushed to their limits. Ripley's fight against the alien hive is a masterclass in resilience, facing terror head-on in the void of space. The Predators, driven by a code of honor, bring their lethal hunts to jungle battlefields and beyond. Claustrophobic corridors, unforgiving wilderness, and explosive clashes define the struggle for survival and dominance. Fear and courage collide in a relentless fight where only the strongest endure."
+
+  "All Dogs Go to Heaven":
+    template: { name: Collection, collection: 140910, order: release }
+    url_poster: "https://img.mediux.io/assets/original/9be664c4-e787-406b-a9a4-7c695557b547.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/haJ6SsjxfhSRG61LMy4QJWxCNAb.jpg"
+    summary: "Beyond the streets of New Orleans and into realms touched by the afterlife, a group of unforgettable canine companions wrestle with second chances, loyalty, and the meaning of redemption. Through mischief, danger, and moments of heartfelt sacrifice, friendship and compassion prove stronger than greed or fear. Humor, warmth, and emotional highs come together to explore forgiveness, the bonds between friends, and the belief that even the most flawed souls can find their way home."
+
+  "All Hallows' Eve":
+    template: { name: Collection, collection: 442195, order: release }
+    url_poster: "https://img.mediux.io/assets/original/d1c4afe8-0dc3-4861-bbb9-1fad70997e9e.png"
+    url_background: "https://image.tmdb.org/t/p/original/u6ZeIjfYWQdbr71BG5fJz52O6W8.jpg"
+    summary: "On Halloween night, a cursed videotape turns quiet living rooms into doorways for killers who refuse to stay on screen. From a grinning clown stalking trick or treaters to a pumpkin faced slasher hunting through static and a lonely rural gas station hiding something inhuman, every scream bleeds into the next. Amid flickering tracking lines and lost travelers with nowhere to run, fear itself becomes the host, daring the curious to keep watching when turning it off might already be too late."
+
+  "Almighty":
+    template: { name: Collection, collection: 124949, order: release }
+    url_poster: "https://img.mediux.io/assets/original/50195599-79c3-46e6-98e7-db45ecca8699.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/38Ju5vQsV9wH7E2hFIHW0vSlbD2.jpg"
+    summary: "When ordinary men are suddenly granted divine power, their lives spiral into chaos, comedy, and unexpected lessons. From bending reality to building arks, their journeys reveal that true wisdom comes not from power itself but from how it's used to help others and find purpose."
+
+  "Alvin and the Chipmunks":
+    template: { name: Collection, collection: 167613, order: release }
+    url_poster: "https://img.mediux.io/assets/original/fa5f16be-f569-4a3e-a2a1-0132efb287fb.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/oLbsrl70GSwntrXxRxusfeLid0F.jpg"
+    summary: "Mischievous chipmunk brothers Alvin, Simon, and Theodore team up with their patient guardian Dave Seville in a whirlwind of high-pitched harmonies, wild antics, and unstoppable energy. From chaotic home life and school rivalries to island castaways and cross-country chases, their adventures burst with catchy tunes, unbreakable loyalty, and the joyful chaos of family, proving that music and togetherness can conquer any mess."
+
+  "Anaconda":
+    template: { name: Collection, collection: 105995, order: release }
+    url_poster: "https://img.mediux.io/assets/original/4c9cd873-e527-48c4-bb3a-568d1ccaffa7.png"
+    url_background: "https://image.tmdb.org/t/p/original/uR7j2TEwJVCMz7CDJgNPuhty4J9.jpg"
+    summary: "Giant anacondas inhabit remote jungles and rivers, where they attack intruders with lethal force. Expeditions in search of riches, cures, or secrets are repeatedly turned into battles for survival against the snakes."
+
+  "Atlantis":
+    template: { name: Collection, collection: 100965, order: release }
+    url_poster: "https://img.mediux.io/assets/original/7553f865-1bab-4387-a030-adde744e2b14.png"
+    url_background: "https://image.tmdb.org/t/p/original/rN2E6dcbp4FvjWnNo5uVHeYHMQI.jpg"
+    summary: "A curious linguist joins a daring expedition to uncover the secrets of a long-lost civilization hidden beneath the sea. As ancient wonders and unexpected dangers emerge, newfound allies must protect Atlantis from those who seek to exploit its power and mystery."
+
+  "Austin Powers":
+    template: { name: Collection, collection: 1006, order: release }
+    url_poster: "https://img.mediux.io/assets/original/90c21044-6274-4b74-8886-71ebcd313085.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/awVbmnFGpkeHvIDbt6jjdgFe18Q.jpg"
+    summary: "Groovy British spy Austin Powers battles eccentric villains, outrageous plots, and the awkwardness of modern times with charm, absurd gadgets, and shagadelic flair. From swinging '60s style to time-traveling escapades, his quest to stop evil never skips a beat or a punchline."
+
+  "Avatar":
+    template: { name: Collection, collection: 87096, order: release }
+    url_poster: "https://img.mediux.io/assets/original/eb103970-c8e7-44e8-9da1-72763c89af87.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/i7wJUZCq3L3cuH5PLum6jqbG0pr.jpg"
+    summary: "On the breathtaking moon of Pandora, the struggle to protect a sacred land unfolds through epic battles, deep bonds, and evolving destinies. As the Na'vi fight to preserve their way of life from those who seek to exploit it, love, family, and connection to nature guide their path through awe-inspiring worlds and growing threats."
+
+  "Back to the Future":
+    template: { name: Collection, collection: 264, order: release }
+    url_poster: "https://img.mediux.io/assets/original/fbb1269c-5184-4de9-8955-056e45e58ab1.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/jahCHmGrfVg66FWhwkibjJyszHT.jpg"
+    summary: "When teenager Marty McFly and eccentric inventor Doc Brown tamper with time using a DeLorean, they spark a chain of thrilling, hilarious, and sometimes dangerous adventures through the past, present, and future. As they race to fix history and protect their loved ones, every jump through time brings new surprises and unforgettable twists."
+
+  "Bad Boys":
+    template: { name: Collection, collection: 14890, order: release }
+    url_poster: "https://img.mediux.io/assets/original/31b2ec9f-346b-4d4b-ace8-09037e81919a.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/r8kZJbi6UNhilLhM5WhauYELIR8.jpg"
+    summary: "Two Miami detectives with a sharp wit and unbreakable bond face high-stakes cases that push their limits. Between explosive action, fast cars, and relentless criminals, their partnership balances chaos and camaraderie, proving that loyalty and friendship are their greatest weapons."
+
+  "Bad Santa":
+    template: { name: Collection, collection: 423173, order: release }
+    url_poster: "https://img.mediux.io/assets/original/61d1af01-6a7b-494f-ae65-7406de7ee5f6.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/plVMZOMBsHUNNkCQEoY1rW0B5Qb.jpg"
+    summary: "A foul mouthed, hard drinking con artist dressed as Santa Claus turns the holiday season into a twisted scam, targeting crowded malls and unsuspecting shoppers. As his cynical schemes collide with unlikely emotional connections, his selfish routines are challenged by moments of regret, chaos, and dark humor. Through outrageous misbehavior and unexpected heart, the holidays become a messy reckoning with redemption, temptation, and second chances."
+
+  "Becky":
+    template: { name: Collection, collection: 986072, order: release }
+    url_poster: "https://img.mediux.io/assets/original/39345e7f-ebdd-4f06-acc5-b13ca1def386.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/htkf2MLOc8rtbyH8lZ9t7MUAYg9.jpg"
+    summary: "A quiet girl hides a storm inside her. When the world comes for what little she has left, a violent force awakens, turning sorrow into a weapon sharp enough to cut through any threat. From a lake house invasion to a relentless hunt for justice, each confrontation peels back another layer of rage that has been simmering beneath the surface for too long. The only question left is who will be left standing when the storm finally breaks."
+
+  "Beetlejuice":
+    template: { name: Collection, collection: 945475, order: release }
+    url_poster: "https://img.mediux.io/assets/original/c0f790ab-285b-4f99-8edc-07a0f529e42e.jpg"
+    url_background: "https://img.mediux.io/assets/original/e6a89ac1-83f5-4b55-a51f-21236b41a742.jpg"
+    summary: "When the living and the dead collide, chaos and comedy ensue. With mischievous spirits, bizarre antics, and a wildly unpredictable ghost, the boundary between worlds is anything but normal. Amid the supernatural mayhem, unexpected friendships and wild adventures bring a quirky charm to the afterlife."
+
+  "Before...":
+    template: { name: Collection, collection: 123800, order: release }
+    url_poster: "https://img.mediux.io/assets/original/fafc9bdb-04bf-4ce7-9ff7-b1e9c4271cc6.png"
+    url_background: "https://image.tmdb.org/t/p/original/5q5lLAKgOZUbLFSrw0Uc7Bj8c2y.jpg"
+    name_mapping: "Before"
+    summary: "Over the course of years and fleeting moments, two strangers connect through deep conversations, chance encounters, and evolving emotions. Their journeys through love, life, and the passage of time reveal the beauty and complexity of human connection in a world that is always changing."
+
+  "Beverly Hills Cop":
+    template: { name: Collection, collection: 85861, order: release }
+    url_poster: "https://img.mediux.io/assets/original/a32fa130-fb3d-4c7d-8bb4-3194c056ae3e.png"
+    url_background: "https://image.tmdb.org/t/p/original/xpJmfMEamDkqCSe3cxpKqNzt4kI.jpg"
+    summary: "Detroit detective Axel Foley brings his street-smart wit and unorthodox methods to the glamorous world of Beverly Hills. Navigating high-stakes crime and cultural clashes, his relentless pursuit of justice is packed with humor, action, and unforgettable encounters that prove no case is too tough for him to crack."
+
+  "Big Momma's House":
+    template: { name: Collection, collection: 44979, order: release }
+    url_poster: "https://img.mediux.io/assets/original/a96b3291-0dc8-4d38-ab8f-49cda7640449.png"
+    url_background: "https://image.tmdb.org/t/p/original/gQbQSCoHyYLDUnxIN3doGY6lcZ8.jpg"
+    summary: "Disguises, family chaos, and undercover hijinks collide as an oversized Southern matriarch becomes the unlikely key to cracking crimes and holding fractured families together. From suburban homes to high school hallways, the humor leans on physical comedy, mistaken identities, and heartfelt moments about parenting, loyalty, and finding connection in the most absurd circumstances."
+
+  "Blade":
+    template: { name: Collection, collection: 735, order: release }
+    url_poster: "https://img.mediux.io/assets/original/e8281d77-b132-43a3-8f2c-2ec0b1168a52.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/gSWCo8z7bNNSKA7HGeu2oSfYGsd.jpg"
+    summary: "In a world where vampires rule the shadows, a half-human, half-vampire warrior takes on the deadly horde with relentless skill and unyielding determination. Armed with a unique set of abilities and fierce courage, Blade wages an unceasing war against the dark forces that threaten humanity's survival, facing monstrous foes and deadly alliances, all while battling the darkness inside himself."
+
+  "Blade Runner":
+    template: { name: Collection, collection: 422837, order: release }
+    url_poster: "https://img.mediux.io/assets/original/2aec6c80-14b6-44e7-9e9d-51bac4c452be.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/li3buIx57ph3RX5XlbpMzJPewZ0.jpg"
+    summary: "In a rain-soaked future shaped by neon lights and moral decay, hunters track artificial beings who blur the line between machine and human. As time passes and secrets resurface, questions of identity, memory, and free will deepen. Loneliness, purpose, and the search for meaning define a haunting vision of humanity reflected through those it created."
+
+  "Blair Witch":
+    template: { name: Collection, collection: 64750, order: release }
+    url_poster: "https://theposterdb.com/api/assets/102330"
+    url_background: "https://image.tmdb.org/t/p/original/AalxEQRDz9uY1DHKulpWNjr1g1E.jpg"
+    summary: "What begins as a search for the truth behind an urban legend descends into a nightmarish journey of paranoia and terror. Lost in the deep, foreboding woods, those who seek answers are met with eerie whispers, unseen forces, and a presence that feeds on fear. As reality unravels and the darkness closes in, escape may be nothing more than a cruel illusion."
+
+  "Brother Bear":
+    template: { name: Collection, collection: 96472, order: release }
+    url_poster: "https://img.mediux.io/assets/original/30381485-0a78-4e4e-816e-cab4d820f6b4.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/gZnnMrlpDcKYGz9RbbNlVQqRqyT.jpg"
+    summary: "After a life-changing encounter with the spirit world, a young man is transformed and set on a path of self-discovery through the eyes of a bear. Alongside his newfound brother and the beauty of the natural world, he learns powerful lessons about love, forgiveness, and the deep bonds that connect all living things."
+
+  "Child's Play":
+    template: { name: Collection, collection: 10455, movies: 533642, order: release }
+    url_poster: "https://img.mediux.io/assets/original/2a6d345e-fe8f-4265-9c17-cce03b1a868c.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/k52STDUoVxWxzCVeQTl5wG27t12.jpg"
+    summary: "A seemingly innocent doll becomes a terrifying vessel for a relentless killer, unleashing chaos and fear wherever it goes. From haunted homes to dark secrets, the twisted saga explores the battle between innocence and evil, blending horror, dark humor, and chilling suspense."
+
+  "Children of the Corn":
+    template: { name: Collection, collection: 115225, movies: "25754, 701121", order: release }
+    url_poster: "https://theposterdb.com/api/assets/588572c"
+    url_background: "https://image.tmdb.org/t/p/original/6QH470KLXz8xDPP29aDwBTdjG47.jpg"
+    summary: "In the heartland of America, a sinister presence grips small rural towns where children turn against their elders under the command of a malevolent force lurking in the cornfields. As outsiders uncover the dark secrets buried within the stalks, they find themselves trapped in a cycle of fear, faith, and bloodshed. From the first chilling uprising to the modern reawakening of the evil that started it all, the terror of the corn endures, feeding on those who dare to enter its shadow."
+
+  "Cinderella":
+    template: { name: Collection, collection: 55419, order: release }
+    url_poster: "https://img.mediux.io/assets/original/ba079fcc-6da1-49ff-91e5-fea95a3a3f6d.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/yNq1UsclAyXaQGhXVSDoyS9wpFo.jpg"
+    summary: "From magical beginnings to royal challenges, a kind-hearted young woman rises above adversity with grace, courage, and a little help from enchantment. As she embraces her new life, she faces unexpected trials that test her strength and shape her happily ever after."
+
+  "Clash of the Titans":
+    template: { name: Collection, collection: 86780, order: release }
+    url_poster: "https://img.mediux.io/assets/original/82d87d32-28e8-4923-9d60-7ab0867da84a.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/vmE52XvE2yWWQFt4g1x17K070gY.jpg"
+    summary: "Mythic spectacle rooted in Greek legend, where gods meddle in mortal fate and heroes confront monsters, prophecy, and personal sacrifice while the balance between Olympus and humanity hangs in the balance."
+
+  "Cloudy with a Chance of Meatballs":
+    template: { name: Collection, collection: 177467, order: release }
+    url_poster: "https://img.mediux.io/assets/original/ec2094a7-4b69-4065-a629-2c6c709e38e6.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/eANL41F9Zp1xHMD6VnHnD3QS7ui.jpg"
+    summary: "A small-town inventor with big dreams and a long list of failed gadgets finally creates something that changes everything, turning a struggling island into a paradise where food falls from the sky. But every miracle comes with a catch, and when the machine that feeds the town starts thinking for itself, the leftovers fight back. Through flying cheeseburgers, living food creatures, and the chaos of ambition run wild, Flint learns that the greatest invention of all is the family and friends who believe in you, even when your ideas are half-baked."
+
+  "Cloverfield":
+    template: { name: Collection, list_file: config/lists/cloverfield.txt, order: release }
+    url_poster: "https://img.mediux.io/assets/original/ec9a3416-13e2-4bbe-99fe-96e3db4708b3.png"
+    url_background: "https://img.mediux.io/assets/original/078cc7d7-e4be-4d4d-9704-18fbd8b5e502.png"
+    summary: "In the wake of inexplicable catastrophes, everyday lives are thrust into a realm of uncertainty and hidden terror. Mysterious forces blur the line between the known and the unknown, creating heart-pounding encounters filled with claustrophobic suspense and otherworldly wonder. Every moment teeters on the brink of chaos, challenging our understanding of reality."
+
+  "Daddy's Home":
+    template: { name: Collection, collection: 473971, order: release }
+    url_poster: "https://img.mediux.io/assets/original/f495bbfe-3c66-478d-8c71-b65ec0932773.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/umOVzY5wG2vNcZmyTLrZYAYj7yn.jpg"
+    summary: "A mild-mannered radio executive's life is turned upside down when his more successful, macho brother-in-law comes to visit for the holidays. As the two men clash over their differing lifestyles and parenting styles, they must navigate the challenges of family dynamics, personal insecurities, and the true meaning of fatherhood."
+
+  "DC Extended Universe":
+    template: { name: Collection, list_file: config/lists/dc-extended-universe.txt, order: release }
+    url_poster: "https://theposterdb.com/api/assets/731840"
+    url_background: "https://wallpapercave.com/wp/wp6998420.jpg"
+    summary: "Legendary heroes. Formidable villains. The DC Extended Universe brings iconic characters like Superman, Batman, and Wonder Woman to life, as they face threats that challenge everything they stand for. From the rise of Krypton's last son in Man of Steel to the underwater kingdoms of Aquaman, action, drama, and unforgettable moments unfold. Shared storylines and stunning visuals unite a world where justice, power, and hope take center stage."
+
+  "DC Universe":
+    template: { name: Collection, list_file: config/lists/dc-universe.txt, order: release }
+    url_poster: "https://theposterdb.com/api/assets/731842"
+    url_background: "https://images.thedirect.com/media/article_full/dc-reboot-james-gunn-dcu-every-movie-announcment.jpg"
+    summary: "A new dawn rises over a universe of gods, monsters, and the flawed heroes caught between them. From the heartland of Smallville to the farthest reaches of space, legends old and new are reborn in a world where power does not always mean goodness. Through clay-born villains, shape-shifting detectives, and orphans who become warriors, every corner of this world pulses with the question of what it truly means to wear a mask. Strength is tested not in battle alone, but in the courage to protect a world that has every reason to fear the extraordinary."
+
+  "Deadpool":
+    template: { name: Collection, collection: 448150, movies: 567604, order: release }
+    url_poster: "https://img.mediux.io/assets/original/d7f3d31c-d57e-4965-bf99-42a63485d72d.jpg"
+    url_background: "https://img.mediux.io/assets/original/b582595a-d6eb-406e-9938-d06dc9813165.jpg"
+    summary: "An irreverent, wisecracking mercenary defies expectations with explosive action, razor-sharp wit, and a fearless disregard for convention. In a world where rules are meant to be broken, his offbeat humor and unapologetic charm deliver a uniquely entertaining ride."
+
+  "Despicable Me":
+    template: { name: Collection, collection: 86066, order: release }
+    url_poster: "https://img.mediux.io/assets/original/442ca74c-cc35-4e38-8022-c573593b2292.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/37xamYKRUGCRux532lKcZdVGYuR.jpg"
+    summary: "Gru, a former supervillain turned unlikely hero, navigates the chaos of fatherhood, world-saving missions, and the relentless antics of his mischievous Minions. From grand heists to secret-agent showdowns, each adventure is filled with heart, humor, and over-the-top action. As Gru's family grows and new threats emerge, he learns that the greatest treasures aren't stolen—they're found in the bonds of family and friendship. With unstoppable Minion mayhem and unforgettable characters, the fun never stops in this action-packed, laugh-filled journey."
+
+  "Die Hard":
+    template: { name: Collection, collection: 1570, order: release }
+    url_poster: "https://img.mediux.io/assets/original/e8e504a8-b517-455a-8b02-fbdc539bc5bd.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/7LSSYjSt94Hs3YYDzMGLkAdGLoF.jpg"
+    summary: "New York cop John McClane finds himself caught in the middle of relentless terrorist attacks and impossible odds. With quick wit, grit, and sheer determination, he battles through explosive situations, saving lives while pushing the limits of survival and heroism."
+
+  "Dune":
+    template: { name: Collection, collection: 726871, order: release }
+    url_poster: "https://img.mediux.io/assets/original/1deb4d79-ef35-46af-b497-c599d86c88b8.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/fahk0Fu7VUUfK6IkTt1R3waOD9F.jpg"
+    summary: "On the desert planet Arrakis, a young noble faces political intrigue, ancient prophecy, and deadly forces vying for control of the galaxy's most valuable resource. As power shifts and destinies collide, the struggle for survival and leadership unfolds amid vast landscapes, mysterious traditions, and unforgettable heroes."
+
+  "Escape Room":
+    template: { name: Collection, collection: 769423, order: release }
+    url_poster: "https://img.mediux.io/assets/original/e0b7ba33-ab11-463b-a1dd-506e3814a54d.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/adCkjAt5Hc4uv0gouVslziGmB9d.jpg"
+    summary: "Behind every locked door waits a new test of will, where the clever survive and the hesitant are left behind. Strangers are pulled into a deadly game of puzzles that prey on their deepest fears and darkest secrets, with each room designed not just to trap, but to unravel. As the games grow more elaborate and the players more desperate, the only way out is to trust those who have just as much reason to betray you."
+
+  "Evil Dead":
+    template: { name: Collection, collection: 1960, movies: "109428, 713704, 1212763, 1280608", order: release }
+    url_poster: "https://img.mediux.io/assets/original/18714021-2d5b-458f-b402-68a78db5db2a.png"
+    url_background: "https://image.tmdb.org/t/p/original/52ucWq0dQLUTb6PPH9q4jm9MY7f.jpg"
+    summary: "In isolated cabins and dark places, unsuspecting individuals confront ancient, malevolent forces that unleash terror and madness. Blending horror and dark humor, their fight against relentless evil becomes a harrowing and sometimes hilarious battle for survival against supernatural darkness."
+
+  "Extraction":
+    template: { name: Collection, collection: 735127, order: release }
+    url_poster: "https://img.mediux.io/assets/original/039138da-b583-47bd-a1aa-25f9d5641d73.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/gxBbFVb2SUWtHTJQXjwAtEPTWcA.jpg"
+    summary: "A skilled operative takes on dangerous missions in hostile territories to rescue those caught in the crossfire of crime and corruption. Facing relentless enemies and impossible odds, his journey is a pulse-pounding fight for redemption, survival, and justice."
+
+  "Fall":
+    template: { name: Collection, collection: 1102372, order: release }
+    url_poster: "https://img.mediux.io/assets/original/118dd55d-a4dd-4041-b0c5-d9f788251ef8.png"
+    url_background: "https://image.tmdb.org/t/p/original/irpXNMKEdYZLQAZDmKeicXdUHMG.jpg"
+    summary: "High above the ground, where a single slip means death, friendship is tested against fear itself. From a rusting radio tower in the desert to sheer cliffs in Thailand, the air thins and every handhold becomes a choice between panic and trust. With dwindling supplies and no rescue in sight, survival demands more than strength, it demands the will to keep climbing when hope feels impossibly far below."
+
+  "Fantastic Beasts":
+    template: { name: Collection, collection: 435259, order: release }
+    url_poster: "https://img.mediux.io/assets/original/c69751fd-479b-494e-8788-e5cbff0b8771.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/bS043RNCoBf9UoPjv4EMzKbyAnZ.jpg"
+    summary: "In a magical world filled with extraordinary creatures and dark secrets, a talented magizoologist and his allies confront rising threats that could change the fate of wizardkind. Their journey spans continents and reveals hidden truths, where loyalty, courage, and the battle between good and evil shape their destinies."
+
+  "Fear Street":
+    template: { name: Collection, collection: 790370, order: release }
+    url_poster: "https://img.mediux.io/assets/original/475b4b47-0403-4e3b-84a4-2a2df5c4f478.png"
+    url_background: "https://image.tmdb.org/t/p/original/13nBFLeuhHbXmU8QAnLIrJy11cl.jpg"
+    summary: "Dark secrets and an ancient curse plague the town of Shadyside, where brutal murders span centuries, tied to an evil that refuses to stay buried. As a group of teenagers fights to uncover the truth behind the relentless bloodshed, they unravel a horrifying mystery that connects their fate to the past. From the eerie horrors of 1994 to the sinister origins of 1666, the nightmare unfolds across generations in a relentless battle for survival. In Shadyside, the past is never truly dead… and neither are its victims."
+
+  "Final Destination":
+    template: { name: Collection, collection: 8864, order: release }
+    url_poster: "https://img.mediux.io/assets/original/69598ccf-d883-44cb-9409-e823560834f3.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/y3aWOInifbGKXM34KjtcMITrZRZ.jpg"
+    summary: "When death's design is disrupted, fate unleashes a relentless and inventive series of events to reclaim those who escaped its grasp. Each narrow escape leads to new horrors as survivors face deadly traps and the terrifying inevitability of their fate in a chilling battle between life and death."
+
+  "Finding Nemo":
+    template: { name: Collection, collection: 137697, order: release }
+    url_poster: "https://img.mediux.io/assets/original/929f5535-e30b-4f91-9eea-8fa0f66544cd.png"
+    url_background: "https://image.tmdb.org/t/p/original/yzqaKAhglTrkeOfuIXYYArf0WnA.jpg"
+    summary: "In the vibrant depths of the ocean, an overprotective clownfish embarks on a daring quest to rescue his son, encountering an array of unforgettable marine life and hidden dangers. The adventure deepens when a determined blue tang sets out on her own journey to rediscover her roots, forging unexpected bonds along the way. These underwater escapades celebrate the enduring magic of family, friendship, and the wonders of a mysterious aquatic world."
+
+  "Five Nights at Freddy's":
+    template: { name: Collection, collection: 1240438, order: release }
+    url_poster: "https://img.mediux.io/assets/original/9b12666e-813f-477c-843b-b09f0abf5bda.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/dGd6T2LmDb4YCIuKkbsxWrzpHd3.jpg"
+    summary: "Drawn into a forgotten family entertainment venue, a troubled night guard uncovers a legacy of loss, buried crimes, and restless spirits that refuse to stay silent. As each night deepens the mystery, survival depends on confronting the past, enduring escalating terror, and facing the truth behind the haunted mascots that turn innocence into something monstrous."
+
+  "Friday":
+    template: { name: Collection, collection: 43563, order: release }
+    url_poster: "https://img.mediux.io/assets/original/67289b23-0287-4a63-81ab-566c6e5703e3.png"
+    url_background: "https://image.tmdb.org/t/p/original/pXszT8ZWGj3fohU9FY0niA0IDEw.jpg"
+    summary: "On the front porch of South Central, every day brings a new kind of trouble. From dodging the neighborhood bully to chasing stolen rent money and surviving family chaos, Craig and Smokey navigate the ups and downs of life with nothing but quick wit and stubborn resilience. Through backyard barbecues, Christmas eves, and the long road ahead, the grind never stops, but the laughs keep coming when you have the right people by your side."
+
+  "Friday the 13th":
+    template: { name: Collection, collection: 9735, movies: 13207, order: release }
+    url_poster: "https://theposterdb.com/api/assets/181451"
+    url_background: "https://image.tmdb.org/t/p/original/93ykE6xe1GqQ3vb9Z7mHEO488dy.jpg"
+    summary: "Deep in the woods of Camp Crystal Lake, a relentless force of terror lurks in the shadows, waiting to strike. The legend of Jason Voorhees has become the stuff of nightmares, as the hockey-masked killer rises from his watery grave to unleash his wrath on unsuspecting campers. Each installment in this blood-soaked saga brings new horrors, as Jason's insatiable thirst for vengeance knows no bounds. From the eerie stillness of the lake to the bustling streets of the city, nowhere is safe from the relentless pursuit of this unstoppable killer."
+
+  "Frozen":
+    template: { name: Collection, collection: 386382, order: release }
+    url_poster: "https://img.mediux.io/assets/original/2f0ce32f-2968-48dc-b263-d5c22f424399.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/k21wXgC9AVnKoHW1lRPS0UUGCZ4.jpg"
+    summary: "In the enchanted kingdom of Arendelle, sisters Elsa and Anna navigate the challenges of love, courage, and self-discovery. With magical powers, loyal friends, and epic journeys through mystical lands, they face both inner and outer storms, revealing the enduring power of family and hope."
+
+  "Ghostbusters":
+    template: { name: Collection, collection: 2980, movies: 43074, order: release }
+    url_poster: "https://img.mediux.io/assets/original/424ad662-7ff0-457a-a346-5ccd2fbba171.png"
+    url_background: "https://image.tmdb.org/t/p/original/guigdRPHN65fsgZHmvVvBOyiArf.jpg"
+    summary: "A group of eccentric scientists in New York City take on the supernatural, using humor, ingenuity, and high-tech gadgets to capture ghosts and confront the unknown. From mischievous spirits to terrifying entities, they tackle every paranormal challenge with a mix of bravery and wit. Each encounter is filled with heart-pounding moments, unforgettable laughs, and a sense of wonder, as these unlikely heroes prove that even in the face of the most bizarre, the power of teamwork and determination can conquer anything that goes bump in the night."
+
+  "Gladiator":
+    template: { name: Collection, collection: 1069584, order: release }
+    url_poster: "https://img.mediux.io/assets/original/947a9411-0f33-44d9-a7b2-18c7bbda5988.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/sXuMcx6HLKIBmYFGeDR4MvakIKK.jpg"
+    summary: "In ancient Rome, a fallen general rises from slavery to challenge the corrupt empire and seek justice for his family. Through brutal battles and political intrigue, his journey is one of honor, vengeance, and the relentless fight for freedom in a world ruled by power and betrayal."
+
+  "Goosebumps":
+    template: { name: Collection, collection: 508783, order: release }
+    url_poster: "https://theposterdb.com/api/assets/20482"
+    url_background: "https://image.tmdb.org/t/p/original/hMOwqSghhz4AStkXxCjL1BjXdV0.jpg"
+    summary: "When the supernatural escapes from the pages of a mysterious book, ordinary kids must face bizarre creatures and eerie mysteries. Blending thrills, laughs, and a touch of the unexpected, their adventures prove that courage and friendship can overcome even the spookiest challenges."
+
+  "Greenland":
+    template: { name: Collection, collection: 840465, order: release }
+    url_poster: "https://img.mediux.io/assets/original/b00cb154-b97c-4284-aa1f-bc207f149eb1.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/gUovVTk4h7GFU1W5Kz8PMpdcLrD.jpg"
+    summary: "A tense survival journey unfolds as a family struggles to stay together during a planet-altering catastrophe. With civilization collapsing and time running out, desperate choices must be made amid mass evacuations, shattered trust, and uncertain refuge. Hope persists through resilience, love, and the will to endure as humanity searches for a future after devastation."
+
+  "Halloween":
+    template: { name: Collection, collection: "91361, 126209", order: release }
+    url_poster: "https://theposterdb.com/api/assets/210613"
+    url_background: "https://image.tmdb.org/t/p/original/oSgcxTchdiLaXVP0CEtds0gKMul.jpg"
+    summary: "On Halloween night, an unstoppable force of evil returns to haunt the town of Haddonfield. Michael Myers, a silent and relentless killer, emerges from the shadows to continue his reign of terror, stalking his victims with chilling precision. As his relentless pursuit spans decades, those who dare to confront him must face their worst fears and the horrifying realization that true evil never dies. With each entry, the legend of Michael Myers grows, bringing new twists and deeper connections to his dark origins, proving that Halloween will never be the same again."
+
+  "Happy Death Day":
+    template: { name: Collection, collection: 526380, order: release }
+    url_poster: "https://theposterdb.com/api/assets/202793"
+    url_background: "https://image.tmdb.org/t/p/original/arJ8VLhhp0QrGZ4kQcDXB2Im1vA.jpg"
+    summary: "Trapped in a looping nightmare, a college student relives the day of her murder over and over, uncovering secrets and confronting dangers with each reset. Balancing suspense and dark humor, her fight to break the cycle reveals unexpected truths about fate, identity, and second chances."
+
+  "Happy Gilmore":
+    template: { name: Collection, collection: 1263259, order: release }
+    url_poster: "https://img.mediux.io/assets/original/124cbf78-cb6b-42e7-93eb-9a6079912414.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/mhrE9ij30cIvPFVFRXZSwwTchUg.jpg"
+    summary: "A hot-tempered hockey player with a powerful swing takes the golf world by storm in the most unconventional way possible. As he battles rivals, personal challenges, and outrageous odds, his wild journey turns into a hilarious quest for respect, redemption, and a whole lot of laughs."
+
+  "Harold & Kumar":
+    template: { name: Collection, collection: 30663, order: release }
+    url_poster: "https://theposterdb.com/api/assets/33872"
+    url_background: "https://image.tmdb.org/t/p/original/b70mFgsSn2hl3CvC0nRx0SHUEX0.jpg"
+    summary: "A craving for sliders sparks a journey that defies all reason, dragging two unlikely friends through a gauntlet of absurd obstacles, government conspiracies, and holiday chaos. From the search for the perfect burger to an escape from a tropical prison and a race to save Christmas, their bond is tested by the most outrageous circumstances imaginable. Through it all, Harold's straight-laced logic and Kumar's unhinged spontaneity prove that no matter how far life pulls them apart, some friendships are worth every detour."
+
+  "Harry Potter":
+    template: { name: Collection, collection: 1241, order: release }
+    url_poster: "https://img.mediux.io/assets/original/885d531c-b475-462c-b0ce-93f5e5adec80.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/xB0HJ5zxqFDvEdnSPYEqee5SEQu.jpg"
+    summary: "At a hidden school of magic, a young wizard discovers his destiny while forging deep friendships and facing dark forces that threaten the wizarding world. Through trials of courage, loyalty, and sacrifice, his journey reveals the power of love and the battle between good and evil."
+
+  "Has Fallen":
+    template: { name: Collection, collection: 386534, order: release }
+    url_poster: "https://img.mediux.io/assets/original/ad3cd7b7-fa2f-4578-b865-019ec6a68862.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/kLGF2qFYVuETxMtHZJgaSGmXK1c.jpg"
+    summary: "When the White House falls and world leaders come under fire in London, one Secret Service agent stands between chaos and the presidency. From sieges in Washington to streets turned to war zones abroad and a conspiracy that turns the hunter into the hunted, loyalty is tested by betrayal, exhaustion and impossible odds. Through smoke, rubble and relentless assaults, duty becomes personal as Mike Banning refuses to let the office he swore to protect collapse."
+
+  "Hocus Pocus":
+    template: { name: Collection, collection: 751156, order: release }
+    url_poster: "https://img.mediux.io/assets/original/758e731a-0c05-4814-a060-5715f997ff07.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/id8vrPNR5VGDV9NUeEEcBkxBS9g.jpg"
+    summary: "In the heart of a small town, a trio of mischievous witches returns to stir up magical mayhem and spooky fun. Across decades, their wicked plans collide with brave heroes, creating a playful blend of humor, enchantment, and Halloween spirit that celebrates the power of friendship and courage."
+
+  "Home Alone":
+    template: { name: Collection, collection: 9888, order: release }
+    url_poster: "https://theposterdb.com/api/assets/666886"
+    url_background: "https://image.tmdb.org/t/p/original/tpmfRWL1ecFxFOOeqvp6hDf41ac.jpg"
+    summary: "When a resourceful young boy is accidentally left behind during the holidays, he turns an empty home and later a sprawling city into a playground of clever traps and hard learned courage. Facing bungling criminals with wit, heart, and surprising bravery, he discovers that family, kindness, and believing in himself matter more than being alone, even in the middle of chaos."
+
+  "Honey, I Shrunk the Kids":
+    template: { name: Collection, collection: 72119, order: release }
+    url_poster: "https://img.mediux.io/assets/original/3ad09c37-453b-4620-aeae-fda28df0d777.png"
+    url_background: "https://image.tmdb.org/t/p/original/sfT3NqSnjEDY1449qBgQRWOIcaq.jpg"
+    summary: "When a quirky inventor's experiments go wildly wrong, his family finds themselves shrinking, growing, and facing everyday dangers from a brand-new perspective. Packed with inventive humor and heart, their adventures turn the ordinary into extraordinary challenges filled with laughter and love."
+
+  "Hostel":
+    template: { name: Collection, collection: 86578, order: release }
+    url_poster: "https://theposterdb.com/api/assets/19783"
+    url_background: "https://image.tmdb.org/t/p/original/kN6ms4WudCJHaYFMZv0xa7i30Is.jpg"
+    summary: "Travelers seeking adventure find themselves trapped in a sinister game of survival, where dark desires and brutal cruelty blur the line between victim and predator. With escalating terror and relentless danger, their fight to escape reveals the horrifying depths of human cruelty."
+
+  "How to Train Your Dragon":
+    template: { name: Collection, collection: 1458864, order: release }
+    summary: "In a world where dragons and humans clash, a young Viking forms an unlikely bond with a fierce dragon, challenging traditions and sparking a new era of understanding. Together, they navigate adventure, danger, and the power of friendship to unite two worlds once at war."
+
+  "How to Train Your Dragon (Animation)":
+    template: { name: Collection, collection: 89137, order: release }
+    url_poster: "https://img.mediux.io/assets/original/18238f10-b099-4a11-8ee7-36a085bccdd4.png"
+    url_background: "https://image.tmdb.org/t/p/original/upERZDtsEH35guqg0njU9X9yWT7.jpg"
+    sort_title: "How to Train Your Dragon"
+    summary: "In a realm divided by ancient enmity, a young Viking named Hiccup dares to see dragons differently. By forging an unexpected friendship with the enigmatic Toothless, he shatters old beliefs and sparks a revolutionary alliance between two warring worlds. Breathtaking aerial battles and moments of heartfelt growth come together in a journey that redefines courage, loyalty, and the power of understanding."
+
+  "I Can Only Imagine":
+    template: { name: Collection, collection: 1474745, order: release }
+    url_poster: "https://img.mediux.io/assets/original/fad79f69-11c7-472b-a639-11532ffccf20.png"
+    url_background: "https://deadline.com/wp-content/uploads/2026/02/I-can-only-imagine-2.jpg"
+    summary: "Faith, forgiveness, and the healing power of music guide a journey from painful beginnings to personal redemption, as lives shaped by broken relationships and second chances find hope through belief and creative expression. Grounded in emotional struggles and spiritual growth, the story highlights the courage it takes to confront the past and embrace grace."
+
+  "I Know What You Did Last Summer":
+    template: { name: Collection, collection: 3601, order: release }
+    url_poster: "https://theposterdb.com/api/assets/58933"
+    url_background: "https://image.tmdb.org/t/p/original/bhr2Pc6b5o09DSFrpYkJuAew830.jpg"
+    summary: "A group of young friends find their lives shattered after a deadly secret from one fateful night refuses to stay buried. Haunted by a relentless figure who stalks their every move, they are forced to confront guilt, fear, and the terrifying consequences of their choices as the past comes back with a vengeance."
+
+  "Ice Age":
+    template: { name: Collection, collection: 8354, order: release }
+    url_poster: "https://img.mediux.io/assets/original/b20346f8-eac8-4b16-84ed-7796ca521739.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/mk6m850cpuYAZFrrPXm46hrHC7s.jpg"
+    summary: "In a world on the edge of an ice age, a courageous mammoth, a wisecracking sloth, and a fiercely loyal saber-toothed tiger band together for epic adventures. Facing massive glaciers, volcanic threats, and long-forgotten wonders, their daring journeys blend thrilling challenges with heartfelt humor. Through every twist and trial, they discover that true family and friendship can warm even the coldest of worlds."
+
+  "Independence Day":
+    template: { name: Collection, collection: 304378, order: release }
+    url_poster: "https://img.mediux.io/assets/original/8cefe05a-57b9-40f1-b8b2-6e38fffbbf25.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/ou70x2658dVnbycIRaC37sEeafS.jpg"
+    summary: "When an overwhelming alien invasion threatens Earth, humanity unites to fight back with courage and ingenuity. From massive battles to personal sacrifices, the struggle for survival becomes a testament to resilience and hope against a seemingly unstoppable force."
+
+  "Indiana Jones":
+    template: { name: Collection, collection: 84, order: release }
+    url_poster: "https://img.mediux.io/assets/original/f06e771e-66d7-4a80-9171-055a0c1a8259.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/6kh59mZizZsttZPR0HAdXk6Ve2n.jpg"
+    summary: "Adventurous archaeologist Indiana Jones travels the globe uncovering ancient relics and confronting dangerous foes. From hidden temples to secret societies, his daring exploits blend action, wit, and history as he races against time to protect powerful artifacts from falling into the wrong hands."
+
+  "Inside Out":
+    template: { name: Collection, collection: 1022790, order: release }
+    url_poster: "https://img.mediux.io/assets/original/c0e14fd9-593f-4758-8753-3690eab564bd.png"
+    url_background: "https://image.tmdb.org/t/p/original/7hYG0v6BEErqqwnU7vWJjWgYJJp.jpg"
+    summary: "Explore the vibrant, ever-changing landscape of the mind, where emotions like Joy, Sadness, Anger, Fear, and Disgust work together to navigate life’s challenges. From childhood adventures to the turbulence of growing older, this journey delves into the heart of identity, memory, and what it means to grow up. With humor, creativity, and profound emotional depth, it celebrates the messy beauty of human experience—reminding us that every feeling, even the difficult ones, shapes who we are."
+
+  "Insidious":
+    template: { name: Collection, collection: 228446, order: release }
+    url_poster: "https://img.mediux.io/assets/original/31b2daaa-167c-4412-a2f5-a38855094973.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/7SEDo1e0QlNheqnskP0fXwmooDW.jpg"
+    summary: "Beyond the realm of the living lies a place where forgotten souls and hungry spirits wait in the dark. Every door opened to the Further invites something back, binding families across generations to a nightmare they cannot escape. From the first whisper in a child's room to the deepest corners of a tortured mind, the dead refuse to stay buried, and the only way forward is to face the shadows that have been waiting all along."
+
+  "It":
+    template: { name: Collection, collection: 477962, order: release }
+    url_poster: "https://img.mediux.io/assets/original/2b902f6b-1723-4939-a9f4-dadffbcf8d1b.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/5tvPVxhkFwcL9gnS7RXai3PL6dc.jpg"
+    summary: "In the small town of Derry, a group of childhood friends confronts a terrifying, shape-shifting entity that feeds on fear. Years later, they must reunite to face the darkness once more, as the haunting presence tests their courage, friendship, and the strength to overcome their deepest fears."
+
+  "Jack Reacher":
+    template: { name: Collection, collection: 403374, order: release }
+    url_poster: "https://img.mediux.io/assets/original/c34465ac-5501-4c7e-b486-a3adc2b36176.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/vViRXFnSyGJ2fzMbcc5sqTKswcd.jpg"
+    summary: "In a world of hidden agendas and relentless intrigue, a solitary drifter with a fierce sense of justice roams the shadows, dismantling dangerous conspiracies and confronting formidable foes. His unyielding determination and razor-sharp instincts transform every encounter into a high-stakes battle, where truth is unearthed and justice is met head-on."
+
+  "James Bond":
+    template: { name: Collection, collection: 645, order: release }
+    url_poster: "https://img.mediux.io/assets/original/ae69f8ed-3102-4846-894c-c490cf860b99.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/peKR7ulbgkWVOU6kFkG3EUDJOSM.jpg"
+    summary: "Agent 007 navigates a world of espionage, danger, and high-stakes missions with charm, skill, and cutting-edge gadgets. From exotic locations to deadly adversaries, his relentless pursuit of justice and loyalty tests his wit, courage, and resolve in a timeless battle against global threats."
+
+  "Jeepers Creepers":
+    template: { name: Collection, collection: 94899, movies: 717728, order: release }
+    url_poster: "https://theposterdb.com/api/assets/44581"
+    url_background: "https://image.tmdb.org/t/p/original/4ndFUfbAHzeb6OcTbfDm2nme94A.jpg"
+    summary: "Every twenty-three years, an ancient winged creature known as the Creeper awakens to feed, hunting the unsuspecting with terrifying precision. From lonely highways to small towns, its reign of terror leaves a trail of fear and death in its wake. As new victims uncover the truth about its dark origins, they must confront an evil that cannot be reasoned with and may never die."
+
+  "John Wick":
+    template: { name: Collection, collection: 404609, order: release }
+    url_poster: "https://img.mediux.io/assets/original/11363094-d4f6-46f0-ac5b-b0fc484f1e4b.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/fSwYa5q2xRkBoOOjueLpkLf3N1m.jpg"
+    summary: "A legendary assassin is pulled back into a deadly underworld he tried to leave behind. Fueled by vengeance and unyielding determination, he faces relentless enemies and impossible odds, turning every fight into a masterclass of precision, survival, and retribution."
+
+  "Joker":
+    template: { name: Collection, collection: 987044, order: release }
+    url_poster: "https://img.mediux.io/assets/original/eb88d17d-4c2f-4521-8da4-bfc502c6c722.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/2VTsu0poIvNrsCuyDIuRYBxBLv6.jpg"
+    summary: "A lonely man dissolves into the cracks of a city that never saw him, until the weight of a thousand cruelties finally breaks through. From the grime of Gotham's streets to the echoing halls of Arkham, every laugh hides a wound and every smile is a mask. When a kindred spirit finds him in the dark, their shared delusion sparks something beautiful and terrifying, proving that even the most broken souls can find connection, even if it burns the world down around them."
+
+  "Jumanji":
+    template: { name: Collection, collection: 495527, order: release }
+    url_poster: "https://img.mediux.io/assets/original/471192f5-8084-415d-9ea0-b6b0c94b3712.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/9PCsWrw1GvrZkrd1GCxRqscgZu0.jpg"
+    summary: "A mysterious game transports players into wild, unpredictable worlds where courage, teamwork, and quick thinking are the keys to survival. Facing jungle dangers and unexpected challenges, each adventure reveals the power of friendship and the thrill of the unknown."
+
+  "Jump Street":
+    template: { name: Collection, collection: 212562, order: release }
+    url_poster: "https://img.mediux.io/assets/original/29860367-24a2-442d-8847-15f4ab12ce9b.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/ho5mvyMag8NXIhkaG0kKKgEBO9x.jpg"
+    summary: "Two misfit cops get a second shot at the glory they never had, trading badges for backpacks in a high-stakes game of undercover chaos. From the halls of high school to the frat houses of college, every assignment turns into a collision of youthful reinvention and grown-up consequences. Through fistfights, bad decisions, and the bonds that form in the unlikeliest of partnerships, the line between playing a role and becoming someone new blurs with hilarious and explosive results."
+
+  "Jurassic Park":
+    template: { name: Collection, collection: 328, order: release }
+    url_poster: "https://img.mediux.io/assets/original/3fddb02e-4e45-4f8c-8021-b43109b1e44d.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/uJIVT9HaHE3wrin0WSb4NBCGwO7.jpg"
+    summary: "When science brings dinosaurs back to life, the wonder of discovery quickly turns to chaos as nature's most fearsome creatures break free. Amidst breathtaking landscapes and escalating danger, humans must confront the consequences of playing with power they cannot control."
+
+  "Kick-Ass":
+    template: { name: Collection, collection: 179892, order: release }
+    url_poster: "https://img.mediux.io/assets/original/af2ef8e3-9faf-44d5-8863-2a89f6d72802.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/fYMsCXEMguNlSORJIHydfBgOnty.jpg"
+    summary: "A teenage boy with no powers decides to become a superhero, inspiring a wave of costumed vigilantes and attracting dangerous enemies. With brutal action and dark humor, this story explores what happens when ordinary people take justice into their own hands."
+
+  "Kingsman":
+    template: { name: Collection, collection: 391860, order: release }
+    url_poster: "https://img.mediux.io/assets/original/c71799bc-cf7a-4d41-a473-3a492d600cdd.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/esDXPeq4eBLI5uIWH9QiyHkCUBB.jpg"
+    summary: "A covert spy organization recruits unlikely heroes to face global threats with style, high-tech weaponry, and brutal precision. From modern-day chaos to the origins of espionage itself, loyalty and legacy collide in a sharply tailored world of danger and wit."
+
+  "Knives Out":
+    template: { name: Collection, collection: 722971, order: release }
+    url_poster: "https://img.mediux.io/assets/original/4549f0c5-b720-4f1f-8c50-da18b6360ca0.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/G7qYINSq5xyDd0I0zn3DpAssA0.jpg"
+    summary: "Master detective Benoit Blanc unravels layers of deception as seemingly straightforward cases spiral into clever games of misdirection. From wealthy estates to sun soaked retreats and shadowy gatherings, every investigation exposes greed, secrets, and carefully crafted lies. With sharp wit and mounting tension, truth emerges piece by piece, proving that no one is ever as innocent as they appear."
+
+  "Kung Fu Panda":
+    template: { name: Collection, collection: 77816, order: release }
+    url_poster: "https://img.mediux.io/assets/original/b168b29c-8d21-4f9a-bcb1-62950190fc1d.png"
+    url_background: "https://image.tmdb.org/t/p/original/uDosHOFFWtF5YteBRygHALFqLw2.jpg"
+    summary: "Join Po on a spirited journey where self-doubt transforms into undeniable courage. With dazzling martial arts and moments of heartfelt humor, his adventures blend thrilling action with tender lessons about friendship and the strength found within. Wise mentors and loyal companions add depth to every challenge, reminding us that embracing who we truly are can turn any obstacle into an opportunity for greatness."
+
+  "Lake Placid":
+    template: { name: Collection, collection: 97768, order: release }
+    url_poster: "https://theposterdb.com/api/assets/74017"
+    url_background: "https://image.tmdb.org/t/p/original/fKijuk5TTzTxFitleJ9Molzzti1.jpg"
+    summary: "Beneath the tranquil surface of Maine's Black Lake, an ancient and insatiable hunger lurks within the murky depths. Unsuspecting locals and outmatched authorities find themselves hunted by massive, prehistoric predators that turn the scenic wilderness into a gruesome feeding ground. As the body count rises and the scale of the infestation grows, survival depends on outsmarting nature's most perfect killing machines before the water runs red."
+
+  "Lethal Weapon":
+    template: { name: Collection, collection: 945, order: release }
+    url_poster: "https://img.mediux.io/assets/original/7faf89b7-9b2f-48b8-b467-e23c46df979f.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/jSslTHuJS86fp4SVJKP9oBhE4s6.jpg"
+    summary: "A volatile detective and his level-headed partner form an unlikely bond as they take on L.A.'s most dangerous criminals. From explosive shootouts to personal struggles, their partnership is tested through high-stakes cases, growing trust, and sharp banter that turns chaos into camaraderie."
+
+  "Lilo & Stitch":
+    template: { name: Collection, collection: 1504372, order: release }
+    summary: "A lonely girl and a chaotic alien creature form an unexpected connection that transforms their lives in extraordinary ways. Set against the backdrop of Hawaii, their journey is filled with humor, heart, and the reminder that family means no one gets left behind."
+
+  "Lilo & Stitch (Animation)":
+    template: { name: Collection, collection: 97461, order: release }
+    url_poster: "https://img.mediux.io/assets/original/f5a7e1d4-86ba-4ff6-8113-fb21e976155f.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/fmQpyiY2g2muOOLXQ0S0mTPij8I.jpg"
+    sort_title: "Lilo & Stitch"
+    summary: "On the islands of Hawaii, a spirited girl and a mischievous alien experiment form an unbreakable bond that defies expectations. As new threats emerge and their ohana grows, they face chaos, adventure, and heartfelt moments that celebrate family, friendship, and the power of belonging."
+
+  "M3GAN":
+    template: { name: Collection, collection: 1071588, order: release }
+    url_poster: "https://img.mediux.io/assets/original/9e7ca7a5-bd54-4785-98ab-ed50415f6866.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/7QTyZBjTxkMEIgfXvC18hqRF1Qb.jpg"
+    summary: "When cutting-edge technology meets emotional vulnerability, a lifelike AI companion designed for protection begins to evolve beyond control. As innovation spirals into obsession, the line between guardian and threat blurs in a chilling exploration of dependence, identity, and the cost of playing god."
+
+  "Mad Max":
+    template: { name: Collection, collection: 8945, order: release }
+    url_poster: "https://img.mediux.io/assets/original/8a4f955f-c039-4de4-9865-914837ad026d.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/fhv3dWOuzeW9eXOSlr8MCHwo24t.jpg"
+    summary: "In a brutal, lawless wasteland where survival is the only rule, lone warriors and desperate survivors fight for dominance, freedom, and redemption. From the open road to the heart of savage battlegrounds, chaos reigns as warlords, rebels, and exiles clash over the last remnants of civilization. In a world where fuel, fury, and vengeance drive the strong, only the relentless endure."
+
+  "Madagascar":
+    template: { name: Collection, collection: 14740, movies: 270946, order: release }
+    url_poster: "https://img.mediux.io/assets/original/97060599-7d97-4030-940f-5db560102245.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/udknPPuYpbTnhZkm7BX6r2nbu0R.jpg"
+    summary: "In a whirlwind of adventure, a spirited group of zoo animals—led by a bold lion, a quirky zebra, a neurotic giraffe, and a sassy hippo—escape the familiar confines of New York City and find themselves in wildly unexpected lands. From the untamed beauty of Madagascar to the heart of Africa and the eccentric streets of Europe, their journey is bursting with humor, vibrant characters, and unforgettable moments. Even the charming penguins bring their own playful twist to the escapade, making every step a delightful celebration of friendship and freedom."
+
+  "Marvel Cinematic Universe":
+    template: { name: Collection, list_file: config/lists/marvel-cinematic-universe.txt, order: custom }
+    url_poster: "https://img.mediux.io/assets/original/bb0b70ae-cb09-4658-bbf3-219e2a018f4b.png"
+    url_background: "https://images.hdqwalls.com/download/marvel-cinematic-universe-jm-2560x1440.jpg"
+    summary: "A world of heroes, villains, and epic battles unfolds across a universe where extraordinary characters come together to face unimaginable threats. From Iron Man's first flight to the Avengers legendary stand against Thanos, the MCU brings beloved superheroes to life, each with their own unique powers, struggles, and stories. As these characters collide and unite, alliances are forged, destinies are altered, and the fate of the world hangs in the balance. Action, heart, and unforgettable moments shape a universe where anything is possible, and no battle is ever truly over."
+
+  "Meet the Parents":
+    template: { name: Collection, collection: 51509, order: release }
+    url_poster: "https://img.mediux.io/assets/original/db3f16d9-1932-47cb-bfe4-a4ab6f289605.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/9mNfoET5NlXDVqW2UhJAJp6DR7k.jpg"
+    summary: "Trying to win over a fiercely protective father-in-law turns every milestone into a minefield of awkward lies, polygraph stares, and disastrous good intentions. Between Greg's desperate need to belong and Jack's relentless circle of trust, two wildly different families collide over weddings, babies, and holidays. Through embarrassment, suspicion, and hard earned forgiveness, love proves it can survive even the most overbearing interrogation."
+
+  "Megamind":
+    template: { name: Collection, collection: 1239518, order: release }
+    url_poster: "https://img.mediux.io/assets/original/1f4bf16b-6495-471e-bd6c-ef92b59ef21b.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/hwZBKoyKv7VpRWdNmXipo3V4Jnu.jpg"
+    summary: "A blue genius raised to be bad discovers that winning feels empty when there is no hero left to fight. From clashes with Metro Man to facing old allies turned rivals, Metro City becomes a stage for reinvention, laughter, and unlikely courage. Through arrogance, heartbreak, and hard lessons in doing good, the smartest mind in the room learns that true power comes from protecting the people who once feared him."
+
+  "Men In Black":
+    template: { name: Collection, collection: 86055, movies: 479455, order: release }
+    url_poster: "https://img.mediux.io/assets/original/bf323064-a005-4dc6-9892-3c3cad940f44.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/xKz6YaOvmnIJQ3MYIpnaa7FBaAB.jpg"
+    summary: "Behind the sunglasses and the silence, a secret force keeps Earth safe from the chaos beyond the stars. From the streets of New York to the corridors of a global headquarters, agents in black stand between humanity and the galaxy's strangest threats. Through time travel, alien conspiracies, and the weight of a truth the world can never know, a simple suit becomes a badge of honor for those willing to protect a planet that will never remember their names."
+
+  "Middle-Earth":
+    template: { name: Collection, list_file: config/lists/middle-earth.txt, order: custom }
+    url_poster: "https://img.mediux.io/assets/original/57dddc74-adf4-47b0-9b26-814936155df6.png"
+    url_background: "https://wallpapercave.com/wp/FYIQQwM.jpg"
+    summary: "Follow Bilbo and Frodo Baggins on heroic quests to confront dragons, destroy the One Ring, and battle the forces of darkness in this timeless tale of courage, friendship, and the fight between good and evil."
+
+  "Minions":
+    template: { name: Collection, collection: 544669, order: release }
+    url_poster: "https://img.mediux.io/assets/original/e97df84c-87bb-47ff-b0f3-ebcf8ea1037a.png"
+    url_background: "https://image.tmdb.org/t/p/original/62Qe28oi9PaK3P2ljDYUDTGAyST.jpg"
+    summary: "Since the dawn of time, a tribe of tiny yellow creatures has searched the earth for a master worth serving, leaving a trail of chaos and giggles wherever they go. From ancient caves to the swinging sixties and the disco era of the seventies, their quest finally lands them with a young villain with big dreams and an even bigger nose. Through villain conventions, monster mishaps, and the occasional banana, these lovable troublemakers prove that loyalty, friendship, and a whole lot of nonsense can conquer anything, even the world's most dangerous schemes."
+
+  "Mission: Impossible":
+    template: { name: Collection, collection: 87359, order: release }
+    url_poster: "https://img.mediux.io/assets/original/b268ec04-9bd6-4d5b-a523-2a5de06ea93b.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/jgxT4sP7uJUXSdjZsOPy27RmjPe.jpg"
+    summary: "One man stands between the world and the chaos that lurks in the shadows of power. With every mask peeled back and every carefully laid plan that goes spectacularly wrong, the weight of impossible choices falls on those willing to sacrifice everything for a cause larger than themselves. Through crumbling alliances, nuclear threats, and the ghosts of a past that refuses to stay buried, the mission becomes not just an order, but a promise held together by trust, loyalty, and the refusal to let the innocent pay the price."
+
+  "Moana":
+    template: { name: Collection, collection: 1241984, order: release }
+    url_poster: "https://img.mediux.io/assets/original/9eb32891-a816-45bf-b2f1-43e04b8937cd.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/zwCCkiNXjreHFRzUovdwjdX5Ldy.jpg"
+    summary: "Set sail on a breathtaking journey across the vast ocean, where courage, discovery, and destiny collide. Moana, a fearless wayfinder chosen by the sea itself, embarks on an epic adventure to save her people and restore balance to the world. Alongside the mischievous demigod Maui and a colorful crew of unforgettable characters, she braves treacherous waters, ancient monsters, and her own self-doubt to uncover the true power within her."
+
+  "Monsters, Inc.":
+    template: { name: Collection, collection: 137696, order: release }
+    url_poster: "https://img.mediux.io/assets/original/1a21f05b-ab96-4a2d-b29d-320f365e03ab.png"
+    url_background: "https://image.tmdb.org/t/p/original/uzKkKhTWGSEdsN2rYanJTVAyTLi.jpg"
+    summary: "Step into the hilarious and heartwarming world of Monsters, Inc., where monsters generate energy by scaring children—until a little girl named Boo changes everything. Join Sulley and Mike Wazowski as they navigate friendship, laughter, and the power of love in a world where screams are replaced by joy. This collection is a delightful blend of humor, adventure, and heartfelt moments that remind us of the magic of connection."
+
+  "Mortal Kombat":
+    template: { name: Collection, collection: 931431, order: release }
+    url_poster: "https://img.mediux.io/assets/original/ea94193e-3069-40f1-908b-33ea389eef15.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/mI8xgtdaKDwnfaZ6CahOaYKdfSU.jpg"
+    summary: "Born from an ancient bloodline, a new champion rises to defend Earthrealm against the forces of Outworld. Bound by destiny and driven by a centuries-old feud between fire and ice, the battle for survival spills across realms where every fight carries the weight of annihilation. As old grudges ignite and new threats emerge, courage and sacrifice become the only weapons strong enough to stand against an empire that will stop at nothing to conquer."
+
+  "Mulan":
+    template: { name: Collection, collection: 87236, order: release }
+    url_poster: "https://img.mediux.io/assets/original/90a47a62-fe5b-4fb4-b8ad-a4ec9adff068.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/1KkIBhX5MTwVoNJzD0JMv059Ck0.jpg"
+    summary: "To protect her family and honor her name, a brave young woman disguises herself as a soldier and defies expectations on the battlefield. As new challenges arise, her strength, loyalty, and heart are tested in a journey that celebrates courage, love, and the power of staying true to oneself."
+
+  "Multi-Headed Shark Attack":
+    template: { name: Collection, collection: 494838, order: release }
+    url_poster: "https://img.mediux.io/assets/original/ce8d9f54-9ab2-402e-9d01-8633d196ae24.png"
+    url_background: "https://image.tmdb.org/t/p/original/yMNFAlTCMyU766Qrzo0fvyvw0V6.jpg"
+    summary: "Beneath calm waters, hunger grows more heads and more teeth, turning vacations and voyages into desperate fights for survival. From a flooded atoll to a crippled cruise ship and the sunny beaches of Puerto Rico, stranded travelers face a mutated predator that hunts in open ocean and shallow surf alike. With only wreckage and willpower for weapons, every breath becomes a test of courage against jaws that never stop coming."
+
+  "My Spy":
+    template: { name: Collection, collection: 1090373, order: release }
+    url_poster: "https://img.mediux.io/assets/original/6bfbeb22-df72-4bf8-b1e0-69954f7587c4.png"
+    url_background: "https://image.tmdb.org/t/p/original/kfB7C0UaHyNpD9FX7PTGP99DFq3.jpg"
+    summary: "A hardened spy meets his match in a nine-year-old with more cleverness than he has training. What starts as a routine surveillance job turns into an unlikely partnership built on blackmail, dance lessons, and the kind of trust that takes down bad guys and builds something neither of them expected. From the streets of Chicago to the ancient ruins of Rome, the toughest operative in the CIA learns that the most dangerous mission of all is becoming part of a family."
+
+  "Naked Gun":
+    template: { name: Collection, collection: 37139, movies: 1035259, order: release }
+    url_poster: "https://theposterdb.com/api/assets/639669"
+    url_background: "https://image.tmdb.org/t/p/original/ayVqHkNAGbtvZszD4sgQRvc3fvV.jpg"
+    summary: "Clumsy yet determined detective Frank Drebin stumbles his way through outrageous cases filled with absurd mishaps, over-the-top villains, and nonstop gags. From political scandals to criminal conspiracies, his chaotic brand of crime fighting guarantees mayhem, laughter, and plenty of unforgettable blunders."
+
+  "National Treasure":
+    template: { name: Collection, collection: 52984, order: release }
+    url_poster: "https://img.mediux.io/assets/original/580a6e68-3a45-4cbc-b549-bbe9d5109cce.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/a0GLVfaDSf5GNZKK5H4FgGCD2VW.jpg"
+    summary: "Beneath the monuments and symbols of a nation lies a history written in secrets, waiting for those brave enough to follow the clues. From the ink of the Declaration of Independence to the hidden chambers of Mount Rushmore, a historian with a family legacy of adventure turns every landmark into a piece of a puzzle spanning centuries. Through daring heists and impossible escapes, the hunt for lost treasure becomes a race against those who would rather destroy history than let it be shared with the world."
+
+  "Night at the Museum":
+    template: { name: Collection, collection: 85943, order: release }
+    url_poster: "https://img.mediux.io/assets/original/73ecafae-94b9-42dd-abd9-02bbb1751943.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/3mvDUFgd6t52P2G2JKYuINwMxcd.jpg"
+    summary: "When night falls, history comes alive in ways both chaotic and heartfelt. An ordinary night watchman is drawn into extraordinary events as legendary figures awaken, friendships form across centuries, and museums become stages for adventure. As the journey expands from local halls to world-famous landmarks and ancient secrets, courage, loyalty, and letting go define the struggle to protect the magic that brings the past to life."
+
+  "Nobody":
+    template: { name: Collection, collection: 1129084, order: release }
+    url_poster: "https://img.mediux.io/assets/original/47365e7f-042c-445e-9e12-1df4e1ece310.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/AcUE9Fw00FgTh69VLncBh5UKqsX.jpg"
+    summary: "An unassuming man living a quiet life hides a violent past that refuses to stay buried. When circumstances force him back into a world of brutality, his skills and instincts resurface, setting off a chain of explosive confrontations that test his limits and redefine who he really is."
+
+  "Now You See Me":
+    template: { name: Collection, collection: 382685, order: release }
+    url_poster: "https://img.mediux.io/assets/original/d7734187-40f1-47a5-915c-0c0fd069ff0a.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/uCPudzd2npoDl0gA5HvEDbwYQHV.jpg"
+    summary: "A group of elite illusionists known as the Four Horsemen use breathtaking magic and elaborate misdirection to pull off impossible feats in front of the world. As their performances blur the line between spectacle and crime, a deeper game unfolds involving secret societies, shifting loyalties, and hidden agendas. With every reveal, the pursuit of truth becomes part of the illusion, where nothing is ever quite what it seems."
+
+  "Of The Dead":
+    template: { name: Collection, list_file: config/lists/of-the-dead.txt, order: custom }
+    url_poster: "https://img.mediux.io/assets/original/6b2e60f9-b829-4440-826c-539203025964.png"
+    url_background: "https://image.tmdb.org/t/p/original/xacnP6WJBhs5vptIcYE8RCDVKIo.jpg"
+    summary: "The dead rise and the world falls, leaving the living to pick through the ruins of everything they once knew. From a lonely farmhouse under siege to a shopping mall turned fortress, from a military bunker to a penthouse city of the privileged, each desperate struggle reveals the same truth: the real horror is not the shambling corpses at the door, but what people become when civilization crumbles and survival is the only law left."
+
+  "One Mile":
+    template: { name: Collection, collection: 1327693, order: release }
+    url_poster: "https://img.mediux.io/assets/original/df6a1b7a-3fff-4cbe-a4cb-1da9cc741196.png"
+    url_background: "https://image.tmdb.org/t/p/original/wTB9a6EwJdsAh0e8ReaTGaOYVi.jpg"
+    summary: "A father's desperate fight to save his daughter turns a remote island into a brutal battleground. When a violent, secretive community targets his family, an ex-special forces operative must unleash every skill he has to survive the endless hunt. Through savage encounters and harrowing choices, the line between protector and predator dissolves, revealing just how far a parent will go when there is nowhere left to run."
+
+  "Pacific Rim":
+    template: { name: Collection, collection: 363369, order: release }
+    url_poster: "https://img.mediux.io/assets/original/2ae15b00-fbaf-486c-935a-c02a5a2b51e1.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/ru6U9hALGTLGcd3LEE0gd7tgpcd.jpg"
+    summary: "Humanity unites to face colossal threats rising from the depths, answering destruction with towering machines and unbreakable resolve. From desperate first battles to a new generation taking up the fight, pilots forge bonds that power these giants and push past fear. Sacrifice, legacy, and global cooperation stand at the heart of a war where survival depends on standing together."
+
+  "Paddington":
+    template: { name: Collection, collection: 488924, order: release }
+    url_poster: "https://img.mediux.io/assets/original/1221b49c-106e-4fe0-a6b6-f4d22d513548.png"
+    url_background: "https://image.tmdb.org/t/p/original/yef85T1JEJJkqUQ55d88MypRK90.jpg"
+    summary: "A small bear with a big heart and an even bigger appetite for marmalade travels from the jungles of Peru to the busy streets of London in search of a home. From accidental chaos in a proper English household to a prison transformed by kindness and a journey back to the rainforest roots, every adventure proves that a little politeness and a lot of love can change even the grumpiest of souls. Through crumpets, calamities, and the unshakable warmth of belonging, Paddington reminds everyone that when you treat others with kindness, the world becomes a brighter place."
+
+  "Pet Sematary":
+    template: { name: Collection, collection: 10789, order: release }
+    url_poster: "https://img.mediux.io/assets/original/6846b5f6-6667-4b15-b499-834339779ada.png"
+    url_background: "https://image.tmdb.org/t/p/original/ZkSBmKmi7aZVBmuHEXdPhj6Ylt.jpg"
+    summary: "Deep in the woods, beyond the deadfall, lies a burial ground with a dark and ancient power—one that doesn't let the dead rest. When grief-stricken families turn to the Pet Sematary in desperation, they soon learn that sometimes, dead is better. As unnatural resurrections unleash unspeakable horrors, the line between life and death is shattered, leading to chilling consequences that cannot be undone."
+
+  "Pet Sematary (Reboot)":
+    template: { name: Collection, collection: 830781, order: release }
+    url_poster: "https://img.mediux.io/assets/original/d65d22b6-cb06-4548-af1c-68bc6e7a6ab4.png"
+    url_background: "https://image.tmdb.org/t/p/original/5wgLUOe7tiskeLt1l4TpS5Cew9U.jpg"
+    sort_title: "Pet Sematary"
+    summary: "Some secrets are meant to stay buried. In this chilling reimagining of Stephen King's classic tale, a family's tragic loss leads them to an ancient burial ground with the power to bring back the dead—but not without consequence. As unnatural forces take hold and sinister horrors rise from the grave, they soon discover that tampering with death comes at a terrifying cost."
+
+  "Peter Rabbit":
+    template: { name: Collection, collection: 595693, order: release }
+    url_poster: "https://img.mediux.io/assets/original/f61a8201-0a36-44af-a8f4-da650ae84e91.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/gwKcnZiRcdYPqJpxUSrIUanfm3Z.jpg"
+    summary: "Mischief and charm fill the countryside as a clever rabbit and his friends balance playful rebellion with the bonds of family. What begins as garden chaos grows into a journey of self-discovery, responsibility, and belonging beyond familiar fields. Humor, heart, and colorful adventure highlight the struggle between independence and knowing where one truly belongs."
+
+  "Pirates of the Caribbean":
+    template: { name: Collection, collection: 295, order: release }
+    url_poster: "https://img.mediux.io/assets/original/dee7cbf4-ed2b-4f03-8739-8994fc0a16cc.jpg"
+    url_background: "https://img.mediux.io/assets/original/bbb095d1-a392-47e3-bc16-a60223909ec6.jpg"
+    summary: "Set sail with the Pirates of the Caribbean collection, a swashbuckling adventure filled with daring escapades, supernatural mysteries, and unforgettable characters. Follow the charismatic Captain Jack Sparrow as he navigates treacherous waters, outsmarts cunning foes, and seeks legendary treasures. With its thrilling action, witty humor, and epic storytelling, this collection is a high-seas journey of freedom, courage, and the enduring allure of the pirate's life."
+
+  "Planet of the Apes":
+    template: { name: Collection, collection: 173710, order: release }
+    url_poster: "https://img.mediux.io/assets/original/44d410ef-af3a-44ed-8de8-21e4dfecdd21.png"
+    url_background: "https://image.tmdb.org/t/p/original/fW0Y4fE7FPqRnrCPa6VxYFePjGN.jpg"
+    summary: "A spark of intelligence ignites a revolution that will reshape the world. From the moment a single ape questions his place in the order of things, the chains of captivity begin to break across generations of conflict and sacrifice. Through the rise of a leader, the fall of humanity, and the birth of a new civilization, the question of who deserves dominion over the earth is written not in bloodlines, but in the capacity for compassion, courage, and the will to build something greater than what came before."
+
+  "Pulse":
+    template: { name: Collection, collection: 124188, order: release }
+    url_poster: "https://img.mediux.io/assets/original/b475d146-d045-4780-9257-547e9ebb6af8.png"
+    url_background: "https://image.tmdb.org/t/p/original/54ZHuruIzDvqMPCNvBFXDxQEy5G.jpg"
+    summary: "An eerie curse spreads through modern technology, blurring the boundary between the living and a haunted digital afterlife. As loneliness, fear, and unseen forces seep through screens and signals, humanity faces an overwhelming sense of isolation that grows darker with every connection made. Bleak atmosphere, psychological dread, and apocalyptic tension combine to explore how the search for connection can open doors best left closed."
+
+  "Puss in Boots":
+    template: { name: Collection, collection: 94602, order: release }
+    url_poster: "https://img.mediux.io/assets/original/34f40ee3-613d-43c4-96a1-3ee6960e641a.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/fMAXv23POTzuSkqAuyjwaHrEHdp.jpg"
+    summary: "Join the swashbuckling feline hero, Puss in Boots, in a series of daring adventures filled with humor, heart, and legendary quests. From high-stakes heists to battles with formidable foes, Puss proves that even the smallest hero can leave the biggest paw print. With its mix of action, charm, and heartfelt moments, this collection is a celebration of bravery, redemption, and the enduring spirit of adventure."
+
+  "Ready or Not":
+    template: { name: Collection, collection: 1267164, order: release }
+    url_poster: "https://img.mediux.io/assets/original/14787a34-a66a-47e3-8768-c10a8f2dce2a.png"
+    url_background: "https://image.tmdb.org/t/p/original/mpbJGCN9l5Nw6KEi9rKiKC4c6Hd.jpg"
+    summary: "In the shadow of a wealthy family's twisted wedding tradition, a newlywed's night of terror becomes a relentless fight for survival against a clan bound by a blood oath. As the hunt escalates and the family's dark legacy unravels, the line between predator and prey blurs, with greed, desperation, and the will to live driving every brutal encounter. Survival becomes the only currency as the stakes rise, turning a celebration into a never-ending nightmare of betrayal and bloodshed."
+
+  "Resident Evil":
+    template: { name: Collection, collection: 17255, movies: 460458, order: release }
+    url_poster: "https://theposterdb.com/api/assets/387583"
+    url_background: "https://image.tmdb.org/t/p/original/5VgZ6Vggk0NnA62GK1UFlnAtyu2.jpg"
+    summary: "Dive into the heart-pounding world of the Resident Evil collection, a gripping saga of survival, horror, and action set against the backdrop of a world overrun by bioengineered nightmares. Follow iconic characters like Alice and Claire Redfield as they battle the sinister Umbrella Corporation, hordes of the undead, and terrifying mutations. From the high-stakes thrills of the original series to the gritty reboot in Resident Evil: Welcome to Raccoon City, this collection delivers chilling suspense, explosive action, and a relentless fight for humanity's survival."
+
+  "Rio":
+    template: { name: Collection, collection: 229932, order: release }
+    url_poster: "https://img.mediux.io/assets/original/5bbbb95e-6817-43d3-b8bb-83557dd25cba.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/ndCkoXtdQErEb7RAfq0Y93xZzoG.jpg"
+    summary: "In a vibrant world where music and color reign, a spirited blue macaw takes flight through the lively streets of Rio de Janeiro and into the lush wilds of the Amazon. His journey is filled with high-flying adventures, catchy rhythms, and heartwarming moments that celebrate friendship, family, and the joy of embracing one's true self."
+
+  "RoboCop":
+    template: { name: Collection, collection: 5547, order: release }
+    url_poster: "https://theposterdb.com/api/assets/166876"
+    url_background: "https://image.tmdb.org/t/p/original/9HGtm8Cn6Favg7C35tLSPwSalQm.jpg"
+    summary: "In a crime-ravaged Detroit, the line between justice and corporate control is tested through a fallen officer rebuilt as a symbol of law and order. As technology advances and power struggles intensify, humanity clashes with programming, profit motives, and public image. Violence, satire, and ethical conflict expose what is lost and what remains when a man becomes a machine in the name of progress."
+
+  "Rush Hour":
+    template: { name: Collection, collection: 90863, order: release }
+    url_poster: "https://theposterdb.com/api/assets/13266"
+    url_background: "https://image.tmdb.org/t/p/original/uoDt3eCCKpcxSQVWjPTgN8T0gjm.jpg"
+    summary: "Two cops from different worlds collide in a storm of wisecracks and flying fists, proving that the strangest partnerships get the job done. From the docks of Hong Kong to the streets of Paris and back again, a by-the-book detective and a loudmouthed loose cannon trade insults and saves across three continents. Through kidnapped diplomats, stolen artifacts, and triads that never learn their lesson, the greatest discovery is not the criminal they keep chasing, but the friendship they never saw coming."
+
+  "Saints and Soldiers":
+    template: { name: Collection, collection: 306063, order: release }
+    url_poster: "https://img.mediux.io/assets/original/431c720e-d3d4-48b3-a5dd-32921b9021f9.png"
+    url_background: "https://image.tmdb.org/t/p/original/uAv2zvBtIGujt9jGELeHKEaNjRi.jpg"
+    summary: "In the frozen forests and shattered villages of World War II Europe, small bands of American soldiers fight to survive deep behind enemy lines. From the horrors of Malmedy to perilous drops over France and brutal tank battles in Germany, faith is tested amid impossible choices between vengeance and mercy. Through frostbite, fear, and unlikely bonds with the enemy, courage and brotherhood become the only shelter when hope itself feels outnumbered."
+
+  "Saw":
+    template: { name: Collection, collection: 656, order: release }
+    url_poster: "https://img.mediux.io/assets/original/40da8074-e8a0-4b5a-ba7a-61652a949779.jpg"
+    url_background: "https://img.mediux.io/assets/original/d76a8cab-1cf7-4e6f-b75c-885481174006.jpg"
+    summary: "A dying man's twisted philosophy spreads like a plague, trapping the guilty and the desperate in games where the only rule is survival. Behind every door waits a choice that cuts to the core of what it means to value a life. As the legacy of the games grows across decades and new players take up the mantle, the trap is never just metal and blades, but the truth that some people only change when the clock is ticking down."
+
+  "Scary Movie":
+    template: { name: Collection, collection: 4246, order: release }
+    url_poster: "https://img.mediux.io/assets/original/ca93c469-1ca5-47f9-8708-8e7b0604a7b0.png"
+    url_background: "https://image.tmdb.org/t/p/original/rpzbedRGnWd5YzZZmgG6H076AzJ.jpg"
+    summary: "No genre is safe, no celebrity is sacred, and no audience is ready for what comes next. From the moment a masked killer picks up the phone, every horror cliche gets turned inside out in a storm of ridiculous gags, absurd costumes, and jokes that land harder than any knife ever could. As the years roll on and the targets change, the mission stays the same: make you laugh so hard you forget to be scared, then remind you there is always another sequel waiting to be destroyed."
+
+  "Scream":
+    template: { name: Collection, collection: 2602, order: release }
+    url_poster: "https://img.mediux.io/assets/original/73d8653e-1377-47b7-9bed-534f16ef254c.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/wEgBj2fxZsltc6IeHlA9JLyn6pE.jpg"
+    summary: "A phone rings in the dark, and the game begins again. Across decades, a mask stays the same but the faces behind it keep changing, each new killer rewriting the rules of horror with a blade in one hand and a film degree in the other. Through survivors who refuse to stay dead and legacy that refuses to be forgotten, every scream carries the weight of loss, the sting of betrayal, and the fight to tell your own story before someone writes a bloody ending for you."
+
+  "Sherlock Holmes":
+    template: { name: Collection, collection: 102322, order: release }
+    url_poster: "https://img.mediux.io/assets/original/54820d37-0afe-476b-a888-31794f32a9de.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/aeLom584FZdu6253WMaYEUCrTdu.jpg"
+    summary: "The world's most famous detective and his loyal companion, Dr. John Watson, unravel mysteries that challenge the limits of logic and reason. With sharp wit, unparalleled intellect, and a knack for solving the unsolvable, Sherlock Holmes confronts criminals, conspiracies, and dark secrets in every corner of Victorian London. Each case is a thrilling journey into the depths of human nature, where every clue and every deduction brings them closer to the truth, no matter how elusive it may be."
+
+  "Shrek":
+    template: { name: Collection, collection: 2150, order: release }
+    url_poster: "https://img.mediux.io/assets/original/d7890710-7a1e-4895-abaf-411a776641eb.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/5xOppSzrduXPxFicOQbzD0m9mvP.jpg"
+    summary: "Step into the swampy, hilarious, and heartwarming world of the Shrek collection, where fairy tales get a delightfully twisted makeover. Follow Shrek, the lovable ogre, as he embarks on unforgettable adventures with his loyal sidekick Donkey, the fierce Princess Fiona, and a host of quirky characters. Packed with laugh-out-loud humor, clever satire, and heartfelt moments, this collection is a celebration of self-acceptance, love, and the beauty of being different. From ogre-sized laughs to touching life lessons, Shrek proves that true happiness comes from embracing who you are."
+
+  "Sicario":
+    template: { name: Collection, collection: 496796, order: release }
+    url_poster: "https://img.mediux.io/assets/original/40b74491-670c-4ea2-947e-5ab2788dd4b1.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/moZq1nt3Go7Kkz5t1gu2Wmo1jU7.jpg"
+    summary: "A grim descent into the hidden war along the US Mexico border, where law enforcement, covert operatives, and political agendas collide in moral gray zones. Tension builds through brutal operations, shifting loyalties, and the cost of fighting unseen enemies. Power, vengeance, and the erosion of boundaries shape a relentless portrait of justice pursued at any price."
+
+  "Silent Hill":
+    template: { name: Collection, collection: 64748, order: release }
+    url_poster: "https://img.mediux.io/assets/original/e4b08176-24da-44b6-a6e5-2b9f79662223.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/jWF319ozJUsXY6x8y4XghLoX8cD.jpg"
+    summary: "A cursed town shrouded in fog draws the lost and the desperate into a nightmare shaped by guilt, faith, and buried trauma. As shifting realities reveal monsters born from inner torment, the search for loved ones becomes a confrontation with personal sins and dark cult influence. Horror, symbolism, and psychological dread intertwine as Silent Hill exposes the price of unresolved pain."
+
+  "Sinister":
+    template: { name: Collection, collection: 357173, order: release }
+    url_poster: "https://img.mediux.io/assets/original/f11ec576-b625-4ee2-b79c-307effbecc61.png"
+    url_background: "https://image.tmdb.org/t/p/original/4JASyGk5suaz4xwMp6irzg334k6.jpg"
+    summary: "A box of old film reels holds the key to a darkness that feeds on the innocent. For those who watch, curiosity becomes a curse, pulling them deeper into the snuff films of an ancient entity that hunts through the eyes of children. Across two homes where unspeakable things have happened, the past refuses to stay buried, and every projector flickers to life with the promise that once you invite the shadows in, they never leave."
+
+  "Sisu":
+    template: { name: Collection, collection: 1262937, order: release }
+    url_poster: "https://img.mediux.io/assets/original/2cbb5031-d5ed-4dce-a11e-c74674071096.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/eKivcdAvXsWaXHoKQTzjeptsdCJ.jpg"
+    summary: "In the brutal final days of World War II, a solitary survivor with unbreakable resolve crosses paths with merciless enemies who underestimate what it means to take everything from a man who has nothing left to lose. What begins as a fight for survival becomes a relentless pursuit of vengeance, where endurance, grit, and an iron will turn the road itself into a battlefield."
+
+  "Smile":
+    template: { name: Collection, collection: 1100788, order: release }
+    url_poster: "https://img.mediux.io/assets/original/6d237556-1e86-47aa-b5b1-8f28c83d26c2.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/fKhwWPMFuUbbMBD7mgZMbHKa6aw.jpg"
+    summary: "In a world where a simple grin hides unspeakable terror, an unyielding force twists everyday life into a waking nightmare. A traumatic event unleashes unsettling visions and bone-chilling encounters, forcing those affected to face a sinister presence that transforms smiles into symbols of dread. With relentless tension and unexpected twists, every smile becomes a haunting reminder that fear may be closer than it appears."
+
+  "Sonic the Hedgehog":
+    template: { name: Collection, collection: 720879, order: release }
+    url_poster: "https://img.mediux.io/assets/original/f81047dd-8280-4b12-8d07-4f81c31c2f0c.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/l5CIAdxVhhaUD3DaS4lP4AR2so9.jpg"
+    summary: "In a world where speed is everything, Sonic the Hedgehog races against time to protect his friends and defeat the evil genius, Dr. Robotnik. With his super-speed, quick wit, and unwavering determination, Sonic embarks on thrilling adventures across vibrant landscapes, from lush green hills to futuristic cities. Alongside his loyal allies, he faces dangerous foes, discovers hidden secrets, and proves that true heroism comes from the heart. Whether he's collecting golden rings or outpacing his enemies, Sonic's quest for justice is a high-speed adventure filled with excitement, humor, and heart-pounding action."
+
+  "Space Jam":
+    template: { name: Collection, collection: 722961, order: release }
+    url_poster: "https://img.mediux.io/assets/original/9523a1e8-961c-481b-8b1c-950e8ea26b0f.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/gCOjz39o8xdgzHM6yiSuXtnylbG.jpg"
+    summary: "A high-energy mix of live action and animation where basketball becomes the battleground for pride, freedom, and family. From a superstar pulled into a cartoon world to a new generation facing digital control and identity, familiar Looney Tunes chaos fuels epic games against overwhelming odds. Humor, spectacle, and heart collide as teamwork, self-belief, and the joy of play shape victories both on and off the court."
+
+  "Spider-Man":
+    template: { name: Collection, collection: 556, order: release }
+    url_poster: "https://img.mediux.io/assets/original/b12155bf-aa6f-4f29-9350-739e01a7feac.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/4Kk8CNTh9NcUhKvh422w7WOrRqF.jpg"
+    summary: "In the heart of New York City, a gifted teen learns that extraordinary abilities come with a heavy burden. Amid high-flying action and personal challenges, he discovers that courage and responsibility go hand in hand as he protects those in need."
+
+  "Spider-Man: Spider-Verse":
+    template: { name: Collection, collection: 573436, order: release }
+    url_poster: "https://img.mediux.io/assets/original/39a07b87-f404-4dde-8698-ab7ae2035c90.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/xLg6LRJ6VqwJX3ZiB6mRhLYAg3I.jpg"
+    summary: "In a mind-bending adventure, diverse heroes from parallel dimensions unite under the iconic mantle of Spider-Man. Amid dazzling animation and high-stakes action, they confront a threat that spans realities, celebrating courage, identity, and the power of unity."
+
+  "Star Wars":
+    template: { name: Collection, collection: 10, movies: "330459, 348350, 1228710", order: release }
+    url_poster: "https://img.mediux.io/assets/original/4ac7ba4c-51a7-4ae9-94f9-0e876045d87f.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/iY2ujEY2m68OTTlPFTiHub9joHS.jpg"
+    summary: "A galaxy of hope and darkness stretches across time, where the fate of countless worlds rests on the choices of the brave and the fallen. From the fall of a Jedi to the rise of a rebellion, the battle between freedom and tyranny echoes through generations of heroes, scoundrels, and those caught between the light and the dark. Through the hum of a lightsaber and the quiet of the Force, every soul carries the power to shape destiny, proving that even the smallest spark can ignite a fire that will burn across the stars."
+
+  "Starship Troopers":
+    template: { name: Collection, collection: 10522, order: release }
+    url_poster: "https://theposterdb.com/api/assets/109983"
+    url_background: "https://image.tmdb.org/t/p/original/i3n3U8f33RHvjQ4AUPh16DJZr1w.jpg"
+    summary: "In a future where humanity is locked in a desperate war against terrifying, insectoid foes, soldiers face brutal battles that test the limits of courage and duty. Amid explosive combat and stark military might, the conflict reveals a biting commentary on the cost of freedom and the power of propaganda. High-octane action and provocative satire converge as heroism is redefined on the battlefield, challenging our ideas of sacrifice and valor."
+
+  "Super Troopers":
+    template: { name: Collection, collection: 449462, order: release }
+    url_poster: "https://img.mediux.io/assets/original/4ee94f38-76b5-478e-9437-13b0a9609249.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/v9N8AxyHf9crA9Iza9fF5ntPJFj.jpg"
+    summary: "A group of mischievous state troopers turn law enforcement into a playground of pranks, rivalries, and absurd authority. What starts as routine patrols escalates into larger jurisdictional chaos filled with over-the-top antics and loyalty tests. Crude humor, camaraderie, and unapologetic stupidity drive a comedy built on friendship and bending the rules for fun."
+
+  "Taken":
+    template: { name: Collection, collection: 135483, order: release }
+    url_poster: "https://img.mediux.io/assets/original/13ff9bef-03e1-42f7-9596-502f0392dea0.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/9GbKnEBfPLsoDjP2RbmYHOSlX8f.jpg"
+    summary: "When his family is torn from him by ruthless criminals, a relentless protector unleashes a singular set of skills forged through years of hard experience. What begins as a desperate rescue escalates into a personal war against those who believe they can act without consequence. Driven by love and unyielding resolve, he proves that threats against his family will always be answered."
+
+  "Tarzan (Animation)":
+    template: { name: Collection, collection: 106768, order: release }
+    url_poster: "https://img.mediux.io/assets/original/17cf7b93-6ebb-4103-9f14-4def6d2dbe26.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/sNNtardgmbifJggic9dKwvDopz9.jpg"
+    sort_title: "Tarzan"
+    summary: "Raised by apes in an untamed world, a boy grows into a man caught between two kinds of family. From the thrill of first discovering who he is to the trials of young love and the search for a place to call his own, the jungle teaches every lesson that matters. Through the call of the wild and the pull of the heart, true belonging is found not in where you come from, but in who stands beside you when the vines grow thick."
+
+  "Teenage Mutant Ninja Turtles":
+    template: { name: Collection, collection: 1582, order: release }
+    url_poster: "https://theposterdb.com/api/assets/59350"
+    url_background: "https://image.tmdb.org/t/p/original/gMorXdYQnzP8hDvFCfdoP8EkPzs.jpg"
+    summary: "Raised in the shadows of the city, four unlikely brothers emerge to protect a world that barely knows they exist. Guided by loyalty, humor, and hard fought lessons, they face ruthless enemies, dangerous experiments, and threats that test their bond as a family. Through teamwork and heart, they learn that being heroes means standing together, no matter how strange the odds."
+
+  "Teenage Mutant Ninja Turtles (Remake)":
+    template: { name: Collection, collection: 401562, order: release }
+    url_poster: "https://theposterdb.com/api/assets/139451"
+    url_background: "https://image.tmdb.org/t/p/original/tfpOdV9gvqbGJEeLGSu5X1vOLKV.jpg"
+    summary: "Hidden beneath the city, four brothers step into a world that fears what it does not understand, forced to become heroes before they are ready. As criminal empires rise and ancient rivalries resurface, their strength is tested not just in battle but in trust, identity, and loyalty to one another. Together they learn that family is their greatest weapon, and the surface world is worth fighting for."
+
+  "Terrifier":
+    template: { name: Collection, collection: 727761, order: release }
+    url_poster: "https://theposterdb.com/api/assets/535095"
+    url_background: "https://image.tmdb.org/t/p/original/zREjCmCHIHdEF6ufPoDQjhl4Wdm.jpg"
+    summary: "A silent clown with a bottomless appetite for cruelty descends on the small town of Miles County, leaving nothing but blood and nightmares in his wake. From a rundown pizzeria to a Halloween night that never ends, each encounter with Art pushes his victims beyond the limits of fear and endurance. As the carnage spreads and the boundaries between the living and the dead begin to dissolve, one thing becomes terrifyingly clear: some monsters refuse to stay buried, and they are only getting started."
+
+  "Texas Chainsaw Massacre":
+    template: { name: Collection, collection: 111751, movies: "9373, 10781", order: release }
+    url_poster: "https://theposterdb.com/api/assets/209103"
+    url_background: "https://image.tmdb.org/t/p/original/9V5kaGBAjzwHmqvmZuazY9SbZwi.jpg"
+    summary: "Deep in the heart of Texas, a legacy of terror is born when a group of unsuspecting travelers stumbles upon a family with a taste for blood. What begins as a fight for survival becomes a decades-long nightmare fueled by madness, violence, and vengeance. From the haunting origins of Leatherface to the carnage that follows in his wake, every encounter is a brutal reminder that some horrors never die—they evolve, waiting for the next scream to echo through the darkness."
+
+  "The Accountant":
+    template: { name: Collection, collection: 870339, order: release }
+    url_poster: "https://img.mediux.io/assets/original/9cd1458f-eb35-4790-951a-e43798103cf2.jpg"
+    url_background: "https://img.mediux.io/assets/original/ea5c2300-ea82-4dcf-89f6-23cb004dc9e8.jpg"
+    sort_title: "Accountant"
+    summary: "Behind the numbers lies a mind built for precision, strategy, and lethal efficiency. A brilliant forensic accountant with a dangerous past navigates a world of high-stakes financial deception, shadowy organizations, and deadly consequences. As he uncovers hidden truths, his unique skill set turns him into both a target and a force to be reckoned with."
+
+  "The Addams Family":
+    template: { name: Collection, collection: 11716, order: release }
+    url_poster: "https://img.mediux.io/assets/original/e7c68bb9-ec1d-4986-9baf-068c33e937dc.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/eMRvLKoKuFcsnVtrmgQlqdKUnAr.jpg"
+    sort_title: "Addams Family"
+    summary: "In a mansion where the electric chair is a morning ritual and every dinner feels like a séance, the Addams clan measures love in the darkest of ways. When a stranger claiming to be long-lost Uncle Fester walks through the door, the family's trust is tested by a con that preys on their desperate hope of reunion. Meanwhile, Wednesday and Pugsley wage a merciless campaign against a new baby, and a smiling nanny with a trail of dead husbands sets her sights on the family fortune. Beneath the cobwebs and gleeful menace, Gomez and Morticia's fierce devotion reveals that the strangest households are often the ones held together by the strongest love."
+
+  "The Amazing Spider-Man":
+    template: { name: Collection, collection: 125574, order: release }
+    url_poster: "https://img.mediux.io/assets/original/f63700a9-306b-4c0d-b4f5-5cbfb64c590c.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/4db7dI0OlK64CdWOtatQsNkYRQF.jpg"
+    sort_title: "Amazing Spider-Man"
+    summary: "Rising from personal loss, a determined young hero embraces his newfound powers and confronts formidable foes. Balancing raw emotion with thrilling encounters, he embarks on a journey defined by resilience, sacrifice, and an unwavering commitment to justice."
+
+  "The Bad Guys":
+    template: { name: Collection, collection: 1231053, order: release }
+    url_poster: "https://img.mediux.io/assets/original/a39648a8-911c-4e43-ba09-bbc231ed6e03.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/i3CknOVjxNEbTJnaX3ryyTeCYxn.jpg"
+    sort_title: "Bad Guys"
+    summary: "A crew of notorious animal outlaws, feared by the world for their daring heists, set out to prove they can become heroes instead of villains. As they face bigger challenges and surprising twists, the gang must discover whether redemption, friendship, and a little chaos can truly change their lives for the better."
+
+  "The Black Phone":
+    template: { name: Collection, collection: 1197140, order: release }
+    url_poster: "https://img.mediux.io/assets/original/96118662-7596-44f9-9bef-db46bff5df63.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/uGGFkrGhXYeF8JAjo0N4UWwMvuw.jpg"
+    sort_title: "Black Phone"
+    summary: "In the wake of unspeakable terror, the line between the living and the dead blurs as dark forces reach out from beyond. A kidnapped boy discovers an eerie connection to past victims, uncovering secrets that may be his only hope for survival. As fear tightens its grip, voices from the shadows whisper warnings, and the fight to escape becomes a battle against something far more sinister than just a captor."
+
+  "The Bourne":
+    template: { name: Collection, collection: 31562, order: release }
+    url_poster: "https://img.mediux.io/assets/original/e4bb7f44-9a12-47bf-81d3-a66644bc71af.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/dDDyEGgLvTSSRcp36eJcPDUErap.jpg"
+    sort_title: "Bourne"
+    summary: "A man with no memory is pulled into a shadow war of secret programs, assassins, and governments willing to erase their mistakes. As fragments of his past resurface across continents, the search for identity becomes a fight for survival against those who created him and those who fear what he now knows. Each step closer to the truth raises the stakes, forcing hard choices between freedom, responsibility, and the cost of uncovering buried sins."
+
+  "The Chronicles of Narnia":
+    template: { name: Collection, collection: 420, order: release }
+    url_poster: "https://img.mediux.io/assets/original/3ba31c69-899b-408d-beeb-3076d87d26ef.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/7e5Xn4Nxp7IbSaRZJsz7Zwqhm0X.jpg"
+    sort_title: "Chronicles of Narnia"
+    summary: "Four siblings discover a hidden world where mythical creatures, ancient prophecies, and epic battles await. Guided by courage and the noble lion Aslan, they journey through magical lands to confront darkness, restore peace, and uncover their true destinies."
+
+  "The Chronicles of Riddick":
+    template: { name: Collection, collection: 2794, order: release }
+    url_poster: "https://img.mediux.io/assets/original/cce568f6-d560-4ee1-968f-ff79823ae4c2.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/kwIk8MxT9TG0uJGsyLUyNfuqRQu.jpg"
+    sort_title: "Chronicles of Riddick"
+    summary: "A dangerous survivor with a predatory edge drifts from one hostile world to the next, hunted by empires, monsters, and his own violent past. As ancient prophecies awaken and brutal powers rise, survival becomes entangled with destiny, forcing him to confront who he is and where he comes from. In a universe ruled by darkness, only strength, instinct, and defiance keep him alive."
+
+  "The Conjuring Universe":
+    template: { name: Collection, list_file: config/lists/the-conjuring-universe.txt, order: custom }
+    url_poster: "https://theposterdb.com/api/assets/23524"
+    url_background: "https://cdn.myportfolio.com/82eae4f0-7840-46b1-a8a2-d723a66224aa/625c225a-f673-4045-93b4-fc2fac74e0ca.jpg?h=f896b4a4795323227bede723d832fed4"
+    sort_title: "Conjuring Universe"
+    summary: "Ed and Lorraine Warren, renowned paranormal investigators, delve into the darkest corners of the supernatural, confronting terrifying entities that defy explanation. Each case they tackle reveals a chilling world where demonic spirits and haunted souls threaten the living. As they seek to protect the innocent, they uncover the terrifying origins of some of the most infamous entities in history. From possessed homes to cursed artifacts, every encounter with evil becomes a battle for survival, as the Warrens face the unknown with courage and unwavering determination."
+
+  "The Dark Knight":
+    template: { name: Collection, collection: 263, order: release }
+    url_poster: "https://img.mediux.io/assets/original/2edab58d-9f7d-42bb-b405-1e9ffe1c991a.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/xfKot7lqaiW4XpL5TtDlVBA9ei9.jpg"
+    sort_title: "Dark Knight"
+    summary: "In a city overshadowed by corruption and chaos, a solitary guardian wages a relentless battle against the forces of darkness. Confronting ruthless criminals and his own inner demons, he transforms fear into a tool for justice while navigating the fine line between heroism and vigilantism."
+
+  "The Equalizer":
+    template: { name: Collection, collection: 523855, order: release }
+    url_poster: "https://img.mediux.io/assets/original/75fce238-a1f3-40a3-add1-0cb5290a89b6.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/wac5llYhh0lC24yNWljrcOe4sR9.jpg"
+    sort_title: "Equalizer"
+    summary: "A retired operative with a precise set of skills tries to bury his past, but the world keeps finding reasons to pull him back. From a hardware store in Boston to the cobblestone streets of southern Italy, every corner where he finds peace becomes the next battleground for those who cannot fight for themselves. With a watchful eye and a methodical hand, he measures what the guilty owe, proving that no matter how far you run from who you were, justice always finds a way to call you home."
+
+  "The Family Plan":
+    template: { name: Collection, collection: 1363124, order: release }
+    url_poster: "https://img.mediux.io/assets/original/8dc00c59-f827-4277-8ab9-da72b1189a55.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/1nCczfmL9rNDOBJ53w4NrSqJu6F.jpg"
+    sort_title: "Family Plan"
+    summary: "Dan Morgan's quiet life as a devoted husband and father keeps colliding with the past he worked hard to bury. When old threats resurface, his family gets swept into a whirlwind of action, unexpected revelations, and heartfelt moments that test their trust in one another. Through chaos and close calls, they discover what truly holds them together and how far they're willing to go to protect it."
+
+  "The Fast and the Furious":
+    template: { name: Collection, collection: 9485, order: release }
+    url_poster: "https://img.mediux.io/assets/original/17403228-8503-4ce5-89f6-289f53e6938c.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/z5A5W3WYJc3UVEWljSGwdjDgQ0j.jpg"
+    sort_title: "Fast and the Furious"
+    summary: "What starts on the streets of Los Angeles grows into something that defies every rule of the road. From quarter-mile bets in dark parking lots to heists that shake continents, a family bound by more than blood pushes the limits of speed, loyalty, and survival. Through every betrayal and every comeback, the line between criminal and hero fades in the rearview mirror, leaving only one truth that matters: no matter how fast you go, you never leave the ones you love behind."
+
+  "The Fox and the Hound":
+    template: { name: Collection, collection: 100970, order: release }
+    url_poster: "https://img.mediux.io/assets/original/d582530b-8efe-4df9-a371-1250ce28935f.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/fEix7vMN09DUvt7nHh9qFwN9Op9.jpg"
+    sort_title: "Fox and the Hound"
+    summary: "An unlikely friendship blooms in the quiet countryside, where a young fox and a hound puppy share adventures before the world teaches them they are supposed to be enemies. Through the joy of discovery and the sting of growing up, Tod and Copper learn that loyalty is not written in nature, but chosen in the heart. When the hunt comes calling and instinct pulls them apart, the bond they forged in the meadow becomes the one thing strong enough to challenge the oldest rules of the wild."
+
+  "The Godfather":
+    template: { name: Collection, collection: 230, order: release }
+    url_poster: "https://img.mediux.io/assets/original/903d93d1-d5e3-4dd3-abba-9224b664b3ee.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/mDMCET9Ens5ANvZAWRpluBsMAtS.jpg"
+    sort_title: "Godfather"
+    summary: "In the ruthless world of organized crime, loyalty, power, and family define the rise and fall of the Corleone dynasty. From the bloody struggles to maintain control to the heavy cost of legacy, every decision carries consequences that span generations. As honor and betrayal intertwine, the pursuit of power becomes both a duty and a curse, shaping the fate of those who dare to rule the underworld."
+
+  "The Hangover":
+    template: { name: Collection, collection: 86119, order: release }
+    url_poster: "https://img.mediux.io/assets/original/5658fec7-03c9-4c84-b48f-59e79a74ad6f.png"
+    url_background: "https://image.tmdb.org/t/p/original/9tpB49XNPEvxEkdsIkJWP0sZWtf.jpg"
+    sort_title: "Hangover"
+    summary: "A night they will never remember becomes a mess they cannot explain, dragging three friends and one groom across the wreckage of their worst decisions. From the neon chaos of Las Vegas to the dangerous streets of Bangkok and back again, every missing hour reveals a new catastrophe involving tigers, mobsters, and a baby that refuses to be ignored. Through the chaos and the hangovers that follow, the Wolfpack learns that no matter how bad things get, the friends who help you clean up the mess are the only ones worth keeping."
+
+  "The Hills Have Eyes":
+    template: { name: Collection, collection: 8918, order: release }
+    url_poster: "https://theposterdb.com/api/assets/215251"
+    url_background: "https://image.tmdb.org/t/p/original/A0LX8YBYBZtfj0gR5Pkgz87cmcb.jpg"
+    sort_title: "Hills Have Eyes"
+    summary: "In the desolate wastelands of the American desert, unsuspecting travelers become the prey of a brutal and deformed clan lurking in the hills. As isolation turns to terror, survival becomes a savage struggle against relentless horrors born of radiation and revenge. The scorching sun hides no mercy, and every shadow conceals a new nightmare waiting to strike."
+
+  "The Hunger Games":
+    template: { name: Collection, collection: 131635, movies: "695721, 1300968", order: release }
+    url_poster: "https://img.mediux.io/assets/original/2d74542d-7a66-4d01-a662-63514227f04e.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/sCv97nXYJhoLrTgGHFsMnqVDTcF.jpg"
+    sort_title: "Hunger Games"
+    summary: "A spark of defiance in a trapped girl becomes a fire that consumes an empire. From the blood-soaked arena where children fight for survival to the halls of power where tyrants tighten their grip, every tribute carries the weight of a revolution waiting to ignite. Through propaganda, sacrifice, and the unbearable cost of hope, the line between pawn and player dissolves until all that remains is the question of who will be left to build a world worth living in."
+
+  "The Incredibles":
+    template: { name: Collection, collection: 468222, order: release }
+    url_poster: "https://img.mediux.io/assets/original/43af136c-e2d0-4c63-b4b3-a84d17500802.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/3jcwIDbwlL5fB1hmlD2PydGFD1u.jpg"
+    sort_title: "Incredibles"
+    summary: "Unleash your inner hero with The Incredibles collection, a thrilling saga of a super-powered family balancing ordinary life with extraordinary abilities. Follow the Parr family as they tackle villains, family dynamics, and the challenges of being “super” in a world that doesn't always understand them. Packed with action, humor, and heart, this collection celebrates the power of family, resilience, and embracing who you are."
+
+  "The Karate Kid":
+    template: { name: Collection, collection: 8580, order: release }
+    url_poster: "https://theposterdb.com/api/assets/585545"
+    url_background: "https://image.tmdb.org/t/p/original/dATAxK1eWnqHPRqrkc3cEHMRhXn.jpg"
+    sort_title: "Karate Kid"
+    summary: "A misfit kid walks into a dojo looking for revenge and finds something far greater: a sense of purpose. From the streets of Reseda to the ancient traditions of Okinawa and the heart of Beijing, the path of martial arts teaches lessons that go far beyond the tournament floor. Through crane kicks, drum techniques, and the quiet wisdom of mentors who see potential where others see weakness, the real victory is not in winning the fight, but in finding the strength within."
+
+  "The Lego Movie":
+    template: { name: Collection, collection: 325470, order: release }
+    url_poster: "https://img.mediux.io/assets/original/43bd21da-996f-44f3-8e74-e7a2fe6abded.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/37yQ8F5HdDBikVqLQZtY4pvKxoS.jpg"
+    sort_title: "Lego Movie"
+    summary: "Everything is awesome until the world itself is on the line. An ordinary builder is mistaken for a legend and thrown into a fight against a tyrant who wants every brick locked in its place, and years later invaders from the stars turn the rebuilt city into a wasteland where hope has to be assembled from scratch. Through wild chases, ridiculous songs, and the messy genius of making things up as you go, imagination becomes the one force no instruction manual can contain, and the smallest builder proves that anyone can be the hero of their own adventure."
+
+  "The Lion King":
+    template: { name: Collection, collection: 762512, order: release }
+    url_poster: "https://img.mediux.io/assets/original/b7705a81-1c4e-479b-9d10-a5e27485d692.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/jIgM7YNVft0YGeXsqrh3oG5TWLx.jpg"
+    sort_title: "Lion King"
+    summary: "The circle of life turns across two generations of lions bound by blood and destiny. A young prince's journey from exile to kingship echoes back through time to the forgotten origins of the great king who paved the way. From the shadow of betrayal to the dawn of a new reign, every roar carries the weight of a legacy that stretches from past to future. The heart of the Pride Lands beats not in who rules, but in the love and sacrifice that connect every creature beneath the same endless sky."
+
+  "The Lion King (Animation)":
+    template: { name: Collection, collection: 94032, order: release }
+    url_poster: "https://img.mediux.io/assets/original/716d17f2-9c60-4a24-b00f-faecddf76bfa.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/kuvCCIPN8Eieo4ZVjcIDmXlLhrw.jpg"
+    sort_title: "Lion King"
+    summary: "The circle of life turns in endless patterns, from the highest sunlit peak to the lowest forgotten valley. A young lion's journey from loss to kingship echoes through the generations, teaching every pride member that the past does not have to define the future. Through exile, laughter, and the bonds that hold a family together, the heart of the Pride Lands beats not in who rules, but in the love that connects every creature beneath the same sky."
+
+  "The Matrix":
+    template: { name: Collection, collection: 2344, order: release }
+    url_poster: "https://img.mediux.io/assets/original/a999a470-ae5e-4964-b67f-ce314400121a.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/x3flXsIyGPEd0Kn0c0HOJ0ElRdT.jpg"
+    sort_title: "Matrix"
+    summary: "A crack in the world reveals a truth that shatters everything believed to be real. From the first red pill swallowed in the dark to the final peace between man and machine, a hacker turned liberator carries the weight of two worlds on his shoulders. Through prophecy, sacrifice, and the unyielding power of choice, the line between destiny and free will blurs in a battle that spans life, death, and the space between. Love refuses to stay buried, and every resurrection brings with it a new chance to rewrite what is possible."
+
+  "The Maze Runner":
+    template: { name: Collection, collection: 295130, order: release }
+    url_poster: "https://img.mediux.io/assets/original/f02530d2-fb0b-4fea-9a43-ce70ed865ec2.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/te8ibHFhjwWXZTCtQIPRUFjxWX2.jpg"
+    sort_title: "Maze Runner"
+    summary: "In a labyrinth of shifting walls and hidden perils, a group of teens awakens with no memory of the world beyond. Forced to rely on their instincts and each other, they navigate deadly challenges and unpredictable twists, each step drawing them closer to a truth that could redefine their fate."
+
+  "The Meg":
+    template: { name: Collection, collection: 742536, order: release }
+    url_poster: "https://img.mediux.io/assets/original/634c503b-c819-4e2f-8076-268b97279b29.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/iu9bKeJeARqBy0fxXHq7U3kGDqw.jpg"
+    sort_title: "Meg"
+    summary: "Deep beneath the ocean lies a world that time forgot, where prehistoric predators lurk in the darkness of an untouched trench. When curiosity punches through the barrier between worlds, a scientist and a rescue diver face the terror of a creature that should have stayed extinct. From the crushing depths of the abyss to the shores of a sunlit beach, the hunt becomes a desperate race against nature's most ancient and powerful hunter, proving that some doors should never be opened."
+
+  "The MonsterVerse":
+    template: { name: Collection, list_file: config/lists/the-monsterverse.txt, order: release }
+    url_poster: "https://img.mediux.io/assets/original/cd607a4f-96ac-4a6f-a019-df6310f4d6bf.jpg"
+    url_background: "https://static1.colliderimages.com/wordpress/wp-content/uploads/2021/03/monsterverse-banner.png"
+    sort_title: "MonsterVerse"
+    summary: "Godzilla and King Kong, ancient creatures of unimaginable power, awaken to clash in a world where humanity must reckon with the chaos they bring. From the depths of the ocean to the jungles of Skull Island, these towering beasts fight for dominance, unleashing destruction with every step. As these colossal forces battle, the fate of the world hangs in the balance, and those caught in their wake must find a way to survive the devastation that follows in the wake of their reign."
+
+  "The Mummy":
+    template: { name: Collection, collection: 1733, order: release }
+    url_poster: "https://img.mediux.io/assets/original/c4923ec1-19ba-4a50-a071-5bda650a3d5d.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/fHNtCU0VafuSgwBf2LKB7Jdu0WS.jpg"
+    sort_title: "Mummy"
+    summary: "From the sands of ancient Egypt to the tombs of imperial China, a family of adventurers finds that some treasures are better left buried. Every excavation awakens a new nightmare, unleashing cursed kings and undying armies hungry for conquest. Through crumbling temples and narrow escapes, courage and wit become the only weapons against forces that have waited centuries to rise again."
+
+  "The Nut Job":
+    template: { name: Collection, collection: 464308, order: release }
+    url_poster: "https://img.mediux.io/assets/original/1fd97419-0a2d-4316-bd08-08412864b6da.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/3ZTAW64G4WHrW7kTr8dutANgf7B.jpg"
+    sort_title: "Nut Job"
+    summary: "Surly never cared about anyone but himself, until the stash he chases turns out to be the only thing standing between a whole park of animals and a starving winter. Banished and broke, the scrappiest squirrel in the city has to learn that a heist goes better with a crew, and that a home is worth far more than a stockpile. When a greedy mayor decides Liberty Park looks better as an amusement park, that same ragtag bunch of animals turns their chaos into a fight to take back the only place that ever wanted them."
+
+  "The Old Guard":
+    template: { name: Collection, collection: 847029, order: release }
+    url_poster: "https://img.mediux.io/assets/original/7ca96935-8626-4670-9b07-565e670d0a99.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/A7fKA5gQEUh2Rf9s4zaYyIpCU6o.jpg"
+    sort_title: "Old Guard"
+    summary: "Across centuries of battle, a handful of warriors carry a secret they never asked for: the inability to die. Bound together by blood and centuries of shared loss, they move through history fighting for those who cannot fight for themselves. When a new immortal awakens and their existence is exposed to those who would exploit them, the hunt begins. Through ancient grudges and modern weapons, the only thing stronger than the curse of forever is the family forged in the fire of endless war."
+
+  "The Santa Clause":
+    template: { name: Collection, collection: 53159, order: release }
+    url_poster: "https://img.mediux.io/assets/original/e9a2eec3-b31e-46cf-bcd6-a0b830dc1330.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/wyp76CqgCZNJPT282YOdk02Ym8c.jpg"
+    sort_title: "Santa Clause"
+    summary: "A cynical toy executive watches Santa Claus slip off his roof on Christmas Eve, and one red suit later his entire life belongs to a job he never asked for. The fine print keeps writing itself: a wife he has to find, a workshop of elves he has to lead, and a frostbitten schemer happy to freeze the holiday out of existence just to wear the beard himself. Through a body slowly turning into the part, a son who never stops believing, and a North Pole running on cocoa and impossible deadlines, Scott learns that becoming the season's biggest symbol of joy has less to do with magic than with showing up for the people who count on you."
+
+  "The Secret Life of Pets":
+    template: { name: Collection, collection: 427084, order: release }
+    url_poster: "https://img.mediux.io/assets/original/60a2a90c-f356-4462-9c36-146a6d9c31ab.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/sGoP6fo0yrfQ0fVRkOugOUuNaRg.jpg"
+    sort_title: "Secret Life of Pets"
+    summary: "Behind closed doors, everyday pets lead vibrant lives shaped by friendship, jealousy, and unexpected adventure. When their humans are away, city streets and quiet apartments become playgrounds for loyalty tested by change and new responsibilities. Warm humor and heartfelt moments celebrate companionship, growth, and the unbreakable bond between pets and the people they love."
+
+  "The Shining":
+    template: { name: Collection, collection: 530064, order: release }
+    url_poster: "https://img.mediux.io/assets/original/33bd5b25-edac-4bb9-a108-b61cfe741f5d.png"
+    url_background: "https://image.tmdb.org/t/p/original/6e2tjzj0OFViDxx5yYeduBM53BE.jpg"
+    sort_title: "Shining"
+    summary: "Haunted legacies, supernatural dread, and the fragile line between sanity and madness define these unsettling narratives. In an isolated, ominous hotel, a family's unraveling becomes a crucible for fear and mysterious powers. Years later, a man burdened by extraordinary gifts faces the echo of that terror, confronting forces that prey on vulnerability. Together, these tales evoke a chilling atmosphere of tension and emotional complexity, exploring how past shadows can shape—and challenge—the human spirit."
+
+  "The Super Mario":
+    template: { name: Collection, collection: 1434561, order: release }
+    url_poster: "https://theposterdb.com/api/assets/706517"
+    url_background: "https://image.tmdb.org/t/p/original/iJQIbOPm81fPEGKt5BPuZmfnA54.jpg"
+    sort_title: "Super Mario"
+    summary: "From the bustling streets of Brooklyn to the vibrant, danger-filled landscapes of the Mushroom Kingdom, two heroic plumbers find themselves on epic adventures beyond imagination. Facing towering villains, perilous obstacles, and unexpected allies, they must rely on courage, teamwork, and a little bit of magic to save the day. With every new challenge, the journey proves that even the unlikeliest of heroes can jump to incredible heights."
+
+  "The Terminator":
+    template: { name: Collection, collection: 528, order: release }
+    url_poster: "https://img.mediux.io/assets/original/fc95fb66-67e1-4a24-b7ac-643b484a19cf.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/jz9usvWv5DrQGtjauEU4KSzgb8M.jpg"
+    sort_title: "Terminator"
+    summary: "In a war between humanity and the relentless rise of machines, destiny is shaped by those who fight to change the future. From ruthless assassins to unlikely heroes, the battle rages across time as resistance fighters, AI overlords, and unstoppable cyborgs collide. With fate hanging in the balance, survival depends on the choices made in the present—and the war that has yet to come."
+
+  "The Thing":
+    template: { name: Collection, collection: 479888, order: release }
+    url_poster: "https://img.mediux.io/assets/original/7e0b49e0-8965-412c-8979-fa173e7f2ab9.png"
+    url_background: "https://image.tmdb.org/t/p/original/lUPruOqjDhZrCKz9Ze2tCufPxHR.jpg"
+    sort_title: "Thing"
+    summary: "In the frozen isolation of Antarctica, an insidious, shape-shifting terror emerges, turning trust into a weapon of survival. Isolated researchers confront an enemy that wears any face, as paranoia and dread twist every encounter into a fight for the soul."
+
+  "The Wolverine":
+    template: { name: Collection, collection: 453993, order: release }
+    url_poster: "https://img.mediux.io/assets/original/ffd1bdce-7174-4175-9006-93484081312b.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/hbNMx7sxxqvkX8rLOsTryiSrCPY.jpg"
+    sort_title: "Wolverine"
+    summary: "Follow the turbulent journey of Logan, the reluctant hero with adamantium claws, as he confronts his violent past, struggles with immortality, and forges unexpected connections. From his early days as a military experiment to his final battles in a world where mutants are nearly extinct, these stories explore themes of redemption, identity, and what it means to be human when you're something more. Wolverine's path from weapon to warrior reveals that even those with healing powers carry wounds that never truly heal"
+
+  "Top Gun":
+    template: { name: Collection, collection: 531330, order: release }
+    url_poster: "https://img.mediux.io/assets/original/dd98bc27-6966-4a7c-af88-3889b2f47f48.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/eNupRRVv0a4dkVTxOMvG7LhNBaq.jpg"
+    summary: "A need for speed becomes a way of life, pushing pilots to the ragged edge of what is possible in the sky. From the roar of engines over the Pacific to the razor's edge of an impossible mission, a maverick flyer spends decades outrunning his past and the ghosts of those he left behind. Through loss, mentorship, and the unrelenting pull of the cockpit, each generation of aviators learns that the greatest enemy is not the one in the other plane, but the doubt that lives inside."
+
+  "Toy Story":
+    template: { name: Collection, collection: 10194, order: release }
+    url_poster: "https://img.mediux.io/assets/original/4d6f4617-d943-45d9-b492-77840ebf1ef8.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/hApclyB9NEZEQujAVajzi5iWE4a.jpg"
+    summary: "Dive into the magical world of the Toy Story collection, where toys come to life and teach us about friendship, loyalty, and the power of imagination. Follow Woody, Buzz Lightyear, and their unforgettable gang of toys as they navigate the joys and challenges of being there for their kid—and each other. With its groundbreaking animation, heartfelt storytelling, and timeless themes of growing up and letting go, this collection is a touching celebration of childhood, adventure, and the bonds that make us who we are."
+
+  "Train to Busan":
+    template: { name: Collection, collection: 619537, order: release }
+    url_poster: "https://img.mediux.io/assets/original/fb6bda93-56ae-4553-9b2f-dd74cae3dff0.png"
+    url_background: "https://image.tmdb.org/t/p/original/6Gt3NvpelUyox2oH0Dh31KuL9dG.jpg"
+    summary: "A single train departing Seoul becomes the last ride for those caught inside when chaos erupts across the nation. From the claustrophobic cars of a bullet train to the ruined streets of a fallen peninsula, survival is measured in moments of courage and the weight of impossible choices. Through sacrifice, desperation, and the unbreakable will to protect the ones left behind, the darkest hours reveal that humanity is not defined by the monsters we face, but by the love we carry through the fire."
+
+  "Transformers":
+    template: { name: Collection, list_file: config/lists/transformers.txt, order: custom }
+    url_poster: "https://img.mediux.io/assets/original/3f21a31d-78d7-41b6-be8d-6f280b144324.png"
+    url_background: "https://image.tmdb.org/t/p/original/zvZBNNDWd5LcsIBpDhJyCB2MDT7.jpg"
+    summary: "The Autobots and Decepticons, two factions of powerful robotic beings, wage an endless war on Earth. As they battle for control, humanity becomes caught in the crossfire between these colossal forces. With every clash, the fight for the future intensifies—where the fate of both the human race and the world itself rests in the hands of those who fight for good. Explosive battles, shifting alliances, and the struggle for power define this ongoing war between two worlds, where courage and loyalty challenge the darkest forces of evil."
+
+  "Tremors":
+    template: { name: Collection, collection: 91799, order: release }
+    url_poster: "https://img.mediux.io/assets/original/b439b15e-75d6-418c-a966-6e61cc211f37.png"
+    url_background: "https://image.tmdb.org/t/p/original/b9Zl30z4QfkeKhI7NPqHyCBTB8Y.jpg"
+    summary: "Beneath the cracked desert floor of a forgotten Nevada town, something ancient stirs with an appetite that does not quit. What starts as a battle against giant worms turns into a lifelong war against an ever-evolving nightmare that spreads across the globe. Through clever traps, homemade explosives, and the kind of stubborn ingenuity only a small town can produce, a handful of survivors prove that the best weapon against a monster is not firepower, but friendship and a really good plan."
+
+  "TRON":
+    template: { name: Collection, collection: 63043, order: release }
+    url_poster: "https://img.mediux.io/assets/original/7c3f6974-232b-42b0-a05a-0b2da31ff471.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/x2G00OWzUAYwus1FgpeYZM9CZP9.jpg"
+    summary: "A world of light and code exists behind every screen, where programs fight for freedom and users leave echoes that refuse to fade. From the first journey into a digital prison to the emergence of a program daring enough to cross into reality, the boundary between creator and creation shatters with every cycle. Through light jet battles, grid wars, and the search for a connection that transcends circuits, the grid teaches that the most powerful force is not perfect code, but the will to forge your own path."
+
+  "Twilight":
+    template: { name: Collection, collection: 33514, order: release }
+    url_poster: "https://img.mediux.io/assets/original/d043ef89-3fb4-4508-ba8b-51eadf0a75ae.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/yDq6O2JCbM6sCVn66FzOx1Eqqzx.jpg"
+    summary: "In a rain-soaked corner of Washington, a girl who never fit anywhere falls for a boy with ice-cold skin and a century of restraint, and desire turns dangerous the moment it is returned. Between a vampire terrified of what he wants and a werewolf who offers warmth instead, Bella Swan is pulled into a feud older than either of them, where every choice she makes could start a war. Through separations, torn loyalties, a wedding, and a child whose existence breaks every rule, love keeps choosing the impossible, and every immortal in the room learns what mortals risk when they refuse to let go."
+
+  "Twister":
+    template: { name: Collection, collection: 1062948, order: release }
+    url_poster: "https://img.mediux.io/assets/original/8cc5b464-ea79-4c39-9342-33184ad32e0c.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/bnb3pWSDihCCeZ0wGlFBbTScyZv.jpg"
+    summary: "Hold on tight with the Twister collection, a high-octane thrill ride into the heart of nature's most powerful storms. This gripping series follows a team of storm chasers as they risk everything to study and understand tornadoes, blending adrenaline-pumping action with a deep respect for the raw power of the natural world. With breathtaking visuals, edge-of-your-seat suspense, and a story of perseverance and passion, Twister captures the awe and danger of chasing the storm."
+
+  "Unbreakable":
+    template: { name: Collection, list_file: config/lists/unbreakable.txt, order: release }
+    url_poster: "https://img.mediux.io/assets/original/a44e9742-8a18-447e-9609-d43962064d68.png"
+    url_background: "https://halloweenlove.com/images/posts/eastrail-177-trilogy.jpg"
+    summary: "A man discovers he is impervious to injury. Another, with a mind capable of seeing the hidden truths of the world, reveals a dark secret that will change everything. The Unbreakable trilogy, a blend of superhero thriller and psychological horror, follows the journey of these extraordinary individuals as they grapple with their own powers and destinies. From the quiet realization of unbreakable strength to the unraveling of a secret world, the trilogy explores the fragile line between heroism and villainy, and the hidden forces shaping their fates."
+
+  "V/H/S":
+    template: { name: Collection, collection: 207621, order: release }
+    url_poster: "https://theposterdb.com/api/assets/222111"
+    url_background: "https://image.tmdb.org/t/p/original/m3xmiaeZKsjnHiGJvFGb1W6Ti81.jpg"
+    summary: "A chilling archive of found footage reveals horrifying glimpses into the unknown, where distorted tapes capture encounters with the supernatural, the grotesque, and the unexplainable. Each recording unravels fragments of terror that grow darker with every discovery, blurring the line between reality and nightmare. Through twisted stories and haunting imagery, the curse of the tapes endures, feeding on fear long after the screen goes dark."
+
+  "Vacation Friends":
+    template: { name: Collection, collection: 1156429, order: release }
+    url_poster: "https://img.mediux.io/assets/original/96cf845d-7f82-4b90-a4d5-f370d891b513.png"
+    url_background: "https://image.tmdb.org/t/p/original/gtZpuSgQZBNFj5aDyOM8CO5yCyk.jpg"
+    summary: "A carefully planned life gets hijacked by the last people anyone would invite. A straight-laced couple's wild resort fling with two glorious disasters follows them home, then drags them back to the Caribbean for a wedding, a baby, and a business deal that never had a chance of staying professional. Beneath the tequila and the terrible decisions, both couples learn that the friends who wreck your itinerary are usually the ones who show up when it counts, and that letting go of control is the only way to actually have fun."
+
+  "Venom":
+    template: { name: Collection, collection: 558216, order: release }
+    url_poster: "https://img.mediux.io/assets/original/24555dc4-2671-47a0-80b8-4fb0e4316561.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/nEcRRazUsOnPH7mx9vvkrwzZaVF.jpg"
+    summary: "In a dark and dangerous world, an ordinary man becomes host to a mysterious alien symbiote that unleashes monstrous power and unpredictable instincts. Amid relentless action and visceral battles, his struggle to harness this chaotic force pushes him to the edge of heroism and antiheroism, blurring the line between salvation and destruction."
+
+  "Wicked":
+    template: { name: Collection, collection: 968080, order: release }
+    url_poster: "https://img.mediux.io/assets/original/4c924aa2-da9f-4a08-9027-e6a13bb6caed.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/xFcLusbzDM86mla4vjdEBHi7jLW.jpg"
+    summary: "In a land where appearances shape destiny, two young women form an unlikely bond that will define their lives and the future of Oz. As power, prejudice, and ambition pull them onto opposing paths, friendship is tested by hard truths and impossible choices. What begins as a shared journey of discovery becomes a powerful reckoning with identity, sacrifice, and what it truly means to be good."
+
+  "Wreck-It Ralph":
+    template: { name: Collection, collection: 404825, order: release }
+    url_poster: "https://img.mediux.io/assets/original/938a0df6-a3ae-4cd7-bf86-29b91dc92f3f.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/maHMw00WEuUzi4hoXxXQAGLntfH.jpg"
+    summary: "A villain tired of being bad sets out to win a medal and prove he is more than his label. From the pixelated world of arcade cabinets to the sprawling chaos of the internet, a friendship between a giant fist and a glitchy princess is put to the ultimate test. Through racing games, viral fame, and the hardest lesson of all, letting go of someone you love, Ralph discovers that the greatest hero is not the one who smashes the most things, but the one willing to learn a new trick."
+
+  "Wrong Turn":
+    template: { name: Collection, collection: 52985, movies: 630586, order: release }
+    url_poster: "https://img.mediux.io/assets/original/31e8fe42-302b-48d2-8e41-3c8fa506c412.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/32IsLLCoj3mIkZbLfCKSXZVqd3k.jpg"
+    summary: "Deep in the Appalachian wilderness, unsuspecting travelers stumble into gruesome traps set by a clan of deformed cannibals, from the dense forests of West Virginia to isolated snowy retreats. Each harrowing journey tests human resilience against primal savagery, blending visceral fear with fleeting glimpses of defiance, leaving a lingering dread of nature's untamed corners."
+
+  "X-Men":
+    template: { name: Collection, list_file: config/lists/x-men.txt, order: release }
+    url_poster: "https://img.mediux.io/assets/original/e917f886-2ee9-454b-896a-7238fafc3ece.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/cNDCv5yGLucVYgpwWXOWEIE3KaH.jpg"
+    summary: "In a world where evolution grants a select few extraordinary powers, humans and mutants clash in a struggle for acceptance and survival. Bold individuals defy prejudice and challenge destiny, igniting epic battles against hidden forces while navigating personal sacrifices and blurred lines between heroism and villainy. High-stakes action, moral dilemmas, and heartfelt conflict intertwine to reveal a timeless tale of unity, identity, and the courage to stand apart."
+
+  "Zombieland":
+    template: { name: Collection, collection: 537982, order: release }
+    url_poster: "https://img.mediux.io/assets/original/baddac72-1422-4743-b0ff-73102870e39e.jpg"
+    url_background: "https://img.mediux.io/assets/original/b3681074-3248-46f1-8aba-49abb4cec2f1.jpg"
+    summary: "When civilization falls, a handful of misfits discover that the real challenge isn't surviving the undead, it's surviving each other. Armed with a list of hard-won rules and a craving for the last Twinkie on earth, an unlikely family of strangers roams a world gone mad. Through abandoned amusement parks, unexpected detours, and the constant threat of being eaten, they learn that even in the apocalypse, the only thing worth holding onto is the people who make you feel alive."
+
+  "Zootopia":
+    template: { name: Collection, collection: 1084247, order: release }
+    url_poster: "https://img.mediux.io/assets/original/4d20ec88-6eb6-49ea-8d51-c9cbf16b6323.jpg"
+    url_background: "https://image.tmdb.org/t/p/original/1WDssJDYInLA4Avg45lgy3WM6Ly.jpg"
+    summary: "In the vibrant metropolis of Zootopia, a city where every species struggles to coexist in a fragile balance, idealism collides with fear, ambition, and deeply rooted prejudice. As Judy Hopps and Nick Wilde navigate tangled mysteries and rising tensions, their growing trust becomes a powerful force against corruption, division, and social fracture. Heart, humor, and high-stakes adventure intertwine in a world where courage, empathy, and the fight for equality shape the future of an entire society."

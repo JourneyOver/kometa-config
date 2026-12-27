@@ -1,0 +1,14 @@
+# Posters from:
+# https://mediux.io/sets/3035
+
+metadata:
+
+  281662: # Marvel's Daredevil (2015)
+    url_poster: "https://img.mediux.io/assets/original/102e6059-2e75-42f8-afcf-69dc0ead4093.png"
+    seasons:
+      1:
+        url_poster: "https://img.mediux.io/assets/original/24782e85-9453-4aa0-bb62-0dab26f7943e.png"
+      2:
+        url_poster: "https://img.mediux.io/assets/original/0dde274c-fb3c-4d2a-923f-5ab92cd73e1d.png"
+      3:
+        url_poster: "https://img.mediux.io/assets/original/1b4e2f5a-b071-483a-8d5e-629f3ff13980.png"

@@ -1,7 +1,7 @@
 POSTER AUDIT REPORT
 ============================================================
-Total .yml files scanned (metadata): 1905
-Total .yml files scanned (collections): 229
+Total .yml files scanned (metadata): 2528
+Total .yml files scanned (collections): 230
 
 ============================================================
 SECTION 1: METADATA - MISSING "# Posters from:" HEADER
@@ -16,44 +16,152 @@ Count: 0
 ============================================================
 SECTION 3: METADATA - FILES USING theposterdb.com
 (Excludes anime/ and anime-movies/ directories)
-Count: 36
+Count: 144
 ============================================================
-metadata/movies/A Nightmare on Elm Street.yml
-metadata/movies/Ballerina.yml
-metadata/movies/Children of the Corn.yml
-metadata/movies/Friday the 13th.yml
-metadata/movies/Goosebumps.yml
-metadata/movies/Halloween.yml
-metadata/movies/Happy Death Day.yml
-metadata/movies/Harold & Kumar.yml
-metadata/movies/Home Alone.yml
-metadata/movies/Hostel.yml
-metadata/movies/I Know What You Did Last Summer.yml
-metadata/movies/Jeepers Creepers.yml
-metadata/movies/Lake Placid.yml
-metadata/movies/Naked Gun.yml
-metadata/movies/Pet Sematary (Reboot).yml
-metadata/movies/Pet Sematary.yml
-metadata/movies/Resident Evil.yml
-metadata/movies/RoboCop.yml
-metadata/movies/Rush Hour.yml
-metadata/movies/Starship Troopers.yml
-metadata/movies/Teenage Mutant Ninja Turtles (Remake).yml
-metadata/movies/Teenage Mutant Ninja Turtles.yml
-metadata/movies/Terrifier.yml
-metadata/movies/Texas Chainsaw Massacre.yml
-metadata/movies/The Conjuring Universe.yml
-metadata/movies/The Hills Have Eyes.yml
-metadata/movies/The Karate Kid.yml
-metadata/movies/The Super Mario.yml
-metadata/movies/V-H-S.yml
-metadata/shows/Adventure Time - Distant Lands.yml
-metadata/shows/Adventure Time - Fionna & Cake.yml
-metadata/shows/Amphibia.yml
-metadata/shows/Disenchantment.yml
-metadata/shows/Inside Job.yml
-metadata/shows/The Boondocks.yml
-metadata/shows/The War Between the Land and the Sea.yml
+metadata/movies/A Nightmare on Elm Street (1984) {tmdb-377}.yml
+metadata/movies/A Nightmare on Elm Street (2010) {tmdb-23437}.yml
+metadata/movies/A Nightmare on Elm Street 3 Dream Warriors (1987) {tmdb-10072}.yml
+metadata/movies/A Nightmare on Elm Street 4 The Dream Master (1988) {tmdb-10131}.yml
+metadata/movies/A Nightmare on Elm Street Part 2 Freddy's Revenge (1985) {tmdb-10014}.yml
+metadata/movies/A Nightmare on Elm Street The Dream Child (1989) {tmdb-10160}.yml
+metadata/movies/A Very Harold & Kumar Christmas (2011) {tmdb-55465}.yml
+metadata/movies/Annabelle (2014) {tmdb-250546}.yml
+metadata/movies/Annabelle Comes Home (2019) {tmdb-521029}.yml
+metadata/movies/Annabelle Creation (2017) {tmdb-396422}.yml
+metadata/movies/Ballerina (2025) {tmdb-541671}.yml
+metadata/movies/Children of the Corn (1984) {tmdb-10823}.yml
+metadata/movies/Children of the Corn (2009) {tmdb-25754}.yml
+metadata/movies/Children of the Corn (2020) {tmdb-701121}.yml
+metadata/movies/Children of the Corn 666 Isaac's Return (1999) {tmdb-25752}.yml
+metadata/movies/Children of the Corn Genesis (2011) {tmdb-70575}.yml
+metadata/movies/Children of the Corn II The Final Sacrifice (1992) {tmdb-25748}.yml
+metadata/movies/Children of the Corn III Urban Harvest (1995) {tmdb-25749}.yml
+metadata/movies/Children of the Corn IV The Gathering (1996) {tmdb-25750}.yml
+metadata/movies/Children of the Corn Revelation (2001) {tmdb-25753}.yml
+metadata/movies/Children of the Corn Runaway (2018) {tmdb-445710}.yml
+metadata/movies/Children of the Corn V Fields of Terror (1998) {tmdb-25751}.yml
+metadata/movies/Freddy vs. Jason (2003) {tmdb-6466}.yml
+metadata/movies/Freddy's Dead The Final Nightmare (1991) {tmdb-11284}.yml
+metadata/movies/Friday the 13th (1980) {tmdb-4488}.yml
+metadata/movies/Friday the 13th (2009) {tmdb-13207}.yml
+metadata/movies/Friday the 13th A New Beginning (1985) {tmdb-9731}.yml
+metadata/movies/Friday the 13th Part 2 (1981) {tmdb-9725}.yml
+metadata/movies/Friday the 13th Part III (1982) {tmdb-9728}.yml
+metadata/movies/Friday the 13th Part VII - The New Blood (1988) {tmdb-10281}.yml
+metadata/movies/Friday the 13th Part VIII Jason Takes Manhattan (1989) {tmdb-10283}.yml
+metadata/movies/Friday the 13th The Final Chapter (1984) {tmdb-9730}.yml
+metadata/movies/Goosebumps (2015) {tmdb-257445}.yml
+metadata/movies/Goosebumps 2 Haunted Halloween (2018) {tmdb-442062}.yml
+metadata/movies/Halloween (1978) {tmdb-948}.yml
+metadata/movies/Halloween (2007) {tmdb-2082}.yml
+metadata/movies/Halloween (2018) {tmdb-424139}.yml
+metadata/movies/Halloween 4 The Return of Michael Myers (1988) {tmdb-11357}.yml
+metadata/movies/Halloween 5 The Revenge of Michael Myers (1989) {tmdb-11361}.yml
+metadata/movies/Halloween Ends (2022) {tmdb-616820}.yml
+metadata/movies/Halloween H20 20 Years Later (1998) {tmdb-11675}.yml
+metadata/movies/Halloween II (1981) {tmdb-11281}.yml
+metadata/movies/Halloween II (2009) {tmdb-24150}.yml
+metadata/movies/Halloween III Season of the Witch (1982) {tmdb-10676}.yml
+metadata/movies/Halloween Kills (2021) {tmdb-610253}.yml
+metadata/movies/Halloween Resurrection (2002) {tmdb-11442}.yml
+metadata/movies/Halloween The Curse of Michael Myers (1995) {tmdb-10987}.yml
+metadata/movies/Happy Death Day (2017) {tmdb-440021}.yml
+metadata/movies/Happy Death Day 2U (2019) {tmdb-512196}.yml
+metadata/movies/Harold & Kumar Escape from Guantanamo Bay (2008) {tmdb-13335}.yml
+metadata/movies/Harold & Kumar Go to White Castle (2004) {tmdb-11282}.yml
+metadata/movies/Home Alone (1990) {tmdb-771}.yml
+metadata/movies/Home Alone 2 Lost in New York (1992) {tmdb-772}.yml
+metadata/movies/Hostel (2006) {tmdb-1690}.yml
+metadata/movies/Hostel Part II (2007) {tmdb-1691}.yml
+metadata/movies/Hostel Part III (2011) {tmdb-71670}.yml
+metadata/movies/I Know What You Did Last Summer (1997) {tmdb-3597}.yml
+metadata/movies/I Know What You Did Last Summer (2025) {tmdb-1083433}.yml
+metadata/movies/I Still Know What You Did Last Summer (1998) {tmdb-3600}.yml
+metadata/movies/I'll Always Know What You Did Last Summer (2006) {tmdb-3602}.yml
+metadata/movies/Jason Goes to Hell The Final Friday (1993) {tmdb-10285}.yml
+metadata/movies/Jason Lives - Friday the 13th Part VI (1986) {tmdb-10225}.yml
+metadata/movies/Jason X (2001) {tmdb-11470}.yml
+metadata/movies/Jeepers Creepers (2001) {tmdb-8922}.yml
+metadata/movies/Jeepers Creepers 2 (2003) {tmdb-11351}.yml
+metadata/movies/Jeepers Creepers 3 (2017) {tmdb-55341}.yml
+metadata/movies/Jeepers Creepers Reborn (2022) {tmdb-717728}.yml
+metadata/movies/Karate Kid Legends (2025) {tmdb-1011477}.yml
+metadata/movies/Lake Placid (1999) {tmdb-9825}.yml
+metadata/movies/Lake Placid 2 (2007) {tmdb-17038}.yml
+metadata/movies/Lake Placid 3 (2010) {tmdb-44037}.yml
+metadata/movies/Lake Placid Legacy (2018) {tmdb-520466}.yml
+metadata/movies/Lake Placid The Final Chapter (2013) {tmdb-135309}.yml
+metadata/movies/Lake Placid vs. Anaconda (2015) {tmdb-336560}.yml
+metadata/movies/Leatherface (2017) {tmdb-300665}.yml
+metadata/movies/Leatherface The Texas Chainsaw Massacre III (1990) {tmdb-25018}.yml
+metadata/movies/Naked Gun 33⅓ The Final Insult (1994) {tmdb-36593}.yml
+metadata/movies/Resident Evil (2002) {tmdb-1576}.yml
+metadata/movies/Resident Evil Afterlife (2010) {tmdb-35791}.yml
+metadata/movies/Resident Evil Apocalypse (2004) {tmdb-1577}.yml
+metadata/movies/Resident Evil Extinction (2007) {tmdb-7737}.yml
+metadata/movies/Resident Evil Retribution (2012) {tmdb-71679}.yml
+metadata/movies/Resident Evil The Final Chapter (2016) {tmdb-173897}.yml
+metadata/movies/Resident Evil Welcome to Raccoon City (2021) {tmdb-460458}.yml
+metadata/movies/RoboCop (1987) {tmdb-5548}.yml
+metadata/movies/RoboCop (2014) {tmdb-97020}.yml
+metadata/movies/RoboCop 2 (1990) {tmdb-5549}.yml
+metadata/movies/RoboCop 3 (1993) {tmdb-5550}.yml
+metadata/movies/Rush Hour (1998) {tmdb-2109}.yml
+metadata/movies/Rush Hour 2 (2001) {tmdb-5175}.yml
+metadata/movies/Rush Hour 3 (2007) {tmdb-5174}.yml
+metadata/movies/Starship Troopers (1997) {tmdb-563}.yml
+metadata/movies/Starship Troopers 2 Hero of the Federation (2004) {tmdb-10304}.yml
+metadata/movies/Starship Troopers 3 Marauder (2008) {tmdb-11127}.yml
+metadata/movies/Teenage Mutant Ninja Turtles (1990) {tmdb-1498}.yml
+metadata/movies/Teenage Mutant Ninja Turtles (2014) {tmdb-98566}.yml
+metadata/movies/Teenage Mutant Ninja Turtles II The Secret of the Ooze (1991) {tmdb-1497}.yml
+metadata/movies/Teenage Mutant Ninja Turtles III (1993) {tmdb-1499}.yml
+metadata/movies/Teenage Mutant Ninja Turtles Out of the Shadows (2016) {tmdb-308531}.yml
+metadata/movies/Terrifier (2018) {tmdb-420634}.yml
+metadata/movies/Terrifier 2 (2022) {tmdb-663712}.yml
+metadata/movies/Terrifier 3 (2024) {tmdb-1034541}.yml
+metadata/movies/Texas Chainsaw 3D (2013) {tmdb-76617}.yml
+metadata/movies/Texas Chainsaw Massacre (2022) {tmdb-632727}.yml
+metadata/movies/The Conjuring (2013) {tmdb-138843}.yml
+metadata/movies/The Conjuring 2 (2016) {tmdb-259693}.yml
+metadata/movies/The Conjuring Last Rites (2025) {tmdb-1038392}.yml
+metadata/movies/The Conjuring The Devil Made Me Do It (2021) {tmdb-423108}.yml
+metadata/movies/The Curse of La Llorona (2019) {tmdb-480414}.yml
+metadata/movies/The Hills Have Eyes (2006) {tmdb-9792}.yml
+metadata/movies/The Hills Have Eyes 2 (2007) {tmdb-9793}.yml
+metadata/movies/The Karate Kid (1984) {tmdb-1885}.yml
+metadata/movies/The Karate Kid (2010) {tmdb-38575}.yml
+metadata/movies/The Karate Kid Part II (1986) {tmdb-8856}.yml
+metadata/movies/The Karate Kid Part III (1989) {tmdb-10495}.yml
+metadata/movies/The Naked Gun (2025) {tmdb-1035259}.yml
+metadata/movies/The Naked Gun 2½ The Smell of Fear (1991) {tmdb-37137}.yml
+metadata/movies/The Naked Gun From the Files of Police Squad! (1988) {tmdb-37136}.yml
+metadata/movies/The Next Karate Kid (1994) {tmdb-11231}.yml
+metadata/movies/The Nun (2018) {tmdb-439079}.yml
+metadata/movies/The Nun II (2023) {tmdb-968051}.yml
+metadata/movies/The Return of the Texas Chainsaw Massacre (1995) {tmdb-16780}.yml
+metadata/movies/The Super Mario Bros. Movie (2023) {tmdb-502356}.yml
+metadata/movies/The Super Mario Galaxy Movie (2026) {tmdb-1226863}.yml
+metadata/movies/The Texas Chain Saw Massacre (1974) {tmdb-30497}.yml
+metadata/movies/The Texas Chainsaw Massacre (2003) {tmdb-9373}.yml
+metadata/movies/The Texas Chainsaw Massacre Part 2 (1986) {tmdb-16337}.yml
+metadata/movies/The Texas Chainsaw Massacre The Beginning (2006) {tmdb-10781}.yml
+metadata/movies/V H S (2012) {tmdb-84348}.yml
+metadata/movies/V H S 2 (2013) {tmdb-159117}.yml
+metadata/movies/V H S 85 (2023) {tmdb-1032948}.yml
+metadata/movies/V H S 94 (2021) {tmdb-753453}.yml
+metadata/movies/V H S 99 (2022) {tmdb-1005776}.yml
+metadata/movies/V H S Beyond (2024) {tmdb-1190868}.yml
+metadata/movies/V H S Halloween (2025) {tmdb-1373445}.yml
+metadata/movies/V H S Viral (2014) {tmdb-267806}.yml
+metadata/movies/Wes Craven's New Nightmare (1994) {tmdb-11596}.yml
+metadata/shows/Adventure Time Distant Lands (2020) {tvdb-458354}.yml
+metadata/shows/Adventure Time Fionna and Cake (2023) {tvdb-408850}.yml
+metadata/shows/Amphibia (2019) {tvdb-350984}.yml
+metadata/shows/Disenchantment (2018) {tvdb-340234}.yml
+metadata/shows/Inside Job (2021) {tvdb-365098}.yml
+metadata/shows/The Boondocks (2005) {tvdb-74413}.yml
+metadata/shows/The War Between the Land and the Sea (2025) {tvdb-444613}.yml
 
 ============================================================
 SECTION 4: COLLECTIONS - MISSING "# Poster from:" HEADER
@@ -64,12 +172,12 @@ Count: 0
 SECTION 5: COLLECTIONS - MISSING URL AFTER SECOND "#" LINE
 Count: 1
 ============================================================
-collections/movies/How to Train Your Dragon.yml
+collections/movies/How to Train Your Dragon (Live-Action).yml
 
 ============================================================
 SECTION 6: COLLECTIONS - FILES USING theposterdb.com
 (Excludes anime/ and anime-movies/ directories)
-Count: 42
+Count: 33
 ============================================================
 collections/movies/A Nightmare on Elm Street.yml
 collections/movies/Alien-Predator Universe.yml
@@ -85,10 +193,7 @@ collections/movies/Hostel.yml
 collections/movies/I Know What You Did Last Summer.yml
 collections/movies/Jeepers Creepers.yml
 collections/movies/Lake Placid.yml
-collections/movies/Middle-Earth.yml
 collections/movies/Naked Gun.yml
-collections/movies/Pet Sematary (Reboot).yml
-collections/movies/Pet Sematary.yml
 collections/movies/Resident Evil.yml
 collections/movies/RoboCop.yml
 collections/movies/Rush Hour.yml
@@ -100,16 +205,10 @@ collections/movies/Texas Chainsaw Massacre.yml
 collections/movies/The Conjuring Universe.yml
 collections/movies/The Hills Have Eyes.yml
 collections/movies/The Karate Kid.yml
-collections/movies/The MonsterVerse.yml
 collections/movies/The Super Mario.yml
 collections/movies/V-H-S.yml
 collections/movies/dc/DC Extended Universe.yml
 collections/movies/dc/DC Universe.yml
-collections/movies/marvel/Marvel Cinematic Universe.yml
 collections/shows/Arrowverse.yml
-collections/shows/Doctor Who.yml
-collections/shows/Marvel Cinematic Universe.yml
-collections/shows/The Boys.yml
+collections/shows/Doctor Who Universe.yml
 collections/shows/The Walking Dead.yml
-collections/shows/World of Ice and Fire.yml
-collections/shows/Yellowstone.yml

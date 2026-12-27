@@ -1,5 +1,5 @@
 # Poster from:
-# https://theposterdb.com/set/411823
+# https://mediux.io/boxsets/1863
 
 external_templates:
   - file: data/_templates.yml
@@ -8,6 +8,6 @@ collections:
 
   "Marvel Cinematic Universe":
     template: { name: Collection, list_file: config/lists/marvel-cinematic-universe.txt, order: custom }
-    url_poster: "https://theposterdb.com/api/assets/731839"
+    url_poster: "https://img.mediux.io/assets/original/bb0b70ae-cb09-4658-bbf3-219e2a018f4b.png"
     url_background: "https://images.hdqwalls.com/download/marvel-cinematic-universe-jm-2560x1440.jpg"
     summary: "A world of heroes, villains, and epic battles unfolds across a universe where extraordinary characters come together to face unimaginable threats. From Iron Man's first flight to the Avengers legendary stand against Thanos, the MCU brings beloved superheroes to life, each with their own unique powers, struggles, and stories. As these characters collide and unite, alliances are forged, destinies are altered, and the fate of the world hangs in the balance. Action, heart, and unforgettable moments shape a universe where anything is possible, and no battle is ever truly over."

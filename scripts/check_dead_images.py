@@ -27,6 +27,10 @@ Healthy links are cached in config/reports/custom/image_link_cache.json for a we
 (see --max-age-days), so repeated runs only check new and previously broken
 links. Dead links are never cached and are checked again every run.
 
+Merged files written by scripts/merge_data.py (*-metadata.yml and
+*-collection.yml) are skipped, since their links already appear in the
+per-title source files.
+
 ThePosterDB rate limits bursts, so requests to it are spaced out by one second
 by default (--posterdb-delay). A full cold run therefore takes a while; later
 runs reuse the cache and are much faster.
@@ -60,6 +64,8 @@ DEFAULT_CACHE = BASE / "config" / "reports" / "custom" / "image_link_cache.json"
 # -- Constants ----------------------------------------------------------------
 
 YAML_EXTS = {".yml", ".yaml"}
+# Merged output from scripts/merge_data.py; skip it so source links are not counted twice.
+MERGE_SUFFIXES = ("-metadata.yml", "-collection.yml")
 CACHE_VERSION = 1
 
 USER_AGENT = "Mozilla/5.0 (compatible; kometa-image-check/1.0)"
@@ -195,6 +201,8 @@ def find_yaml_files(folder: Path) -> list[Path]:
     files = []
     for path in folder.rglob("*"):
         if not path.is_file() or path.suffix.lower() not in YAML_EXTS:
+            continue
+        if path.name.lower().endswith(MERGE_SUFFIXES):
             continue
         try:
             parents = path.relative_to(folder).parts[:-1]

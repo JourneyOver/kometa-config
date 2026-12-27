@@ -1,0 +1,14 @@
+# Posters from:
+# https://mediux.io/sets/18507
+
+metadata:
+
+  449991: # Doctor Who (2024)
+    url_poster: "https://img.mediux.io/assets/original/166bca6c-16ac-4d35-bb2c-7032cfd42e54.jpg"
+    seasons:
+      0:
+        url_poster: "https://img.mediux.io/assets/original/54f55e41-c8df-4485-af59-4fc9f3c266f9.jpg"
+      1:
+        url_poster: "https://img.mediux.io/assets/original/f6ce3483-60e8-4575-b458-8d1ffb229c8e.jpg"
+      2:
+        url_poster: "https://img.mediux.io/assets/original/c687bdaa-48a1-4e2a-a323-5730e370aa70.jpg"

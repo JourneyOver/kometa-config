@@ -12,7 +12,9 @@ per asset, works for every file type, and makes each replacement exact.
 
 Works with Kometa's data/ tree: subfolders are scanned by default, so pointing
 the script at data/ covers data/collections/**, data/metadata/** and
-data/playlists/** in one run.
+data/playlists/** in one run. Merged files written by scripts/merge_data.py
+(*-metadata.yml and *-collection.yml) are skipped; the per-title source files
+they are built from are what gets migrated.
 
 Examples:
   python scripts/mediux_url_swap.py data --dry-run    # check links, show changes
@@ -46,6 +48,8 @@ NEW_BASE = "https://img.mediux.io/assets/original"
 BASE = Path(__file__).resolve().parent.parent
 DEFAULT_REPORT = BASE / "config" / "reports" / "custom" / "unresolved_mediux.txt"
 YAML_EXTS = {".yml", ".yaml"}
+# Merged output from scripts/merge_data.py; skip it so source files are migrated once.
+MERGE_SUFFIXES = ("-metadata.yml", "-collection.yml")
 USER_AGENT = "Mozilla/5.0 (compatible; mediux-url-migrate/2.0)"
 RETRY_STATUSES = {429, 500, 502, 503, 504}
 CACHE_VERSION = 2
@@ -175,6 +179,8 @@ def find_yaml_files(folder, recursive):
     files = []
     for path in iterator:
         if not path.is_file() or path.suffix.lower() not in YAML_EXTS:
+            continue
+        if path.name.lower().endswith(MERGE_SUFFIXES):
             continue
         try:
             parents = path.relative_to(folder).parts[:-1]
