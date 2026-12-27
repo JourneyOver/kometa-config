@@ -29,4 +29,6 @@
     <img src="https://theposterdb.com/assets/logos/icon/color.svg" width="60" height="60"></a>
   <a href="https://mediux.io/" title="MediUX">
     <img src="https://cdn.jsdelivr.net/gh/selfhst/icons/svg/mediux.svg" width="60" height="60"></a>
+  <a href="https://postertools.org/poster-lab/" title="Poster Tools">
+    <img src="https://postertools.org/assets/brand/PT%20Logo%20Blue.png" width="60" height="60"></a>
 </p>
