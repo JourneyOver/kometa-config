@@ -1,5 +1,5 @@
 # Poster from:
-# https://theposterdb.com/set/287752
+# https://mediux.io/sets/88398
 
 external_templates:
   - file: data/_templates.yml
@@ -8,7 +8,7 @@ collections:
 
   "Pet Sematary (Reboot)":
     template: { name: Collection, collection: 830781, order: release }
-    url_poster: "https://theposterdb.com/api/assets/518015"
+    url_poster: "https://img.mediux.io/assets/original/d65d22b6-cb06-4548-af1c-68bc6e7a6ab4.png"
     url_background: "https://image.tmdb.org/t/p/original/5wgLUOe7tiskeLt1l4TpS5Cew9U.jpg"
     sort_title: "Pet Sematary"
     summary: "Some secrets are meant to stay buried. In this chilling reimagining of Stephen King's classic tale, a family's tragic loss leads them to an ancient burial ground with the power to bring back the dead—but not without consequence. As unnatural forces take hold and sinister horrors rise from the grave, they soon discover that tampering with death comes at a terrifying cost."
