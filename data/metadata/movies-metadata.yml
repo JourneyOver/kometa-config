@@ -1167,6 +1167,9 @@ metadata:
   1572: # Die Hard: With a Vengeance (1995)
     url_poster: "https://img.mediux.io/assets/original/7033f925-d53a-4fb4-8cd6-983b1ae0f250.jpg"
 
+  1248832: # Digger (2026)
+    url_poster: "https://img.mediux.io/assets/original/feb1f43a-ad5c-40f2-9006-9634d95394dd.png"
+
   291870: # Dirty Grandpa (2016)
     url_poster: "https://img.mediux.io/assets/original/7ca43b42-0afb-4c22-a07e-21867899ddd1.jpg"
 
@@ -4064,19 +4067,22 @@ metadata:
     url_poster: "https://img.mediux.io/assets/original/98dfc5e2-09a6-466a-bc44-6a6633ea8ca3.jpg"
 
   70160: # The Hunger Games (2012)
-    url_poster: "https://img.mediux.io/assets/original/ea23aa16-ca91-4d5f-968e-ebadefd56193.jpg"
+    url_poster: "https://img.mediux.io/assets/original/0909a942-bdd6-4fa5-8e8e-6c1b524b069b.png"
 
   101299: # The Hunger Games: Catching Fire (2013)
-    url_poster: "https://img.mediux.io/assets/original/24c944ff-598a-4a3d-aa99-feef8e965d99.jpg"
+    url_poster: "https://img.mediux.io/assets/original/d4fc5820-7078-4bb3-b948-0f758b84d397.png"
 
   131631: # The Hunger Games: Mockingjay - Part 1 (2014)
-    url_poster: "https://img.mediux.io/assets/original/06b23ce7-dc6e-4014-a4b1-f4668902ea10.jpg"
+    url_poster: "https://img.mediux.io/assets/original/874b1457-5ce9-4f1e-a0e8-cf6b1d37c444.png"
 
   131634: # The Hunger Games: Mockingjay - Part 2 (2015)
-    url_poster: "https://img.mediux.io/assets/original/2478bca4-73a8-49cf-a241-3ec7b925e71b.jpg"
+    url_poster: "https://img.mediux.io/assets/original/968253fd-a352-441a-9bc2-95ea95891ea6.png"
+
+  1300968: # The Hunger Games: Sunrise on the Reaping (2026)
+    url_poster: "https://img.mediux.io/assets/original/66960f41-33f0-4a56-88e7-762128a62d35.png"
 
   695721: # The Hunger Games: The Ballad of Songbirds & Snakes (2023)
-    url_poster: "https://img.mediux.io/assets/original/12e66593-e99c-45dd-8b2f-549e42ab76e2.jpg"
+    url_poster: "https://img.mediux.io/assets/original/58717192-eba0-4709-85f1-89470ab35132.png"
 
   12162: # The Hurt Locker (2008)
     url_poster: "https://img.mediux.io/assets/original/4da3bc23-9b61-48a3-b329-e4e5d0530736.jpg"

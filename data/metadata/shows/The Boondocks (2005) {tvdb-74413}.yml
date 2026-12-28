@@ -1,16 +1,16 @@
 # Posters from:
-# https://theposterdb.com/set/110221
+# https://mediux.io/sets/89130
 
 metadata:
 
   74413: # The Boondocks (2005)
-    url_poster: "https://theposterdb.com/api/assets/181130"
+    url_poster: "https://img.mediux.io/assets/original/bff7daa0-7127-4bb0-9fed-c3be58635916.png"
     seasons:
       1:
-        url_poster: "https://theposterdb.com/api/assets/181131"
+        url_poster: "https://img.mediux.io/assets/original/5c91be90-f8d6-4329-8f5c-642a45a73356.png"
       2:
-        url_poster: "https://theposterdb.com/api/assets/181132"
+        url_poster: "https://img.mediux.io/assets/original/a3180a85-2dad-4b3a-9bb5-07624d778004.png"
       3:
-        url_poster: "https://theposterdb.com/api/assets/181133"
+        url_poster: "https://img.mediux.io/assets/original/1b39a87b-9e7b-4a85-ad79-db4e1f868d5d.png"
       4:
-        url_poster: "https://theposterdb.com/api/assets/181134"
+        url_poster: "https://img.mediux.io/assets/original/b12fb857-473b-4619-861d-3e7b7f185b12.png"

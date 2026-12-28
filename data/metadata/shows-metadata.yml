@@ -313,14 +313,14 @@ metadata:
         url_poster: "https://img.mediux.io/assets/original/b0370384-e648-4391-9842-de33dc605375.jpg"
 
   350984: # Amphibia (2019)
-    url_poster: "https://theposterdb.com/api/assets/122412"
+    url_poster: "https://img.mediux.io/assets/original/c2c201f6-7a4b-4518-9349-278b27e1e5f2.png"
     seasons:
       1:
-        url_poster: "https://theposterdb.com/api/assets/122413"
+        url_poster: "https://img.mediux.io/assets/original/2ebdf21b-d20a-49c1-8e60-1f3f2677fc4b.png"
       2:
-        url_poster: "https://theposterdb.com/api/assets/122414"
+        url_poster: "https://img.mediux.io/assets/original/ae318447-e082-4281-a1e0-d826b9b12acb.png"
       3:
-        url_poster: "https://theposterdb.com/api/assets/187680"
+        url_poster: "https://img.mediux.io/assets/original/870578f1-0361-42ce-a8d0-e900122b48a9.png"
 
   393189: # Andor (2022)
     url_poster: "https://img.mediux.io/assets/original/dafd72f4-0242-4fef-a827-9b432c0c5754.jpg"
@@ -3648,16 +3648,16 @@ metadata:
         url_poster: "https://img.mediux.io/assets/original/448a4ebc-867c-41ab-9779-42ce8d227d5d.jpg"
 
   74413: # The Boondocks (2005)
-    url_poster: "https://theposterdb.com/api/assets/181130"
+    url_poster: "https://img.mediux.io/assets/original/bff7daa0-7127-4bb0-9fed-c3be58635916.png"
     seasons:
       1:
-        url_poster: "https://theposterdb.com/api/assets/181131"
+        url_poster: "https://img.mediux.io/assets/original/5c91be90-f8d6-4329-8f5c-642a45a73356.png"
       2:
-        url_poster: "https://theposterdb.com/api/assets/181132"
+        url_poster: "https://img.mediux.io/assets/original/a3180a85-2dad-4b3a-9bb5-07624d778004.png"
       3:
-        url_poster: "https://theposterdb.com/api/assets/181133"
+        url_poster: "https://img.mediux.io/assets/original/1b39a87b-9e7b-4a85-ad79-db4e1f868d5d.png"
       4:
-        url_poster: "https://theposterdb.com/api/assets/181134"
+        url_poster: "https://img.mediux.io/assets/original/b12fb857-473b-4619-861d-3e7b7f185b12.png"
 
   433989: # The Boroughs (2026)
     url_poster: "https://img.mediux.io/assets/original/ff3dd760-cfb1-4270-be5b-edb28b331ad9.jpg"

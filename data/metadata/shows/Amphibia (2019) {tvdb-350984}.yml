@@ -1,14 +1,14 @@
 # Posters from:
-# https://theposterdb.com/set/76785
+# https://mediux.io/sets/89131
 
 metadata:
 
   350984: # Amphibia (2019)
-    url_poster: "https://theposterdb.com/api/assets/122412"
+    url_poster: "https://img.mediux.io/assets/original/c2c201f6-7a4b-4518-9349-278b27e1e5f2.png"
     seasons:
       1:
-        url_poster: "https://theposterdb.com/api/assets/122413"
+        url_poster: "https://img.mediux.io/assets/original/2ebdf21b-d20a-49c1-8e60-1f3f2677fc4b.png"
       2:
-        url_poster: "https://theposterdb.com/api/assets/122414"
+        url_poster: "https://img.mediux.io/assets/original/ae318447-e082-4281-a1e0-d826b9b12acb.png"
       3:
-        url_poster: "https://theposterdb.com/api/assets/187680"
+        url_poster: "https://img.mediux.io/assets/original/870578f1-0361-42ce-a8d0-e900122b48a9.png"

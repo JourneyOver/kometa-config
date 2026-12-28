@@ -1,5 +1,5 @@
-Total YML files scanned: 2528
-Total unique YML poster entries: 2528
+Total YML files scanned: 2530
+Total unique YML poster entries: 2530
 Total missing series/movie posters: 0
 Total missing seasonal posters: 0
 Total excluded titles: 0

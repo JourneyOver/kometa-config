@@ -1,6 +1,6 @@
 POSTER AUDIT REPORT
 ============================================================
-Total .yml files scanned (metadata): 2528
+Total .yml files scanned (metadata): 2530
 Total .yml files scanned (collections): 230
 
 ============================================================
@@ -16,7 +16,7 @@ Count: 0
 ============================================================
 SECTION 3: METADATA - FILES USING theposterdb.com
 (Excludes anime/ and anime-movies/ directories)
-Count: 144
+Count: 142
 ============================================================
 metadata/movies/A Nightmare on Elm Street (1984) {tmdb-377}.yml
 metadata/movies/A Nightmare on Elm Street (2010) {tmdb-23437}.yml
@@ -157,10 +157,8 @@ metadata/movies/V H S Viral (2014) {tmdb-267806}.yml
 metadata/movies/Wes Craven's New Nightmare (1994) {tmdb-11596}.yml
 metadata/shows/Adventure Time Distant Lands (2020) {tvdb-458354}.yml
 metadata/shows/Adventure Time Fionna and Cake (2023) {tvdb-408850}.yml
-metadata/shows/Amphibia (2019) {tvdb-350984}.yml
 metadata/shows/Disenchantment (2018) {tvdb-340234}.yml
 metadata/shows/Inside Job (2021) {tvdb-365098}.yml
-metadata/shows/The Boondocks (2005) {tvdb-74413}.yml
 metadata/shows/The War Between the Land and the Sea (2025) {tvdb-444613}.yml
 
 ============================================================
